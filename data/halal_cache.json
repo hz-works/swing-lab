@@ -379,6 +379,18 @@
    "totalDebt": 4652964864
   }
  },
+ "ARE": {
+  "checked": "2026-12-01",
+  "info": {
+   "avgClose36m": 83.6202,
+   "industry": "REIT - Office",
+   "marketCap": 7502840832,
+   "sector": "Real Estate",
+   "sharesOutstanding": 174160645,
+   "totalCash": 508855008,
+   "totalDebt": 13251023872
+  }
+ },
  "ARMK": {
   "checked": "2026-11-13",
   "info": {
@@ -627,6 +639,18 @@
    "sharesOutstanding": 62815195,
    "totalCash": 703686016,
    "totalDebt": 5906117120
+  }
+ },
+ "BWA": {
+  "checked": "2026-12-01",
+  "info": {
+   "avgClose36m": 42.3326,
+   "industry": "Auto Parts",
+   "marketCap": 10119020544,
+   "sector": "Consumer Cyclical",
+   "sharesOutstanding": 200814060,
+   "totalCash": 1583000064,
+   "totalDebt": 3199000064
   }
  },
  "CAH": {
@@ -1719,6 +1743,18 @@
    "totalDebt": 3841999872
   }
  },
+ "GEHC": {
+  "checked": "2026-12-01",
+  "info": {
+   "avgClose36m": 77.3892,
+   "industry": "Medical Devices",
+   "marketCap": 37617864704,
+   "sector": "Healthcare",
+   "sharesOutstanding": 452137831,
+   "totalCash": 2825999872,
+   "totalDebt": 10407000064
+  }
+ },
  "GEN": {
   "checked": "2026-11-10",
   "info": {
@@ -1765,6 +1801,18 @@
    "sharesOutstanding": 843549423,
    "totalCash": 27804999680,
    "totalDebt": 130707996672
+  }
+ },
+ "GME": {
+  "checked": "2026-12-01",
+  "info": {
+   "avgClose36m": 22.6368,
+   "industry": "Specialty Retail",
+   "marketCap": 12900089856,
+   "sector": "Consumer Cyclical",
+   "sharesOutstanding": 504500990,
+   "totalCash": 5060299776,
+   "totalDebt": 4333199872
   }
  },
  "GO": {
@@ -1967,6 +2015,18 @@
    "sharesOutstanding": 122493064,
    "totalCash": 390497984,
    "totalDebt": 2094338048
+  }
+ },
+ "HRL": {
+  "checked": "2026-12-01",
+  "info": {
+   "avgClose36m": 27.8015,
+   "industry": "Packaged Foods",
+   "marketCap": 12256312320,
+   "sector": "Consumer Defensive",
+   "sharesOutstanding": 550350800,
+   "totalCash": 868446016,
+   "totalDebt": 2855122944
   }
  },
  "HRMY": {
@@ -2505,6 +2565,18 @@
    "sharesOutstanding": 2465245688,
    "totalCash": 9649999872,
    "totalDebt": 53902999552
+  }
+ },
+ "MRP": {
+  "checked": "2026-12-01",
+  "info": {
+   "avgClose36m": 28.7389,
+   "industry": "REIT - Residential",
+   "marketCap": 4279054848,
+   "sector": "Real Estate",
+   "sharesOutstanding": 154228116,
+   "totalCash": 64535000,
+   "totalDebt": 3351052032
   }
  },
  "MSFT": {
@@ -3377,6 +3449,18 @@
    "totalDebt": 14799699968
   }
  },
+ "SIRI": {
+  "checked": "2026-12-01",
+  "info": {
+   "avgClose36m": 28.1182,
+   "industry": "Entertainment",
+   "marketCap": 10935818240,
+   "sector": "Communication Services",
+   "sharesOutstanding": 336486715,
+   "totalCash": 210000000,
+   "totalDebt": 9507000320
+  }
+ },
  "SJM": {
   "checked": "2026-11-12",
   "info": {
@@ -3643,6 +3727,18 @@
    "totalDebt": 41370001408
   }
  },
+ "TMUS": {
+  "checked": "2026-12-01",
+  "info": {
+   "avgClose36m": 202.2635,
+   "industry": "Telecom Services",
+   "marketCap": 179122995200,
+   "sector": "Communication Services",
+   "sharesOutstanding": 1059272571,
+   "totalCash": 5619999744,
+   "totalDebt": 118987997184
+  }
+ },
  "TOL": {
   "checked": "2026-11-16",
   "info": {
@@ -3677,6 +3773,18 @@
    "sharesOutstanding": 214554011,
    "totalCash": 142600000,
    "totalDebt": 19844499456
+  }
+ },
+ "TRMB": {
+  "checked": "2026-12-01",
+  "info": {
+   "avgClose36m": 65.0265,
+   "industry": "Scientific & Technical Instruments",
+   "marketCap": 12578564096,
+   "sector": "Technology",
+   "sharesOutstanding": 229243001,
+   "totalCash": 214500000,
+   "totalDebt": 1533500032
   }
  },
  "TRU": {
