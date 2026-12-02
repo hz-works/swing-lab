@@ -141,6 +141,18 @@
    "totalDebt": 9164060672
   }
  },
+ "ADM": {
+  "checked": "2026-12-02",
+  "info": {
+   "avgClose36m": 62.5855,
+   "industry": "Farm Products",
+   "marketCap": 32464826368,
+   "sector": "Consumer Defensive",
+   "sharesOutstanding": 475919192,
+   "totalCash": 756000000,
+   "totalDebt": 10062000128
+  }
+ },
  "ADMA": {
   "checked": "2026-11-10",
   "info": {
@@ -151,6 +163,18 @@
    "sharesOutstanding": 221854389,
    "totalCash": 124555000,
    "totalDebt": 202804000
+  }
+ },
+ "ADNT": {
+  "checked": "2026-12-02",
+  "info": {
+   "avgClose36m": 22.1262,
+   "industry": "Auto Parts",
+   "marketCap": 1136071808,
+   "sector": "Consumer Cyclical",
+   "sharesOutstanding": 74790776,
+   "totalCash": 888000000,
+   "totalDebt": 2619000064
   }
  },
  "ADP": {
@@ -175,6 +199,18 @@
    "sharesOutstanding": 209000000,
    "totalCash": 4155000064,
    "totalDebt": 3704999936
+  }
+ },
+ "AEO": {
+  "checked": "2026-12-02",
+  "info": {
+   "avgClose36m": 18.3079,
+   "industry": "Apparel Retail",
+   "marketCap": 3562608896,
+   "sector": "Consumer Cyclical",
+   "sharesOutstanding": 167573333,
+   "totalCash": 147954000,
+   "totalDebt": 1920747008
   }
  },
  "ALKS": {
@@ -413,6 +449,18 @@
    "totalDebt": 1379405056
   }
  },
+ "ASO": {
+  "checked": "2026-12-02",
+  "info": {
+   "avgClose36m": 53.6908,
+   "industry": "Specialty Retail",
+   "marketCap": 4171970048,
+   "sector": "Consumer Cyclical",
+   "sharesOutstanding": 61578891,
+   "totalCash": 298212992,
+   "totalDebt": 1968884992
+  }
+ },
  "AVTR": {
   "checked": "2026-11-11",
   "info": {
@@ -507,6 +555,18 @@
    "sharesOutstanding": 209727698,
    "totalCash": 2409999872,
    "totalDebt": 4140999936
+  }
+ },
+ "BDX": {
+  "checked": "2026-12-02",
+  "info": {
+   "avgClose36m": 170.5504,
+   "industry": "Medical Instruments & Supplies",
+   "marketCap": 58338623488,
+   "sector": "Healthcare",
+   "sharesOutstanding": 271102845,
+   "totalCash": 733000000,
+   "totalDebt": 16881999872
   }
  },
  "BIIB": {
@@ -795,6 +855,18 @@
    "totalDebt": 7715999744
   }
  },
+ "CLX": {
+  "checked": "2026-12-02",
+  "info": {
+   "avgClose36m": 127.725,
+   "industry": "Household & Personal Products",
+   "marketCap": 13309252608,
+   "sector": "Consumer Defensive",
+   "sharesOutstanding": 121147396,
+   "totalCash": 184000000,
+   "totalDebt": 5593999872
+  }
+ },
  "CMCSA": {
   "checked": "2026-11-17",
   "info": {
@@ -946,11 +1018,13 @@
   }
  },
  "CRM": {
-  "checked": "2026-11-03",
+  "checked": "2026-12-02",
   "info": {
+   "avgClose36m": 252.5969,
    "industry": "Software - Application",
-   "marketCap": 183644225536,
+   "marketCap": 159629082624,
    "sector": "Technology",
+   "sharesOutstanding": 823000000,
    "totalCash": 11402999808,
    "totalDebt": 42375999488
   }
@@ -2703,6 +2777,18 @@
    "totalDebt": 774300032
   }
  },
+ "NFLX": {
+  "checked": "2026-12-02",
+  "info": {
+   "avgClose36m": 84.7545,
+   "industry": "Entertainment",
+   "marketCap": 246728589312,
+   "sector": "Communication Services",
+   "sharesOutstanding": 4106325903,
+   "totalCash": 8222952960,
+   "totalDebt": 17529788416
+  }
+ },
  "NOG": {
   "checked": "2026-11-03",
   "info": {
@@ -3799,6 +3885,18 @@
    "totalDebt": 5525499904
   }
  },
+ "TSCO": {
+  "checked": "2026-12-02",
+  "info": {
+   "avgClose36m": 48.866,
+   "industry": "Specialty Retail",
+   "marketCap": 19529486336,
+   "sector": "Consumer Cyclical",
+   "sharesOutstanding": 518573690,
+   "totalCash": 198876000,
+   "totalDebt": 6720134144
+  }
+ },
  "TSLA": {
   "checked": "2026-11-04",
   "info": {
@@ -3983,6 +4081,18 @@
    "sector": "Energy",
    "totalCash": 77000000,
    "totalDebt": 1678000000
+  }
+ },
+ "VRSK": {
+  "checked": "2026-12-02",
+  "info": {
+   "avgClose36m": 241.4506,
+   "industry": "Consulting Services",
+   "marketCap": 26328862720,
+   "sector": "Industrials",
+   "sharesOutstanding": 128286417,
+   "totalCash": 557600000,
+   "totalDebt": 4632800256
   }
  },
  "VRSN": {

@@ -1,116 +1,62 @@
 {
-  "date": "2026-11-30",
-  "generated_utc": "2026-12-01 10:58",
+  "date": "2026-12-02",
+  "generated_utc": "2026-12-02 17:30",
   "market": {
     "ok": true,
-    "spy": 732.92,
-    "spy_sma200": 731.27
+    "spy": 739.61,
+    "spy_sma200": 731.89
   },
   "counts": {
-    "ep": 1,
-    "rsi2": 5,
-    "pullback": 7,
-    "breakout": 8,
-    "radar": 1,
+    "ep": 0,
+    "rsi2": 3,
+    "pullback": 2,
+    "breakout": 10,
+    "radar": 2,
     "watch": 0
   },
   "halal_excluded": {
-    "ep": 1,
-    "rsi2": 3,
-    "pullback": 14,
-    "breakout": 12,
-    "radar": 0,
+    "ep": 0,
+    "rsi2": 7,
+    "pullback": 13,
+    "breakout": 9,
+    "radar": 4,
     "watch": 1
   },
   "patterns": {
-    "ep": [
-      {
-        "symbol": "ANF",
-        "sector": "Consumer Discretionary",
-        "close": 186.12,
-        "change_pct": 0.92,
-        "rvol": 1.75,
-        "adr_pct": 5.82,
-        "rsi2": 98.5,
-        "tradingview": "https://www.tradingview.com/chart/?symbol=ANF",
-        "days_since_gap": 3,
-        "gap_pct": 19.7,
-        "gap_vol_x": 4.0,
-        "gap_day_high": 178.38,
-        "gap_day_low": 156.58,
-        "pre_run_pct": -5.4,
-        "rs_pct": 100,
-        "order": null,
-        "halal": "✅ متوافق مبدئياً (الديون 27.2%، النقد 13.5%) — أكّد الدخل المحرّم في Zoya",
-        "halal_status": "pass",
-        "debt_pct": 27.2,
-        "cash_pct": 13.5,
-        "earnings_date": "2027-03-03",
-        "earnings_in_days": 92,
-        "news": [
-          {
-            "title": "The Zacks Analyst Blog Highlights Target, eBay, Kohl's and Abercrombie & Fitch",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-target-081900215.html",
-            "provider": "Zacks",
-            "time_utc": "2026-12-01 08:19",
-            "title_ar": "تسلط مدونة Zacks Analyst الضوء على Target وeBay وKohl's وAbercrombie & Fitch"
-          },
-          {
-            "title": "Zacks Investment Ideas feature highlights: Abercrombie & Fitch, Kohl's, Hasbro and Wolverine Worldwide",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-investment-ideas-feature-highlights-064800089.html",
-            "provider": "Zacks",
-            "time_utc": "2026-12-01 06:48",
-            "title_ar": "تتميز أفكار استثمار Zacks بأبرز الميزات: Abercrombie & Fitch، وKohl's، وHasbro، وWolverine Worldwide"
-          }
-        ],
-        "news_src": "yahoo",
-        "stars": 3,
-        "reasons": [
-          "above_high",
-          "neglected"
-        ]
-      }
-    ],
+    "ep": [],
     "rsi2": [
       {
-        "symbol": "MDT",
+        "symbol": "CAH",
         "sector": "Health Care",
-        "close": 94.74,
-        "change_pct": -0.7,
-        "rvol": 0.82,
-        "adr_pct": 2.6,
-        "rsi2": 3.0,
-        "tradingview": "https://www.tradingview.com/chart/?symbol=MDT",
-        "order": {
-          "type": "open",
-          "entry": 94.74,
-          "stop": 93.92,
-          "risk_pct": 0.87,
-          "target_2r": 96.38,
-          "shares_per_100": 121
-        },
-        "rs_pct": 87,
-        "dist200_pct": 8.8,
-        "halal": "✅ متوافق مبدئياً (الديون 25.0%، النقد 7.8%) — أكّد الدخل المحرّم في Zoya",
+        "close": 264.06,
+        "change_pct": -0.46,
+        "rvol": 0.55,
+        "adr_pct": 2.59,
+        "rsi2": 4.5,
+        "tradingview": "https://www.tradingview.com/chart/?symbol=CAH",
+        "order": null,
+        "rs_pct": 89,
+        "dist200_pct": 15.9,
+        "halal": "✅ متوافق مبدئياً (الديون 24.4%، النقد 14.6%) — أكّد الدخل المحرّم في Zoya",
         "halal_status": "pass",
-        "debt_pct": 25.0,
-        "cash_pct": 7.8,
-        "earnings_date": "2027-02-23",
-        "earnings_in_days": 84,
+        "debt_pct": 24.4,
+        "cash_pct": 14.6,
+        "earnings_date": "2027-02-04",
+        "earnings_in_days": 64,
         "news": [
           {
-            "title": "FDA approves Medtronic’s hypertension catheter",
-            "url": "https://finance.yahoo.com/news/fda-approves-medtronic-hypertension-catheter-101423734.html",
-            "provider": "Medical Device Network",
-            "time_utc": "2026-12-01 10:14",
-            "title_ar": "وافقت إدارة الغذاء والدواء الأمريكية على قسطرة ارتفاع ضغط الدم من شركة مدترونيك"
+            "title": "Wall Street Bulls Look Optimistic About Cardinal (CAH): Should You Buy?",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-bulls-look-optimistic-133003481.html",
+            "provider": "Zacks",
+            "time_utc": "2026-12-01 13:30",
+            "title_ar": "يبدو الثيران في وول ستريت متفائلين بشأن الكاردينال (CAH): هل يجب عليك الشراء؟"
           },
           {
-            "title": "Medtronic (MDT) Completed The First Restoria Pacemaker Implant At A UK Hospital",
-            "url": "https://finance.yahoo.com/healthcare/articles/medtronic-mdt-completed-first-restoria-130633772.html",
-            "provider": "Simply Wall St.",
-            "time_utc": "2026-11-29 13:06",
-            "title_ar": "أكملت شركة Medtronic (MDT) أول عملية زرع جهاز تنظيم ضربات القلب Restoria في أحد مستشفيات المملكة المتحدة"
+            "title": "What Makes Cardinal Health (CAH) a Strong Momentum Stock: Buy Now?",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/makes-cardinal-health-cah-strong-160003658.html",
+            "provider": "Zacks",
+            "time_utc": "2026-11-30 16:00",
+            "title_ar": "ما الذي يجعل سهم Cardinal Health (CAH) بمثابة زخم قوي: اشترِ الآن؟"
           }
         ],
         "news_src": "yahoo",
@@ -123,44 +69,37 @@
         ]
       },
       {
-        "symbol": "DOCS",
-        "sector": "Health Care",
-        "close": 28.94,
-        "change_pct": -2.23,
-        "rvol": 0.96,
-        "adr_pct": 4.46,
+        "symbol": "TSCO",
+        "sector": "Consumer Discretionary",
+        "close": 37.72,
+        "change_pct": -2.32,
+        "rvol": 0.3,
+        "adr_pct": 3.41,
         "rsi2": 7.9,
-        "tradingview": "https://www.tradingview.com/chart/?symbol=DOCS",
-        "order": {
-          "type": "open",
-          "entry": 28.94,
-          "stop": 28.74,
-          "risk_pct": 0.71,
-          "target_2r": 29.35,
-          "shares_per_100": 487
-        },
-        "rs_pct": 85,
-        "dist200_pct": 15.1,
-        "halal": "✅ متوافق مبدئياً (الديون 0.2%، النقد 13.9%) — أكّد الدخل المحرّم في Zoya",
+        "tradingview": "https://www.tradingview.com/chart/?symbol=TSCO",
+        "order": null,
+        "rs_pct": 86,
+        "dist200_pct": 5.2,
+        "halal": "✅ متوافق مبدئياً (الديون 26.5%، النقد 0.8%) — أكّد الدخل المحرّم في Zoya",
         "halal_status": "pass",
-        "debt_pct": 0.2,
-        "cash_pct": 13.9,
-        "earnings_date": "2027-02-04",
-        "earnings_in_days": 65,
+        "debt_pct": 26.5,
+        "cash_pct": 0.8,
+        "earnings_date": "2027-01-28",
+        "earnings_in_days": 57,
         "news": [
           {
-            "title": "Doximity, Inc. (NYSE:DOCS) Stock Has Consensus Price Target of $30.59",
-            "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQYVlDdUNWU0hzajMzd3lVMWx6Y3lQTGpqaExKNlBqYmdvWm9hWkRTbU44a1lWUTNCc2FOU1VLdUV1N0NqbVVnX1dXOGRKTFo3QzViYlZXU2hfUERYazRXLWI4eHRfaFczSGpqNTRyTlpyQVl1ZFhndUotMjVneHoxbWd1VHBQQm9OTE8yVl9NRF9HZVlZem94cHdTRUJ4MVhmRFRiNnJlb2c5VW1jN0FQNFB5VzlqU3NhV0VPbGpPMGNYQWVZMkE?oc=5",
-            "provider": "MarketBeat",
-            "time_utc": "2026-12-01 09:42",
-            "title_ar": "Doximity, Inc. (NYSE:DOCS) سعر السهم المستهدف هو 30.59 دولارًا أمريكيًا"
+            "title": "Can Tractor Supply (NASDAQ:TSCO) Maintain Its Competitive Edge in Retail?",
+            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYVFMeGhiVXd4QVdfYlFpZTZ2TGVicWdlU1B4emhFS0QxaGU5MG9icWF1MmdrVGF3MnlsUm5ZeXdERU0xMzR4LThVZ1hVUmV4QjhlV2JvVF90LTk2eFp2ZHZtaHBMSU5ITlJKY3pnSjZ6RWhIMmE5OTRmTVFCWnQwQkNfc1dSQUlQN01fVmVtWmNPOE03eTk5MEsxeV9fZ1JyUVdFaVlWTkxwcTRab2QweA?oc=5",
+            "provider": "Kalkine Media",
+            "time_utc": "2026-12-01 22:27",
+            "title_ar": "هل تستطيع شركة Tractor Supply (NASDAQ:TSCO) الحفاظ على قدرتها التنافسية في مجال البيع بالتجزئة؟"
           },
           {
-            "title": "Doximity Inc (NYSE:DOCS) Share Price, Forecast & Analysis",
-            "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBKaGhCeVJfdi02bFdzUkZJWV9PS1VyV3VUdURWZ1VhbUR4X2FDYngtNmJDdXM5RnE2YlVzaDh3OFZxTVF6QzZER05oMjBVVWNXVnhr?oc=5",
-            "provider": "Stocks Down Under",
-            "time_utc": "2026-11-30 21:00",
-            "title_ar": "Doximity Inc (NYSE:DOCS) سعر السهم والتنبؤات والتحليلات"
+            "title": "Tractor Supply Company (TSCO) Stock Price, News, Quote & History",
+            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5kbnJRQkplZDYzOWJvVm5tZHdjLU03TkJhbzdSNjJObWFNbDVpNE5yU0Mtb0hTczduN1FfVG9CUW41Z3BRcWVqR0N4Ri1kRVd0SUE?oc=5",
+            "provider": "Yahoo! Finance Canada",
+            "time_utc": "2026-12-01 14:08",
+            "title_ar": "سعر سهم شركة توريد الجرارات (TSCO) والأخبار والاقتباس والتاريخ"
           }
         ],
         "news_src": "google",
@@ -172,285 +111,125 @@
         ]
       },
       {
-        "symbol": "BJ",
-        "sector": "Consumer Staples",
-        "close": 98.67,
-        "change_pct": -1.83,
-        "rvol": 1.36,
-        "adr_pct": 2.69,
-        "rsi2": 8.9,
-        "tradingview": "https://www.tradingview.com/chart/?symbol=BJ",
+        "symbol": "MSFT",
+        "sector": "Information Technology",
+        "close": 474.35,
+        "change_pct": -0.23,
+        "rvol": 0.3,
+        "adr_pct": 2.99,
+        "rsi2": 6.4,
+        "tradingview": "https://www.tradingview.com/chart/?symbol=MSFT",
         "order": {
           "type": "open",
-          "entry": 98.67,
-          "stop": 97.56,
-          "risk_pct": 1.12,
-          "target_2r": 100.89,
-          "shares_per_100": 90
+          "entry": 474.35,
+          "stop": 468.07,
+          "risk_pct": 1.32,
+          "target_2r": 486.92,
+          "shares_per_100": 15
         },
-        "rs_pct": 67,
-        "dist200_pct": 3.1,
-        "halal": "✅ متوافق مبدئياً (الديون 23.8%، النقد 0.3%) — أكّد الدخل المحرّم في Zoya",
+        "rs_pct": 65,
+        "dist200_pct": 6.6,
+        "halal": "✅ متوافق مبدئياً (الديون 4.1%، النقد 2.0%) — أكّد الدخل المحرّم في Zoya",
         "halal_status": "pass",
-        "debt_pct": 23.8,
-        "cash_pct": 0.3,
-        "earnings_date": "2027-03-04",
-        "earnings_in_days": 93,
+        "debt_pct": 4.1,
+        "cash_pct": 2.0,
+        "earnings_date": "2027-01-27",
+        "earnings_in_days": 56,
         "news": [
           {
-            "title": "BJ's Wholesale Club (NYSE:BJ) Stock: Insider William Werner Sells 10,000 Shares",
-            "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQc1h0R3ZadU42QlY0NjZkWkRYME9BVUFSSjFZbmlZTmxkMGFCbmJaR2FqZjN4OFpUUENwWGFRSlVWZHRYOWVCV0cyTEVib3FTdTdxWHJzUkNNd3ZvZUZCYnFkakhNeGlFajZKR090R0dwMF9KR1FMN296dE81cVR5YmRqNU5kUVMySWpLVG53MF9xbURka2h1NzgxN2pfc2x1VmFDQ3dob2VISy1YN1Y1Sl9aTHZZV2ZfcHBLSUE4bHBYMHdGY0lHVk5IQzV0V19Mamc?oc=5",
-            "provider": "MarketBeat",
-            "time_utc": "2026-11-30 22:15",
-            "title_ar": "سهم BJ's Wholesale Club (NYSE:BJ): المطلع ويليام ويرنر يبيع 10000 سهم"
+            "title": "Microsoft Stock At Risk Of Giving Up Gains Amid Potential 'AI Winter'. Is Microsoft A Sell Now?",
+            "url": "https://www.investors.com/research/microsoft-msft-stock-buy-now-december-2026/?src=A00220&yptr=yahoo",
+            "provider": "Investor's Business Daily",
+            "time_utc": "2026-12-02 17:11",
+            "title_ar": "أسهم Microsoft معرضة لخطر التخلي عن المكاسب وسط \"شتاء الذكاء الاصطناعي\" المحتمل. هل مايكروسوفت تبيع الآن؟"
           },
           {
-            "title": "After selling 10,000 shares, BJ’s Wholesale Club (BJ) EVP Werner holds 40,160 shares directly.",
-            "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUDkzbVhUODFWU185bXhKWVJ0akV5b2VaUVVhTXVwM00wcVlodzVhY08wNmlSQl9xQXRqanZPb0gzRDY3VF84ZkJEWnB1eUQ1MlZQSW1NRUdFSzVUV1FpWTBXTXBId3MtVkpVang2YVV3emFaalFEZmtyd2hEN3BPaTJIaVQtWXNXRXRscDBCa1NCSVVILVFfaFBycGpOLU15QnE1dDByNnNlREQ1bW4tZjdfQmpTNW1MZjlmWTE3N0pZQQ?oc=5",
-            "provider": "Stock Titan",
-            "time_utc": "2026-11-30 21:13",
-            "title_ar": "بعد بيع 10,000 سهم، يمتلك EVP Werner في BJ's Wholesale Club (BJ) 40,160 سهمًا بشكل مباشر."
+            "title": "Microsoft Stock Could Be Undervalued Heading Into 2027",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-stock-could-undervalued-heading-153327825.html",
+            "provider": "24/7 Wall St.",
+            "time_utc": "2026-12-02 15:33",
+            "title_ar": "يمكن أن تكون أسهم Microsoft مقومة بأقل من قيمتها مع اقتراب عام 2027"
           }
         ],
-        "news_src": "google",
-        "stars": 2,
-        "reasons": [
-          "no_crash"
-        ]
-      },
-      {
-        "symbol": "EBAY",
-        "sector": "Consumer Discretionary",
-        "close": 109.39,
-        "change_pct": -3.48,
-        "rvol": 2.55,
-        "adr_pct": 3.4,
-        "rsi2": 9.5,
-        "tradingview": "https://www.tradingview.com/chart/?symbol=EBAY",
-        "order": {
-          "type": "open",
-          "entry": 109.39,
-          "stop": 108.05,
-          "risk_pct": 1.22,
-          "target_2r": 112.07,
-          "shares_per_100": 74
-        },
-        "rs_pct": 46,
-        "dist200_pct": 2.7,
-        "halal": "✅ متوافق مبدئياً (الديون 21.4%، النقد 5.9%) — أكّد الدخل المحرّم في Zoya",
-        "halal_status": "pass",
-        "debt_pct": 21.4,
-        "cash_pct": 5.9,
-        "earnings_date": "2027-02-24",
-        "earnings_in_days": 85,
-        "news": [
-          {
-            "title": "eBay (EBAY) SVP, Chief People Officer Cornelius Boone Sells 5,518 Shares",
-            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVUdrSWxnbWplWUktcGpyTEhtOHN5UGFwVzBxbXZCNTFndHNfRHA4Wk5uQjJ3YVJCdDluaFRPV0hTRkJpZUZJbWQ0d0JvX1BuRWlrek5sY2ZoaXBXOVA1aW5SUjVLOTM2Qk1GNG5ONmVmVEtac3lma0hkWjFFMGFvdi1rcjhzaWN2TXZDLXZvTWtUeHY2ZXlILUhvTjRpZ0VOdDVSOWo4alJjcHc?oc=5",
-            "provider": "GuruFocus",
-            "time_utc": "2026-12-01 01:50",
-            "title_ar": "eBay (EBAY) نائب الرئيس الأول، كبير موظفي الموارد البشرية، كورنيليوس بون يبيع 5,518 سهمًا"
-          },
-          {
-            "title": "eBay Inc (EBAY) Stock Down 3.5% but Still Overvalued -- GF Score: 85/100",
-            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSFUwRVpEYld0RDFRXzFsSUh4TW1vTWpnTkt5ZjRxdHVaODlmaEpyVWU4SlQ5WnBoelgxWVNrUGZ4ZUJSV0Q2eDBCUkdyYkpPQk1UYVQta0t0RmpRdVB0TGFJV2Myd1EtN2d0WnJBODk5eUNBT0k0Uk9uVHNIZ3FVSVZzRXVNeFU5bzZ6VVQzVjVpVzh6QUVnYzg2TTE4WnlWemprNw?oc=5",
-            "provider": "GuruFocus",
-            "time_utc": "2026-11-30 23:00",
-            "title_ar": "انخفض سهم شركة eBay Inc (EBAY) بنسبة 3.5% ولكن لا يزال مبالغًا في قيمته - درجة GF: 85/100"
-          }
-        ],
-        "news_src": "google",
-        "stars": 2,
-        "reasons": [
-          "no_crash"
-        ]
-      },
-      {
-        "symbol": "HRL",
-        "sector": "Consumer Staples",
-        "close": 22.27,
-        "change_pct": -1.98,
-        "rvol": 1.68,
-        "adr_pct": 2.6,
-        "rsi2": 5.9,
-        "tradingview": "https://www.tradingview.com/chart/?symbol=HRL",
-        "order": {
-          "type": "open",
-          "entry": 22.27,
-          "stop": 22.05,
-          "risk_pct": 0.99,
-          "target_2r": 22.71,
-          "shares_per_100": 454
-        },
-        "rs_pct": 43,
-        "dist200_pct": 0.6,
-        "halal": "✅ متوافق مبدئياً (الديون 18.7%، النقد 5.7%) — أكّد الدخل المحرّم في Zoya",
-        "halal_status": "pass",
-        "debt_pct": 18.7,
-        "cash_pct": 5.7,
-        "earnings_date": "2026-12-03",
-        "earnings_in_days": 2,
-        "news": [
-          {
-            "title": "Hormel Foods (NYSE:HRL) Stock Breaks Below 200 Day Moving Average - Here's Why",
-            "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQLW9ZZUVLY3hnVDdUSE02a194R0ZLQUZDeXFCY1VOMjFYcmtCVDl4anFZOGM2NEZQUjZaQ25ZM0kySnpqajdWVHVRM1ptV3BfSWlEcFhoamM2OEhQS25HTmh2d1hHeWx0RXNyaEhkanBHODNTQm9kZWNjTG9fb0R1OVB0a0FvM01oQzhrbWpfSDhqU19CRVpvNHRHYm41QjMyYTdsc3hpbTRUclpxemxvTWptNGc1UDlFQ3FRUEFrc1VEc0t0WUprTDRJRk0xQQ?oc=5",
-            "provider": "MarketBeat",
-            "time_utc": "2026-12-01 08:09",
-            "title_ar": "Hormel Foods (NYSE:HRL) انخفض سهم Hormel Foods إلى أقل من المتوسط ​​​​المتحرك لمدة 200 يوم - وإليك السبب"
-          },
-          {
-            "title": "Will Hormel Foods (NYSE:HRL) Set A Confident Tone For The Year Ahead?",
-            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPelVNZm0tWVNOVVRVVGpyRzYzZndOTDJLa0NHMVJJTWNJcWIzRUxILWQ2dFlEc21yNTJJSFJJX2M5a29mQ1VtMGwwSmU2akZadTYwNHhDLVRDQXZnQXZiQ1RkdWVGSGNJWkJQMDNFdXVCRUJ6UG05QlRvS3NJdVp2WTFqRWt5QWNjRzNrX204RHpZaGpJWFpPTnJUTG1iSzVILXkzdk1QUEFrcjBXZmc?oc=5",
-            "provider": "Kalkine Media",
-            "time_utc": "2026-12-01 02:58",
-            "title_ar": "هل ستحدد Hormel Foods (NYSE:HRL) نغمة واثقة للعام المقبل؟"
-          }
-        ],
-        "news_src": "google",
-        "stars": 1,
+        "news_src": "yahoo",
+        "stars": 3,
         "reasons": [
           "no_crash",
-          "earnings_soon"
+          "above200"
         ]
       }
     ],
     "pullback": [
       {
-        "symbol": "TMO",
-        "sector": "Health Care",
-        "close": 687.9,
-        "change_pct": 0.71,
-        "rvol": 0.97,
-        "adr_pct": 2.8,
-        "rsi2": 61.1,
-        "tradingview": "https://www.tradingview.com/chart/?symbol=TMO",
-        "rs_pct": 92,
+        "symbol": "DOCU",
+        "sector": "Information Technology",
+        "close": 80.13,
+        "change_pct": 2.96,
+        "rvol": 0.33,
+        "adr_pct": 3.8,
+        "rsi2": 76.0,
+        "tradingview": "https://www.tradingview.com/chart/?symbol=DOCU",
+        "rs_pct": 96,
         "near_ma": "ema10",
         "order": null,
-        "halal": "✅ متوافق مبدئياً (الديون 20.7%، النقد 3.0%) — أكّد الدخل المحرّم في Zoya",
+        "halal": "✅ متوافق مبدئياً (الديون 1.5%، النقد 6.4%) — أكّد الدخل المحرّم في Zoya",
         "halal_status": "pass",
-        "debt_pct": 20.7,
-        "cash_pct": 3.0,
-        "earnings_date": "2027-01-28",
-        "earnings_in_days": 58,
+        "debt_pct": 1.5,
+        "cash_pct": 6.4,
+        "earnings_date": "2026-12-03",
+        "earnings_in_days": 1,
         "news": [
           {
-            "title": "Thermo Fisher Scientific Inc. (TMO) is Officially the #24 Stock Among Hedge Funds",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/thermo-fisher-scientific-inc-tmo-225626453.html",
-            "provider": "Insider Monkey",
-            "time_utc": "2026-11-30 22:56",
-            "title_ar": "تعتبر شركة Thermo Fisher Scientific Inc. (TMO) رسميًا السهم رقم 24 بين صناديق التحوط"
+            "title": "Docusign Stock Rallies 40% in 6 Months: Key Takeaways for Investors",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/docusign-stock-rallies-40-6-134700025.html",
+            "provider": "Zacks",
+            "time_utc": "2026-12-01 13:47",
+            "title_ar": "ارتفاع أسهم Docusign بنسبة 40% في 6 أشهر: النقاط الرئيسية للمستثمرين"
+          },
+          {
+            "title": "Dear DocuSign Stock Fans, Mark Your Calendars for December 3",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/dear-docusign-stock-fans-mark-193003259.html",
+            "provider": "Barchart",
+            "time_utc": "2026-11-29 19:30",
+            "title_ar": "أعزائي محبي أسهم DocuSign، حددوا تقاويمكم ليوم 3 ديسمبر"
           }
         ],
         "news_src": "yahoo",
         "stars": 4,
-        "reasons": [
-          "quiet",
-          "short_ma",
-          "tight"
-        ]
-      },
-      {
-        "symbol": "EXEL",
-        "sector": "Health Care",
-        "close": 67.38,
-        "change_pct": -0.34,
-        "rvol": 0.87,
-        "adr_pct": 3.37,
-        "rsi2": 52.5,
-        "tradingview": "https://www.tradingview.com/chart/?symbol=EXEL",
-        "rs_pct": 89,
-        "near_ma": "ema10",
-        "order": null,
-        "halal": "✅ متوافق مبدئياً (الديون 1.8%، النقد 9.7%) — أكّد الدخل المحرّم في Zoya",
-        "halal_status": "pass",
-        "debt_pct": 1.8,
-        "cash_pct": 9.7,
-        "earnings_date": "2027-02-09",
-        "earnings_in_days": 70,
-        "news": [
-          {
-            "title": "Renaissance Is Trimming Exelixis (EXEL). Can Its Next Cancer Drug Change That?",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/renaissance-trimming-exelixis-exel-next-210808386.html",
-            "provider": "Insider Monkey",
-            "time_utc": "2026-11-30 21:08",
-            "title_ar": "النهضة تشذب Exelixis (EXEL). هل يمكن لعقار السرطان التالي أن يغير ذلك؟"
-          },
-          {
-            "title": "Is One Cancer Drug Reason Enough To Own Exelixis?",
-            "url": "https://finance.yahoo.com/healthcare/articles/one-cancer-drug-reason-enough-135457501.html",
-            "provider": "Trefis",
-            "time_utc": "2026-11-30 13:54",
-            "title_ar": "هل يكفي أحد أدوية السرطان لامتلاك عقار إكسيليكسيس؟"
-          }
-        ],
-        "news_src": "yahoo",
-        "stars": 4,
-        "reasons": [
-          "quiet",
-          "short_ma",
-          "tight"
-        ]
-      },
-      {
-        "symbol": "CERT",
-        "sector": "Health Care",
-        "close": 11.04,
-        "change_pct": 0.73,
-        "rvol": 1.52,
-        "adr_pct": 5.23,
-        "rsi2": 81.3,
-        "tradingview": "https://www.tradingview.com/chart/?symbol=CERT",
-        "rs_pct": 99,
-        "near_ma": "ema10",
-        "order": null,
-        "halal": "✅ متوافق مبدئياً (الديون 17.3%، النقد 12.4%) — أكّد الدخل المحرّم في Zoya",
-        "halal_status": "pass",
-        "debt_pct": 17.3,
-        "cash_pct": 12.4,
-        "earnings_date": "2027-02-25",
-        "earnings_in_days": 86,
-        "news": [
-          {
-            "title": "Certara’s IPO Sold Shares at $23; It Now Trades 52% Lower",
-            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRzZNRUxES01KLUdhdU52ZWhrVGROYzY0cVZUU29IcWowazhwS01TZHZMc2FRbndmbEU5bS0tVmZ6eGkyZ2NRMEQtOVhLb3g5bHNpb2h1QkJPMV9Jd2RsN09CSGMwaUVIdGtjUmp4dUR1blVUNFhxblF6RXpjQVdkTHNxX0lGNmM0?oc=5",
-            "provider": "FourWeekMBA",
-            "time_utc": "2026-12-01 05:47",
-            "title_ar": "باع الاكتتاب العام الأولي لشركة Certara الأسهم بسعر 23 دولارًا؛ يتم تداوله الآن بنسبة 52٪ أقل"
-          },
-          {
-            "title": "Pomerantz investigates Certara after weak Q1 results and CFO exit",
-            "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ0VYSmhReVYzRjVVMWVjZDBjQXJlTTM5Smk3bnA3b1BsZDA3dTF2MWNBYnNfV0pnSDRGMnZtUDVzVnA0Q2hlenM4TlFhNWF1UkI0N1V2QlFfeE1wREYyV215SkFwcGFLbzZqdWRuUmZBdHZBdDg1SXhyX0Q5Vk0zaW5pU05qRlVVbWwtWGIzSC1na0FEcVJkc1R3cVZ3MXgzOTJVb3pyNXNnZ2ZXNDY4dkt4czdhdlRUekg3NWdyVQ?oc=5",
-            "provider": "scanx.trade",
-            "time_utc": "2026-11-30 19:16",
-            "title_ar": "يقوم Pomerantz بالتحقيق في Certara بعد نتائج الربع الأول الضعيفة وخروج المدير المالي"
-          }
-        ],
-        "news_src": "google",
-        "stars": 3,
         "reasons": [
           "rs95",
-          "short_ma"
+          "quiet",
+          "short_ma",
+          "tight",
+          "earnings_soon"
         ]
       },
       {
         "symbol": "BIIB",
         "sector": "Health Care",
-        "close": 260.89,
-        "change_pct": -1.25,
-        "rvol": 1.5,
-        "adr_pct": 3.23,
-        "rsi2": 39.5,
+        "close": 258.36,
+        "change_pct": 1.08,
+        "rvol": 0.28,
+        "adr_pct": 3.22,
+        "rsi2": 47.8,
         "tradingview": "https://www.tradingview.com/chart/?symbol=BIIB",
-        "rs_pct": 91,
+        "rs_pct": 86,
         "near_ma": "ema10",
-        "order": null,
+        "order": {
+          "type": "buy_stop",
+          "entry": 261.82,
+          "stop": 255.19,
+          "risk_pct": 2.53,
+          "target_2r": 275.07,
+          "shares_per_100": 15,
+          "limit": 265.74
+        },
         "halal": "✅ متوافق مبدئياً (الديون 28.5%، النقد 4.8%) — أكّد الدخل المحرّم في Zoya",
         "halal_status": "pass",
         "debt_pct": 28.5,
         "cash_pct": 4.8,
         "earnings_date": "2027-02-05",
-        "earnings_in_days": 66,
+        "earnings_in_days": 65,
         "news": [
           {
             "title": "Biogen Awaits Key Lupus Trial Results as CEO Sees Potential for 2028 Launches",
@@ -461,42 +240,9 @@
           }
         ],
         "news_src": "yahoo",
-        "stars": 3,
+        "stars": 4,
         "reasons": [
-          "short_ma",
-          "tight"
-        ]
-      },
-      {
-        "symbol": "A",
-        "sector": "Health Care",
-        "close": 181.25,
-        "change_pct": 0.67,
-        "rvol": 1.21,
-        "adr_pct": 2.85,
-        "rsi2": 69.5,
-        "tradingview": "https://www.tradingview.com/chart/?symbol=A",
-        "rs_pct": 89,
-        "near_ma": "ema10",
-        "order": null,
-        "halal": "✅ متوافق مبدئياً (الديون 11.0%، النقد 4.7%) — أكّد الدخل المحرّم في Zoya",
-        "halal_status": "pass",
-        "debt_pct": 11.0,
-        "cash_pct": 4.7,
-        "earnings_date": "2027-02-24",
-        "earnings_in_days": 85,
-        "news": [
-          {
-            "title": "ValueAct Capital Sold Out of Roblox and CBRE and Opened a $182 Million Agilent Stake",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/valueact-capital-sold-roblox-cbre-185654212.html",
-            "provider": "24/7 Wall St.",
-            "time_utc": "2026-11-28 18:56",
-            "title_ar": "بيعت شركة ValueAct Capital من Roblox وCBRE وافتتحت حصة Agilent بقيمة 182 مليون دولار"
-          }
-        ],
-        "news_src": "yahoo",
-        "stars": 3,
-        "reasons": [
+          "quiet",
           "short_ma",
           "tight"
         ]
@@ -505,196 +251,186 @@
   },
   "orders": [
     {
-      "symbol": "MDT",
+      "symbol": "BIIB",
       "sector": "Health Care",
-      "close": 94.74,
-      "change_pct": -0.7,
-      "rvol": 0.82,
-      "adr_pct": 2.6,
-      "rsi2": 3.0,
-      "tradingview": "https://www.tradingview.com/chart/?symbol=MDT",
+      "close": 258.36,
+      "change_pct": 1.08,
+      "rvol": 0.28,
+      "adr_pct": 3.22,
+      "rsi2": 47.8,
+      "tradingview": "https://www.tradingview.com/chart/?symbol=BIIB",
+      "rs_pct": 86,
+      "near_ma": "ema10",
       "order": {
-        "type": "open",
-        "entry": 94.74,
-        "stop": 93.92,
-        "risk_pct": 0.87,
-        "target_2r": 96.38,
-        "shares_per_100": 121
+        "type": "buy_stop",
+        "entry": 261.82,
+        "stop": 255.19,
+        "risk_pct": 2.53,
+        "target_2r": 275.07,
+        "shares_per_100": 15,
+        "limit": 265.74
       },
-      "rs_pct": 87,
-      "dist200_pct": 8.8,
-      "halal": "✅ متوافق مبدئياً (الديون 25.0%، النقد 7.8%) — أكّد الدخل المحرّم في Zoya",
+      "halal": "✅ متوافق مبدئياً (الديون 28.5%، النقد 4.8%) — أكّد الدخل المحرّم في Zoya",
       "halal_status": "pass",
-      "debt_pct": 25.0,
-      "cash_pct": 7.8,
-      "earnings_date": "2027-02-23",
-      "earnings_in_days": 84,
-      "news": [
-        {
-          "title": "FDA approves Medtronic’s hypertension catheter",
-          "url": "https://finance.yahoo.com/news/fda-approves-medtronic-hypertension-catheter-101423734.html",
-          "provider": "Medical Device Network",
-          "time_utc": "2026-12-01 10:14",
-          "title_ar": "وافقت إدارة الغذاء والدواء الأمريكية على قسطرة ارتفاع ضغط الدم من شركة مدترونيك"
-        },
-        {
-          "title": "Medtronic (MDT) Completed The First Restoria Pacemaker Implant At A UK Hospital",
-          "url": "https://finance.yahoo.com/healthcare/articles/medtronic-mdt-completed-first-restoria-130633772.html",
-          "provider": "Simply Wall St.",
-          "time_utc": "2026-11-29 13:06",
-          "title_ar": "أكملت شركة Medtronic (MDT) أول عملية زرع جهاز تنظيم ضربات القلب Restoria في أحد مستشفيات المملكة المتحدة"
-        }
-      ],
-      "news_src": "yahoo",
-      "stars": 5,
-      "reasons": [
-        "rs80",
-        "rsi5",
-        "no_crash",
-        "above200"
-      ],
-      "pattern": "rsi2"
-    },
-    {
-      "symbol": "DOCS",
-      "sector": "Health Care",
-      "close": 28.94,
-      "change_pct": -2.23,
-      "rvol": 0.96,
-      "adr_pct": 4.46,
-      "rsi2": 7.9,
-      "tradingview": "https://www.tradingview.com/chart/?symbol=DOCS",
-      "order": {
-        "type": "open",
-        "entry": 28.94,
-        "stop": 28.74,
-        "risk_pct": 0.71,
-        "target_2r": 29.35,
-        "shares_per_100": 487
-      },
-      "rs_pct": 85,
-      "dist200_pct": 15.1,
-      "halal": "✅ متوافق مبدئياً (الديون 0.2%، النقد 13.9%) — أكّد الدخل المحرّم في Zoya",
-      "halal_status": "pass",
-      "debt_pct": 0.2,
-      "cash_pct": 13.9,
-      "earnings_date": "2027-02-04",
+      "debt_pct": 28.5,
+      "cash_pct": 4.8,
+      "earnings_date": "2027-02-05",
       "earnings_in_days": 65,
       "news": [
         {
-          "title": "Doximity, Inc. (NYSE:DOCS) Stock Has Consensus Price Target of $30.59",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQYVlDdUNWU0hzajMzd3lVMWx6Y3lQTGpqaExKNlBqYmdvWm9hWkRTbU44a1lWUTNCc2FOU1VLdUV1N0NqbVVnX1dXOGRKTFo3QzViYlZXU2hfUERYazRXLWI4eHRfaFczSGpqNTRyTlpyQVl1ZFhndUotMjVneHoxbWd1VHBQQm9OTE8yVl9NRF9HZVlZem94cHdTRUJ4MVhmRFRiNnJlb2c5VW1jN0FQNFB5VzlqU3NhV0VPbGpPMGNYQWVZMkE?oc=5",
+          "title": "Biogen Awaits Key Lupus Trial Results as CEO Sees Potential for 2028 Launches",
+          "url": "https://finance.yahoo.com/healthcare/articles/biogen-awaits-key-lupus-trial-201210825.html",
           "provider": "MarketBeat",
-          "time_utc": "2026-12-01 09:42",
-          "title_ar": "Doximity, Inc. (NYSE:DOCS) سعر السهم المستهدف هو 30.59 دولارًا أمريكيًا"
-        },
-        {
-          "title": "Doximity Inc (NYSE:DOCS) Share Price, Forecast & Analysis",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBKaGhCeVJfdi02bFdzUkZJWV9PS1VyV3VUdURWZ1VhbUR4X2FDYngtNmJDdXM5RnE2YlVzaDh3OFZxTVF6QzZER05oMjBVVWNXVnhr?oc=5",
-          "provider": "Stocks Down Under",
-          "time_utc": "2026-11-30 21:00",
-          "title_ar": "Doximity Inc (NYSE:DOCS) سعر السهم والتنبؤات والتحليلات"
+          "time_utc": "2026-11-30 20:12",
+          "title_ar": "تنتظر شركة Biogen النتائج الرئيسية لتجارب مرض الذئبة حيث يرى الرئيس التنفيذي إمكانية إطلاقها في عام 2028"
         }
       ],
-      "news_src": "google",
+      "news_src": "yahoo",
       "stars": 4,
       "reasons": [
-        "rs80",
-        "no_crash",
-        "above200"
+        "quiet",
+        "short_ma",
+        "tight"
       ],
-      "pattern": "rsi2"
+      "pattern": "pullback"
     },
     {
-      "symbol": "BJ",
-      "sector": "Consumer Staples",
-      "close": 98.67,
-      "change_pct": -1.83,
-      "rvol": 1.36,
-      "adr_pct": 2.69,
-      "rsi2": 8.9,
-      "tradingview": "https://www.tradingview.com/chart/?symbol=BJ",
+      "symbol": "MSFT",
+      "sector": "Information Technology",
+      "close": 474.35,
+      "change_pct": -0.23,
+      "rvol": 0.3,
+      "adr_pct": 2.99,
+      "rsi2": 6.4,
+      "tradingview": "https://www.tradingview.com/chart/?symbol=MSFT",
       "order": {
         "type": "open",
-        "entry": 98.67,
-        "stop": 97.56,
-        "risk_pct": 1.12,
-        "target_2r": 100.89,
-        "shares_per_100": 90
+        "entry": 474.35,
+        "stop": 468.07,
+        "risk_pct": 1.32,
+        "target_2r": 486.92,
+        "shares_per_100": 15
       },
-      "rs_pct": 67,
-      "dist200_pct": 3.1,
-      "halal": "✅ متوافق مبدئياً (الديون 23.8%، النقد 0.3%) — أكّد الدخل المحرّم في Zoya",
+      "rs_pct": 65,
+      "dist200_pct": 6.6,
+      "halal": "✅ متوافق مبدئياً (الديون 4.1%، النقد 2.0%) — أكّد الدخل المحرّم في Zoya",
       "halal_status": "pass",
-      "debt_pct": 23.8,
-      "cash_pct": 0.3,
-      "earnings_date": "2027-03-04",
-      "earnings_in_days": 93,
+      "debt_pct": 4.1,
+      "cash_pct": 2.0,
+      "earnings_date": "2027-01-27",
+      "earnings_in_days": 56,
       "news": [
         {
-          "title": "BJ's Wholesale Club (NYSE:BJ) Stock: Insider William Werner Sells 10,000 Shares",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQc1h0R3ZadU42QlY0NjZkWkRYME9BVUFSSjFZbmlZTmxkMGFCbmJaR2FqZjN4OFpUUENwWGFRSlVWZHRYOWVCV0cyTEVib3FTdTdxWHJzUkNNd3ZvZUZCYnFkakhNeGlFajZKR090R0dwMF9KR1FMN296dE81cVR5YmRqNU5kUVMySWpLVG53MF9xbURka2h1NzgxN2pfc2x1VmFDQ3dob2VISy1YN1Y1Sl9aTHZZV2ZfcHBLSUE4bHBYMHdGY0lHVk5IQzV0V19Mamc?oc=5",
-          "provider": "MarketBeat",
-          "time_utc": "2026-11-30 22:15",
-          "title_ar": "سهم BJ's Wholesale Club (NYSE:BJ): المطلع ويليام ويرنر يبيع 10000 سهم"
+          "title": "Microsoft Stock At Risk Of Giving Up Gains Amid Potential 'AI Winter'. Is Microsoft A Sell Now?",
+          "url": "https://www.investors.com/research/microsoft-msft-stock-buy-now-december-2026/?src=A00220&yptr=yahoo",
+          "provider": "Investor's Business Daily",
+          "time_utc": "2026-12-02 17:11",
+          "title_ar": "أسهم Microsoft معرضة لخطر التخلي عن المكاسب وسط \"شتاء الذكاء الاصطناعي\" المحتمل. هل مايكروسوفت تبيع الآن؟"
         },
         {
-          "title": "After selling 10,000 shares, BJ’s Wholesale Club (BJ) EVP Werner holds 40,160 shares directly.",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUDkzbVhUODFWU185bXhKWVJ0akV5b2VaUVVhTXVwM00wcVlodzVhY08wNmlSQl9xQXRqanZPb0gzRDY3VF84ZkJEWnB1eUQ1MlZQSW1NRUdFSzVUV1FpWTBXTXBId3MtVkpVang2YVV3emFaalFEZmtyd2hEN3BPaTJIaVQtWXNXRXRscDBCa1NCSVVILVFfaFBycGpOLU15QnE1dDByNnNlREQ1bW4tZjdfQmpTNW1MZjlmWTE3N0pZQQ?oc=5",
-          "provider": "Stock Titan",
-          "time_utc": "2026-11-30 21:13",
-          "title_ar": "بعد بيع 10,000 سهم، يمتلك EVP Werner في BJ's Wholesale Club (BJ) 40,160 سهمًا بشكل مباشر."
+          "title": "Microsoft Stock Could Be Undervalued Heading Into 2027",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-stock-could-undervalued-heading-153327825.html",
+          "provider": "24/7 Wall St.",
+          "time_utc": "2026-12-02 15:33",
+          "title_ar": "يمكن أن تكون أسهم Microsoft مقومة بأقل من قيمتها مع اقتراب عام 2027"
         }
       ],
-      "news_src": "google",
-      "stars": 2,
+      "news_src": "yahoo",
+      "stars": 3,
       "reasons": [
-        "no_crash"
+        "no_crash",
+        "above200"
       ],
       "pattern": "rsi2"
     }
   ],
   "radar": [
     {
-      "symbol": "CPRT",
-      "sector": "Industrials",
-      "close": 31.95,
-      "change_pct": -3.77,
-      "rvol": 1.56,
-      "adr_pct": 3.08,
-      "rsi2": 21.8,
-      "tradingview": "https://www.tradingview.com/chart/?symbol=CPRT",
-      "company": "Copart, Inc.",
-      "when": "before_open",
-      "report_date": "2026-12-01",
-      "eps_est": 0.39,
+      "symbol": "CRM",
+      "sector": "Information Technology",
+      "close": 194.01,
+      "change_pct": -0.25,
+      "rvol": 0.39,
+      "adr_pct": 3.75,
+      "rsi2": 40.2,
+      "tradingview": "https://www.tradingview.com/chart/?symbol=CRM",
+      "company": "Salesforce, Inc.",
+      "when": "after_close_today",
+      "report_date": "2026-12-02",
+      "eps_est": 3.45,
       "eps_act": null,
       "surprise_pct": null,
-      "gap_trigger": 33.23,
+      "gap_trigger": 201.77,
       "uptrend": false,
-      "dist_high_pct": -23.5,
-      "rs_pct": 45,
-      "halal": "✅ متوافق مبدئياً (الديون 0.2%، النقد 10.5%) — أكّد الدخل المحرّم في Zoya",
+      "dist_high_pct": -27.6,
+      "rs_pct": 49,
+      "halal": "✅ متوافق مبدئياً (الديون 20.4%، النقد 5.5%) — أكّد الدخل المحرّم في Zoya",
       "halal_status": "pass",
-      "debt_pct": 0.2,
-      "cash_pct": 10.5,
+      "debt_pct": 20.4,
+      "cash_pct": 5.5,
       "ah_pct": null,
-      "earnings_date": "2026-12-01",
+      "earnings_date": "2026-12-02",
       "earnings_in_days": 0,
       "news": [
         {
-          "title": "Copart, Inc. $CPRT Stock: Goldman Sachs Group Inc. Reduces Holdings",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWGwyTTBCR1BpdkF0eFp5MkszTmJKNWNyamtsSnVlTUtyVWlabmFmNzZrWjE4cmc3UmlpSEZfQW9uVmRrbHFWQ3JtVk9HVmNrR2t0ODFEcXZ3cVZpT3d6R3lmS1huVzVCM1piODhhYmpfSWlRaUtxbm1LSlNYT2xRMG1mcTNFcGdyUTRZcXhGWWRoTkplRmZ6WGJiVFNlNWRaeWFsNzlQdzRwYXljNlFTS3NaLXNLU3NLZldsTkpGWFM?oc=5",
-          "provider": "MarketBeat",
-          "time_utc": "2026-12-01 09:07",
-          "title_ar": "سهم Copart, Inc. $CPRT: شركة Goldman Sachs Group Inc. تقلل من ممتلكاتها"
+          "title": "CRM Stock: 3 Big Reasons Salesforce Could Be Ready for Its Next Bull Run",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/crm-stock-3-big-reasons-163354049.html",
+          "provider": "24/7 Wall St.",
+          "time_utc": "2026-12-02 16:33",
+          "title_ar": "مخزون CRM: 3 أسباب رئيسية تجعل Salesforce جاهزة للانطلاقة الصاعدة التالية"
         },
         {
-          "title": "A program Deo directed at a real estate firm delivered $550 million in savings, he says. He has joined Copart.",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbklIeGt3cmF2YW43UDZLM0tIZ3BBQmpOUDB0NWE0azRvcnR6TVpIbndTUXJObnlHYjEzN1diNzd4QkZmR1VPZ2ZtVVFGcFdnV1ZTazQ0NTF0MkREMFpzQWdoTU8wT2szUmtHMG50ajI1S2FfdDgxbjdXUC1qSEZVbkp4NUUwdVpTSlEwZXpEYm1pRVZnMGloeGtiYm4waDZrNEh5Y1NCeFpYOXBQekVqX3c2REVPREtYUXU0UVNn?oc=5",
-          "provider": "Stock Titan",
-          "time_utc": "2026-12-01 07:51",
-          "title_ar": "ويقول إن برنامج Deo الموجه إلى شركة عقارية حقق مدخرات بقيمة 550 مليون دولار. لقد انضم إلى كوبارت."
+          "title": "Salesforce (CRM) Stock Fair Value Edges Lower As Analysts Split On AI And Braze",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/salesforce-crm-stock-fair-value-131200804.html",
+          "provider": "Simply Wall St.",
+          "time_utc": "2026-12-02 13:12",
+          "title_ar": "انخفضت القيمة العادلة لسهم Salesforce (CRM) مع انقسام المحللين حول الذكاء الاصطناعي والنحاس"
+        }
+      ],
+      "news_src": "yahoo",
+      "stars": 1,
+      "reasons": []
+    },
+    {
+      "symbol": "HRL",
+      "sector": "Consumer Staples",
+      "close": 22.06,
+      "change_pct": -0.65,
+      "rvol": 0.75,
+      "adr_pct": 2.68,
+      "rsi2": 3.0,
+      "tradingview": "https://www.tradingview.com/chart/?symbol=HRL",
+      "company": "Hormel Foods Corporation",
+      "when": "before_open",
+      "report_date": "2026-12-03",
+      "eps_est": 0.37,
+      "eps_act": null,
+      "surprise_pct": null,
+      "gap_trigger": 22.94,
+      "uptrend": false,
+      "dist_high_pct": -15.3,
+      "rs_pct": 42,
+      "halal": "✅ متوافق مبدئياً (الديون 18.7%، النقد 5.7%) — أكّد الدخل المحرّم في Zoya",
+      "halal_status": "pass",
+      "debt_pct": 18.7,
+      "cash_pct": 5.7,
+      "ah_pct": null,
+      "earnings_date": "2026-12-03",
+      "earnings_in_days": 1,
+      "news": [
+        {
+          "title": "Hormel Foods (HRL) Stock Still Looks Rich Despite Its 61st Dividend Raise",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQNk5IN21HeW9BeTNzN3ktUXk1STBXUnBvV3RSbmJCQjVEeURDTXlBeG5kQXpRdDhZS09Fck5jRWdza1kyci1qMERReXZLalZkQml3em1Ecy1DX3ZZeWRCeFdEYmVjaWk3cl9Hd2VMY1ByUlpJdzlCQlpMeTBneER0bUd2czVNWHFZSGZLTnBYT2d3MFBJS010M2laZG90QXJBM1VtOW1tSzhHUnEtRm14NGNYY3pQeHFNVGpYa3hYNTNzVnJJMUhXMTNCcllZZENoYW5oWVhxUGjSAd4BQVVfeXFMT2JvYU1hSlFNczdBMDc5cUhnRHB5aTB5WFZYR2dMbUNtRU5PQktDSnZPMElnUExqR3BUbU5jcWNaandnUmZIWGNDb0pnbmlwa3dFSDg4ck1XdlpiNUdYSmt1WGhUX1Vha3Yzc2R2ejh4V1BHZjQzRTZhNTlEb1lCdXI2NmtXZHA2U25JZWZOOUgtOU1uSE96WXBsc1ljMDVzcGJLSjJZXzloT0pMWU5keEdXNlI3eWpUamMxMjJJay1ybTBYV25Lbk9IME8zQTJVUTdNRmJLM3ZiVVR6MmRB?oc=5",
+          "provider": "Simply Wall St",
+          "time_utc": "2026-12-02 15:12",
+          "title_ar": "لا يزال سهم Hormel Foods (HRL) يبدو غنيًا على الرغم من زيادة أرباحه الـ 61"
+        },
+        {
+          "title": "Hormel Foods earnings up next as Brakebush deal reshapes outlook By Investing.com",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWVhXVFowSW9wLWhiXy05S2FxMTA2UFRUckdsdVN5Y0FpQ19hMklJZmhkNk5fcnoxd1V6b19VMVRjNjAwWnAtX0x2MVJVYnNGUjJzSkY5NDZjUnQwaFhWZWdITzFjMElGV0FPUHdMamZuVkNqYUlEYnZXZTA1WGVRQm42cFY4Z0FxYk1LSDlnbVdlOENVTF8zYWRsMGVKYWJHSm8teUEtU1VsOGdrTHE3SHNwbDhaalB1aFM4Sk9EN2t5S00?oc=5",
+          "provider": "Investing.com South Africa",
+          "time_utc": "2026-12-02 15:00",
+          "title_ar": "أرباح Hormel Foods ترتفع بعد صفقة Brakebush التي أعادت تشكيل التوقعات بواسطة Investing.com"
         }
       ],
       "news_src": "google",
