@@ -1,108 +1,160 @@
 {
-  "date": "2026-12-02",
-  "generated_utc": "2026-12-02 17:30",
+  "date": "2026-12-03",
+  "generated_utc": "2026-12-03 21:36",
   "market": {
     "ok": true,
-    "spy": 739.61,
-    "spy_sma200": 731.89
+    "spy": 739.18,
+    "spy_sma200": 732.18
   },
   "counts": {
-    "ep": 0,
-    "rsi2": 3,
+    "ep": 1,
+    "rsi2": 8,
     "pullback": 2,
-    "breakout": 10,
-    "radar": 2,
-    "watch": 0
+    "breakout": 9,
+    "radar": 5,
+    "watch": 1
   },
   "halal_excluded": {
     "ep": 0,
-    "rsi2": 7,
-    "pullback": 13,
-    "breakout": 9,
-    "radar": 4,
-    "watch": 1
+    "rsi2": 8,
+    "pullback": 8,
+    "breakout": 6,
+    "radar": 0,
+    "watch": 2
   },
   "patterns": {
-    "ep": [],
-    "rsi2": [
+    "ep": [
       {
-        "symbol": "CAH",
+        "symbol": "BIIB",
         "sector": "Health Care",
-        "close": 264.06,
-        "change_pct": -0.46,
-        "rvol": 0.55,
-        "adr_pct": 2.59,
-        "rsi2": 4.5,
-        "tradingview": "https://www.tradingview.com/chart/?symbol=CAH",
+        "close": 308.25,
+        "change_pct": 18.71,
+        "rvol": 4.45,
+        "adr_pct": 3.75,
+        "rsi2": 96.3,
+        "tradingview": "https://www.tradingview.com/chart/?symbol=BIIB",
+        "days_since_gap": 0,
+        "gap_pct": 18.7,
+        "gap_vol_x": 4.8,
+        "gap_day_high": 309.13,
+        "gap_day_low": 271.0,
+        "pre_run_pct": 22.2,
+        "rs_pct": 96,
         "order": null,
-        "rs_pct": 89,
-        "dist200_pct": 15.9,
-        "halal": "✅ متوافق مبدئياً (الديون 24.4%، النقد 14.6%) — أكّد الدخل المحرّم في Zoya",
+        "halal": "✅ متوافق مبدئياً (الديون 28.5%، النقد 4.8%) — أكّد الدخل المحرّم في Zoya",
         "halal_status": "pass",
-        "debt_pct": 24.4,
-        "cash_pct": 14.6,
-        "earnings_date": "2027-02-04",
+        "debt_pct": 28.5,
+        "cash_pct": 4.8,
+        "earnings_date": "2027-02-05",
         "earnings_in_days": 64,
         "news": [
           {
-            "title": "Wall Street Bulls Look Optimistic About Cardinal (CAH): Should You Buy?",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-bulls-look-optimistic-133003481.html",
-            "provider": "Zacks",
-            "time_utc": "2026-12-01 13:30",
-            "title_ar": "يبدو الثيران في وول ستريت متفائلين بشأن الكاردينال (CAH): هل يجب عليك الشراء؟"
+            "title": "One Of Biogen's Lupus Studies Missed Its Mark. So, Why Did Shares Fly 19%?",
+            "url": "https://www.investors.com/news/technology/biogen-stock-lupus-treatment/?src=A00220&yptr=yahoo",
+            "provider": "Investor's Business Daily",
+            "time_utc": "2026-12-03 21:10",
+            "title_ar": "إحدى دراسات مرض الذئبة التي أجرتها شركة بيوجين أخطأت علامتها. إذًا، لماذا ارتفعت الأسهم بنسبة 19%؟"
           },
           {
-            "title": "What Makes Cardinal Health (CAH) a Strong Momentum Stock: Buy Now?",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/makes-cardinal-health-cah-strong-160003658.html",
-            "provider": "Zacks",
-            "time_utc": "2026-11-30 16:00",
-            "title_ar": "ما الذي يجعل سهم Cardinal Health (CAH) بمثابة زخم قوي: اشترِ الآن؟"
+            "title": "Biogen’s Lupus Trial Hits a Snag—Yet the Stock Is Having Its Best Day Since 2022",
+            "url": "https://www.barrons.com/articles/biogen-lupus-drug-stock-price-221074c2?siteid=yhoof2&yptr=yahoo",
+            "provider": "Barrons.com",
+            "time_utc": "2026-12-03 18:21",
+            "title_ar": "تواجه تجربة مرض الذئبة في Biogen عقبة - ومع ذلك فإن السهم يمر بأفضل يوم له منذ عام 2022"
           }
         ],
         "news_src": "yahoo",
-        "stars": 5,
+        "stars": 2,
         "reasons": [
-          "rs80",
+          "fresh"
+        ]
+      }
+    ],
+    "rsi2": [
+      {
+        "symbol": "CTAS",
+        "sector": "Industrials",
+        "close": 218.39,
+        "change_pct": -2.35,
+        "rvol": 1.84,
+        "adr_pct": 2.17,
+        "rsi2": 2.8,
+        "tradingview": "https://www.tradingview.com/chart/?symbol=CTAS",
+        "order": {
+          "type": "open",
+          "entry": 218.39,
+          "stop": 214.54,
+          "risk_pct": 1.76,
+          "target_2r": 226.09,
+          "shares_per_100": 25
+        },
+        "rs_pct": 79,
+        "dist200_pct": 13.2,
+        "halal": "✅ متوافق مبدئياً (الديون 3.6%، النقد 0.5%) — أكّد الدخل المحرّم في Zoya",
+        "halal_status": "pass",
+        "debt_pct": 3.6,
+        "cash_pct": 0.5,
+        "earnings_date": "2026-12-17",
+        "earnings_in_days": 14,
+        "news": [
+          {
+            "title": "Cintas Falls 2% as FTC and Canada Move to Block $5.5 Billion UniFirst Deal",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/cintas-falls-2-ftc-canada-145642779.html",
+            "provider": "TIKR",
+            "time_utc": "2026-12-03 14:56",
+            "title_ar": "انخفض سهم Cintas بنسبة 2٪ مع تحرك FTC وكندا لمنع صفقة UniFirst بقيمة 5.5 مليار دولار"
+          },
+          {
+            "title": "Update: Cintas Vows to Fight US, Canadian Efforts to Block $5.5 Billion UniFirst Deal",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/cintas-vows-fight-us-canadian-122313188.html",
+            "provider": "MT Newswires",
+            "time_utc": "2026-12-03 12:23",
+            "title_ar": "تحديث: سينتاس تتعهد بمحاربة الجهود الأمريكية والكندية لمنع صفقة UniFirst بقيمة 5.5 مليار دولار"
+          }
+        ],
+        "news_src": "yahoo",
+        "stars": 4,
+        "reasons": [
           "rsi5",
           "no_crash",
           "above200"
         ]
       },
       {
-        "symbol": "TSCO",
-        "sector": "Consumer Discretionary",
-        "close": 37.72,
-        "change_pct": -2.32,
-        "rvol": 0.3,
-        "adr_pct": 3.41,
-        "rsi2": 7.9,
-        "tradingview": "https://www.tradingview.com/chart/?symbol=TSCO",
+        "symbol": "GILD",
+        "sector": "Health Care",
+        "close": 171.8,
+        "change_pct": -1.38,
+        "rvol": 0.82,
+        "adr_pct": 2.52,
+        "rsi2": 5.4,
+        "tradingview": "https://www.tradingview.com/chart/?symbol=GILD",
         "order": null,
-        "rs_pct": 86,
-        "dist200_pct": 5.2,
-        "halal": "✅ متوافق مبدئياً (الديون 26.5%، النقد 0.8%) — أكّد الدخل المحرّم في Zoya",
+        "rs_pct": 89,
+        "dist200_pct": 20.8,
+        "halal": "✅ متوافق مبدئياً (الديون 19.4%، النقد 5.9%) — أكّد الدخل المحرّم في Zoya",
         "halal_status": "pass",
-        "debt_pct": 26.5,
-        "cash_pct": 0.8,
-        "earnings_date": "2027-01-28",
-        "earnings_in_days": 57,
+        "debt_pct": 19.4,
+        "cash_pct": 5.9,
+        "earnings_date": "2027-02-09",
+        "earnings_in_days": 68,
         "news": [
           {
-            "title": "Can Tractor Supply (NASDAQ:TSCO) Maintain Its Competitive Edge in Retail?",
-            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYVFMeGhiVXd4QVdfYlFpZTZ2TGVicWdlU1B4emhFS0QxaGU5MG9icWF1MmdrVGF3MnlsUm5ZeXdERU0xMzR4LThVZ1hVUmV4QjhlV2JvVF90LTk2eFp2ZHZtaHBMSU5ITlJKY3pnSjZ6RWhIMmE5OTRmTVFCWnQwQkNfc1dSQUlQN01fVmVtWmNPOE03eTk5MEsxeV9fZ1JyUVdFaVlWTkxwcTRab2QweA?oc=5",
-            "provider": "Kalkine Media",
-            "time_utc": "2026-12-01 22:27",
-            "title_ar": "هل تستطيع شركة Tractor Supply (NASDAQ:TSCO) الحفاظ على قدرتها التنافسية في مجال البيع بالتجزئة؟"
+            "title": "Gilead's Cancer-Treatment Data Unlikely to Outshine Rival Carvykti, RBC Says",
+            "url": "https://finance.yahoo.com/healthcare/articles/gilead-apos-cancer-treatment-data-183533136.html",
+            "provider": "MT Newswires",
+            "time_utc": "2026-12-03 18:35",
+            "title_ar": "يقول RBC إن بيانات علاج السرطان الخاصة بشركة جلعاد من غير المرجح أن تتفوق على منافسها كارفيكتي"
           },
           {
-            "title": "Tractor Supply Company (TSCO) Stock Price, News, Quote & History",
-            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5kbnJRQkplZDYzOWJvVm5tZHdjLU03TkJhbzdSNjJObWFNbDVpNE5yU0Mtb0hTczduN1FfVG9CUW41Z3BRcWVqR0N4Ri1kRVd0SUE?oc=5",
-            "provider": "Yahoo! Finance Canada",
-            "time_utc": "2026-12-01 14:08",
-            "title_ar": "سعر سهم شركة توريد الجرارات (TSCO) والأخبار والاقتباس والتاريخ"
+            "title": "Is Gilead Sciences Stock Outperforming the Nasdaq?",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/gilead-sciences-stock-outperforming-nasdaq-130206371.html",
+            "provider": "Barchart",
+            "time_utc": "2026-12-03 13:02",
+            "title_ar": "هل يتفوق سهم جلعاد ساينسز على مؤشر ناسداك؟"
           }
         ],
-        "news_src": "google",
+        "news_src": "yahoo",
         "stars": 4,
         "reasons": [
           "rs80",
@@ -111,44 +163,140 @@
         ]
       },
       {
-        "symbol": "MSFT",
-        "sector": "Information Technology",
-        "close": 474.35,
-        "change_pct": -0.23,
-        "rvol": 0.3,
-        "adr_pct": 2.99,
-        "rsi2": 6.4,
-        "tradingview": "https://www.tradingview.com/chart/?symbol=MSFT",
+        "symbol": "EBAY",
+        "sector": "Consumer Discretionary",
+        "close": 107.39,
+        "change_pct": -1.52,
+        "rvol": 1.52,
+        "adr_pct": 3.36,
+        "rsi2": 3.9,
+        "tradingview": "https://www.tradingview.com/chart/?symbol=EBAY",
         "order": {
           "type": "open",
-          "entry": 474.35,
-          "stop": 468.07,
-          "risk_pct": 1.32,
-          "target_2r": 486.92,
-          "shares_per_100": 15
+          "entry": 107.39,
+          "stop": 104.22,
+          "risk_pct": 2.95,
+          "target_2r": 113.73,
+          "shares_per_100": 31
         },
-        "rs_pct": 65,
-        "dist200_pct": 6.6,
-        "halal": "✅ متوافق مبدئياً (الديون 4.1%، النقد 2.0%) — أكّد الدخل المحرّم في Zoya",
+        "rs_pct": 44,
+        "dist200_pct": 0.4,
+        "halal": "✅ متوافق مبدئياً (الديون 21.4%، النقد 5.9%) — أكّد الدخل المحرّم في Zoya",
         "halal_status": "pass",
-        "debt_pct": 4.1,
-        "cash_pct": 2.0,
-        "earnings_date": "2027-01-27",
+        "debt_pct": 21.4,
+        "cash_pct": 5.9,
+        "earnings_date": "2027-02-24",
+        "earnings_in_days": 83,
+        "news": [
+          {
+            "title": "eBay Inc. (EBAY) stock price, news, quote and history",
+            "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBNWF9OOGREVUVQeTl6TURvd2V0Z0tnVVJnNXlaUXhGb1d4VC1OS3dxWFJONVpJcnU1UmxFQXJzTDZXalJFSzdySldSVHIxTlRBbXcxV3JyMjMyR3ZpekNqck1n?oc=5",
+            "provider": "Yahoo Finance Australia",
+            "time_utc": "2026-12-02 18:58",
+            "title_ar": "(EBAY) سعر السهم والأخبار والاقتباس والتاريخ"
+          },
+          {
+            "title": "eBay Inc. (EBAY) Stock Price, News, Quote & History",
+            "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1IU1lMM3ZYUlh0a1oyTHZENjNPLUxueF96YlJOX1JERElTLUJlWUNWeUc1R0FsOVNFUnFlU0FXSVlKbjhfd3FGbThUWjVEcUNsVGRlVFp5bC1NMDdDZk5IUVV3?oc=5",
+            "provider": "Yahoo! Finance Canada",
+            "time_utc": "2026-12-01 15:51",
+            "title_ar": "(EBAY) سعر السهم والأخبار والاقتباس والتاريخ"
+          }
+        ],
+        "news_src": "google",
+        "stars": 3,
+        "reasons": [
+          "rsi5",
+          "no_crash"
+        ]
+      },
+      {
+        "symbol": "AAPL",
+        "sector": "Information Technology",
+        "close": 346.85,
+        "change_pct": -1.17,
+        "rvol": 0.76,
+        "adr_pct": 2.05,
+        "rsi2": 6.2,
+        "tradingview": "https://www.tradingview.com/chart/?symbol=AAPL",
+        "order": {
+          "type": "open",
+          "entry": 346.85,
+          "stop": 343.72,
+          "risk_pct": 0.9,
+          "target_2r": 353.11,
+          "shares_per_100": 31
+        },
+        "rs_pct": 66,
+        "dist200_pct": 13.3,
+        "halal": "✅ متوافق مبدئياً (الديون 2.7%، النقد 1.6%) — أكّد الدخل المحرّم في Zoya",
+        "halal_status": "pass",
+        "debt_pct": 2.7,
+        "cash_pct": 1.6,
+        "earnings_date": "2027-01-28",
         "earnings_in_days": 56,
         "news": [
           {
-            "title": "Microsoft Stock At Risk Of Giving Up Gains Amid Potential 'AI Winter'. Is Microsoft A Sell Now?",
-            "url": "https://www.investors.com/research/microsoft-msft-stock-buy-now-december-2026/?src=A00220&yptr=yahoo",
-            "provider": "Investor's Business Daily",
-            "time_utc": "2026-12-02 17:11",
-            "title_ar": "أسهم Microsoft معرضة لخطر التخلي عن المكاسب وسط \"شتاء الذكاء الاصطناعي\" المحتمل. هل مايكروسوفت تبيع الآن؟"
+            "title": "Apple (NASDAQ:AAPL) Stock: OpenAI Trade Secrets Fight Grows as Shares Ease Back",
+            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZHYyeDlaSXJxVTdlaVZIQ05ER3B2MkdfZzdQV0prd2pMTk1tczRLYnlZakc3Y01lRDV1eUY4TVNGWjU0cFo5RWhaU1BROVpyQnZKSVh2S1BybU9ONE5ER3pGY0hDaG51azNycXpZZTJsU3A4WklXdWhTVDhKZVFmZEJZb1ZsR1hBd29ScUNtZUd4N1FpNDVTY1Jlckh6V3ltTDVzSmlLN1FBbmpBVDVzdzdMdnc?oc=5",
+            "provider": "Kalkine",
+            "time_utc": "2026-12-03 19:19",
+            "title_ar": "سهم Apple (NASDAQ:AAPL): معركة الأسرار التجارية لـ OpenAI تنمو مع تراجع الأسهم"
           },
           {
-            "title": "Microsoft Stock Could Be Undervalued Heading Into 2027",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-stock-could-undervalued-heading-153327825.html",
-            "provider": "24/7 Wall St.",
-            "time_utc": "2026-12-02 15:33",
-            "title_ar": "يمكن أن تكون أسهم Microsoft مقومة بأقل من قيمتها مع اقتراب عام 2027"
+            "title": "Apple (Securitize Tokenized Stock) (AAPL) Price, MarketCap, Charts and Fundamentals Info",
+            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE02TlFxcHZvZmc1UkRqSzJwRUM0MTVRSEFPV3IzVXIxdldDWlNBWUNwR2JmSlpwVk50aEl6cFp3OEtKTWtabDF5YjdtODhBbXlmQzhYY0stZGgweWVtRER3b0p5aUtkWE1yRGgyUF9kVQ?oc=5",
+            "provider": "BeInCrypto",
+            "time_utc": "2026-12-03 07:17",
+            "title_ar": "Apple (أسهم توريق الرمز المميز) (AAPL) السعر وقيمة السوق والرسوم البيانية والمعلومات الأساسية"
+          }
+        ],
+        "news_src": "google",
+        "stars": 3,
+        "reasons": [
+          "no_crash",
+          "above200"
+        ]
+      },
+      {
+        "symbol": "WMT",
+        "sector": "Consumer Staples",
+        "close": 126.04,
+        "change_pct": -0.47,
+        "rvol": 0.63,
+        "adr_pct": 2.12,
+        "rsi2": 6.4,
+        "tradingview": "https://www.tradingview.com/chart/?symbol=WMT",
+        "order": {
+          "type": "open",
+          "entry": 126.04,
+          "stop": 125.05,
+          "risk_pct": 0.79,
+          "target_2r": 128.02,
+          "shares_per_100": 101
+        },
+        "rs_pct": 60,
+        "dist200_pct": 6.2,
+        "halal": "✅ متوافق مبدئياً (الديون 10.1%، النقد 1.5%) — أكّد الدخل المحرّم في Zoya",
+        "halal_status": "pass",
+        "debt_pct": 10.1,
+        "cash_pct": 1.5,
+        "earnings_date": "2027-02-18",
+        "earnings_in_days": 77,
+        "news": [
+          {
+            "title": "Walmart (WMT) Adds Four Texas Clubs As Mexico AI Store Rollout Expands",
+            "url": "https://finance.yahoo.com/technology/ai/articles/walmart-wmt-adds-four-texas-171249418.html",
+            "provider": "Simply Wall St.",
+            "time_utc": "2026-12-03 17:12",
+            "title_ar": "تضيف Walmart (WMT) أربعة أندية في تكساس مع توسع طرح متجر الذكاء الاصطناعي في المكسيك"
+          },
+          {
+            "title": "Walmart's Biggest India Investment Enters New Chapter",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/walmarts-biggest-india-investment-enters-154718451.html",
+            "provider": "GuruFocus.com",
+            "time_utc": "2026-12-03 15:47",
+            "title_ar": "أكبر استثمار لشركة Walmart في الهند يدخل فصلًا جديدًا"
           }
         ],
         "news_src": "yahoo",
@@ -161,82 +309,87 @@
     ],
     "pullback": [
       {
-        "symbol": "DOCU",
-        "sector": "Information Technology",
-        "close": 80.13,
-        "change_pct": 2.96,
-        "rvol": 0.33,
-        "adr_pct": 3.8,
-        "rsi2": 76.0,
-        "tradingview": "https://www.tradingview.com/chart/?symbol=DOCU",
-        "rs_pct": 96,
+        "symbol": "A",
+        "sector": "Health Care",
+        "close": 181.73,
+        "change_pct": -1.19,
+        "rvol": 0.67,
+        "adr_pct": 2.66,
+        "rsi2": 47.5,
+        "tradingview": "https://www.tradingview.com/chart/?symbol=A",
+        "rs_pct": 87,
         "near_ma": "ema10",
         "order": null,
-        "halal": "✅ متوافق مبدئياً (الديون 1.5%، النقد 6.4%) — أكّد الدخل المحرّم في Zoya",
+        "halal": "✅ متوافق مبدئياً (الديون 11.0%، النقد 4.7%) — أكّد الدخل المحرّم في Zoya",
         "halal_status": "pass",
-        "debt_pct": 1.5,
-        "cash_pct": 6.4,
-        "earnings_date": "2026-12-03",
-        "earnings_in_days": 1,
+        "debt_pct": 11.0,
+        "cash_pct": 4.7,
+        "earnings_date": "2027-02-24",
+        "earnings_in_days": 83,
         "news": [
           {
-            "title": "Docusign Stock Rallies 40% in 6 Months: Key Takeaways for Investors",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/docusign-stock-rallies-40-6-134700025.html",
-            "provider": "Zacks",
-            "time_utc": "2026-12-01 13:47",
-            "title_ar": "ارتفاع أسهم Docusign بنسبة 40% في 6 أشهر: النقاط الرئيسية للمستثمرين"
+            "title": "Agilent Technologies, Inc. (A) Stock Forecasts",
+            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNOGJxc1RWc1dSaFBqeWdGNGhseTVsdFpOM2gxRHlLNW5hOUtEcC1OMk1VQTVPTXU2amtaeEEzdkRMLXdjai1vRnluQVRMcVdTU0w4WFJwMUpEOHpvVGYwNDduUld3NTFCOUIyUmwycUl4ZV80a05yTHNibnJsSWViYkFfOUFET0VzTWN5cHhES3ZhU2s?oc=5",
+            "provider": "Yahoo! Finance Canada",
+            "time_utc": "2026-12-03 05:24",
+            "title_ar": "Agilent Technologies، Inc. (أ) توقعات الأسهم"
           },
           {
-            "title": "Dear DocuSign Stock Fans, Mark Your Calendars for December 3",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/dear-docusign-stock-fans-mark-193003259.html",
-            "provider": "Barchart",
-            "time_utc": "2026-11-29 19:30",
-            "title_ar": "أعزائي محبي أسهم DocuSign، حددوا تقاويمكم ليوم 3 ديسمبر"
+            "title": "Agilent Technologies, Inc. (A) Stock forecasts",
+            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSUNjY0ZjTHdZNXlrRU5iX003b3pqaTdoTkFJN0xKMnBLTlN0UlJlMTJzVlVzd3ZkdmxsdDhpSVNrOFFONjR4OWJya05JWVg1VGpyNjJyMGFIMHVTNXRvZ0dYOGtPc1NpZUlVX1BxQjRhUkJnMHpVNkIzQVphQWN1T0JhTU16NVpMOUFEaHFuM1BZWW8?oc=5",
+            "provider": "Yahoo Finance UK",
+            "time_utc": "2026-12-03 04:44",
+            "title_ar": "Agilent Technologies، Inc. (أ) توقعات الأسهم"
           }
         ],
-        "news_src": "yahoo",
+        "news_src": "google",
         "stars": 4,
         "reasons": [
-          "rs95",
           "quiet",
           "short_ma",
-          "tight",
-          "earnings_soon"
+          "tight"
         ]
       },
       {
-        "symbol": "BIIB",
+        "symbol": "ABBV",
         "sector": "Health Care",
-        "close": 258.36,
-        "change_pct": 1.08,
-        "rvol": 0.28,
-        "adr_pct": 3.22,
-        "rsi2": 47.8,
-        "tradingview": "https://www.tradingview.com/chart/?symbol=BIIB",
-        "rs_pct": 86,
+        "close": 285.6,
+        "change_pct": -0.21,
+        "rvol": 0.71,
+        "adr_pct": 2.39,
+        "rsi2": 25.5,
+        "tradingview": "https://www.tradingview.com/chart/?symbol=ABBV",
+        "rs_pct": 85,
         "near_ma": "ema10",
         "order": {
           "type": "buy_stop",
-          "entry": 261.82,
-          "stop": 255.19,
-          "risk_pct": 2.53,
-          "target_2r": 275.07,
-          "shares_per_100": 15,
-          "limit": 265.74
+          "entry": 287.5,
+          "stop": 283.37,
+          "risk_pct": 1.44,
+          "target_2r": 295.76,
+          "shares_per_100": 24,
+          "limit": 291.81
         },
-        "halal": "✅ متوافق مبدئياً (الديون 28.5%، النقد 4.8%) — أكّد الدخل المحرّم في Zoya",
+        "halal": "✅ متوافق مبدئياً (الديون 22.8%، النقد 3.0%) — أكّد الدخل المحرّم في Zoya",
         "halal_status": "pass",
-        "debt_pct": 28.5,
-        "cash_pct": 4.8,
-        "earnings_date": "2027-02-05",
-        "earnings_in_days": 65,
+        "debt_pct": 22.8,
+        "cash_pct": 3.0,
+        "earnings_date": "2027-02-03",
+        "earnings_in_days": 62,
         "news": [
           {
-            "title": "Biogen Awaits Key Lupus Trial Results as CEO Sees Potential for 2028 Launches",
-            "url": "https://finance.yahoo.com/healthcare/articles/biogen-awaits-key-lupus-trial-201210825.html",
-            "provider": "MarketBeat",
-            "time_utc": "2026-11-30 20:12",
-            "title_ar": "تنتظر شركة Biogen النتائج الرئيسية لتجارب مرض الذئبة حيث يرى الرئيس التنفيذي إمكانية إطلاقها في عام 2028"
+            "title": "Can Qulipta and Ubrelvy Expand AbbVie's Reach in the Migraine Market?",
+            "url": "https://finance.yahoo.com/healthcare/articles/qulipta-ubrelvy-expand-abbvies-reach-161600031.html",
+            "provider": "Zacks",
+            "time_utc": "2026-12-03 16:16",
+            "title_ar": "هل تستطيع شركتا Qulipta وUbrelvy توسيع نطاق وصول AbbVie إلى سوق الصداع النصفي؟"
+          },
+          {
+            "title": "What's Going To Happen With AbbVie Stock Soon?",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/whats-going-happen-abbvie-stock-150018577.html",
+            "provider": "Trefis",
+            "time_utc": "2026-12-03 15:00",
+            "title_ar": "ماذا سيحدث مع أسهم AbbVie قريبًا؟"
           }
         ],
         "news_src": "yahoo",
@@ -251,38 +404,45 @@
   },
   "orders": [
     {
-      "symbol": "BIIB",
+      "symbol": "ABBV",
       "sector": "Health Care",
-      "close": 258.36,
-      "change_pct": 1.08,
-      "rvol": 0.28,
-      "adr_pct": 3.22,
-      "rsi2": 47.8,
-      "tradingview": "https://www.tradingview.com/chart/?symbol=BIIB",
-      "rs_pct": 86,
+      "close": 285.6,
+      "change_pct": -0.21,
+      "rvol": 0.71,
+      "adr_pct": 2.39,
+      "rsi2": 25.5,
+      "tradingview": "https://www.tradingview.com/chart/?symbol=ABBV",
+      "rs_pct": 85,
       "near_ma": "ema10",
       "order": {
         "type": "buy_stop",
-        "entry": 261.82,
-        "stop": 255.19,
-        "risk_pct": 2.53,
-        "target_2r": 275.07,
-        "shares_per_100": 15,
-        "limit": 265.74
+        "entry": 287.5,
+        "stop": 283.37,
+        "risk_pct": 1.44,
+        "target_2r": 295.76,
+        "shares_per_100": 24,
+        "limit": 291.81
       },
-      "halal": "✅ متوافق مبدئياً (الديون 28.5%، النقد 4.8%) — أكّد الدخل المحرّم في Zoya",
+      "halal": "✅ متوافق مبدئياً (الديون 22.8%، النقد 3.0%) — أكّد الدخل المحرّم في Zoya",
       "halal_status": "pass",
-      "debt_pct": 28.5,
-      "cash_pct": 4.8,
-      "earnings_date": "2027-02-05",
-      "earnings_in_days": 65,
+      "debt_pct": 22.8,
+      "cash_pct": 3.0,
+      "earnings_date": "2027-02-03",
+      "earnings_in_days": 62,
       "news": [
         {
-          "title": "Biogen Awaits Key Lupus Trial Results as CEO Sees Potential for 2028 Launches",
-          "url": "https://finance.yahoo.com/healthcare/articles/biogen-awaits-key-lupus-trial-201210825.html",
-          "provider": "MarketBeat",
-          "time_utc": "2026-11-30 20:12",
-          "title_ar": "تنتظر شركة Biogen النتائج الرئيسية لتجارب مرض الذئبة حيث يرى الرئيس التنفيذي إمكانية إطلاقها في عام 2028"
+          "title": "Can Qulipta and Ubrelvy Expand AbbVie's Reach in the Migraine Market?",
+          "url": "https://finance.yahoo.com/healthcare/articles/qulipta-ubrelvy-expand-abbvies-reach-161600031.html",
+          "provider": "Zacks",
+          "time_utc": "2026-12-03 16:16",
+          "title_ar": "هل تستطيع شركتا Qulipta وUbrelvy توسيع نطاق وصول AbbVie إلى سوق الصداع النصفي؟"
+        },
+        {
+          "title": "What's Going To Happen With AbbVie Stock Soon?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/whats-going-happen-abbvie-stock-150018577.html",
+          "provider": "Trefis",
+          "time_utc": "2026-12-03 15:00",
+          "title_ar": "ماذا سيحدث مع أسهم AbbVie قريبًا؟"
         }
       ],
       "news_src": "yahoo",
@@ -295,47 +455,146 @@
       "pattern": "pullback"
     },
     {
-      "symbol": "MSFT",
-      "sector": "Information Technology",
-      "close": 474.35,
-      "change_pct": -0.23,
-      "rvol": 0.3,
-      "adr_pct": 2.99,
-      "rsi2": 6.4,
-      "tradingview": "https://www.tradingview.com/chart/?symbol=MSFT",
+      "symbol": "CTAS",
+      "sector": "Industrials",
+      "close": 218.39,
+      "change_pct": -2.35,
+      "rvol": 1.84,
+      "adr_pct": 2.17,
+      "rsi2": 2.8,
+      "tradingview": "https://www.tradingview.com/chart/?symbol=CTAS",
       "order": {
         "type": "open",
-        "entry": 474.35,
-        "stop": 468.07,
-        "risk_pct": 1.32,
-        "target_2r": 486.92,
-        "shares_per_100": 15
+        "entry": 218.39,
+        "stop": 214.54,
+        "risk_pct": 1.76,
+        "target_2r": 226.09,
+        "shares_per_100": 25
       },
-      "rs_pct": 65,
-      "dist200_pct": 6.6,
-      "halal": "✅ متوافق مبدئياً (الديون 4.1%، النقد 2.0%) — أكّد الدخل المحرّم في Zoya",
+      "rs_pct": 79,
+      "dist200_pct": 13.2,
+      "halal": "✅ متوافق مبدئياً (الديون 3.6%، النقد 0.5%) — أكّد الدخل المحرّم في Zoya",
       "halal_status": "pass",
-      "debt_pct": 4.1,
-      "cash_pct": 2.0,
-      "earnings_date": "2027-01-27",
-      "earnings_in_days": 56,
+      "debt_pct": 3.6,
+      "cash_pct": 0.5,
+      "earnings_date": "2026-12-17",
+      "earnings_in_days": 14,
       "news": [
         {
-          "title": "Microsoft Stock At Risk Of Giving Up Gains Amid Potential 'AI Winter'. Is Microsoft A Sell Now?",
-          "url": "https://www.investors.com/research/microsoft-msft-stock-buy-now-december-2026/?src=A00220&yptr=yahoo",
-          "provider": "Investor's Business Daily",
-          "time_utc": "2026-12-02 17:11",
-          "title_ar": "أسهم Microsoft معرضة لخطر التخلي عن المكاسب وسط \"شتاء الذكاء الاصطناعي\" المحتمل. هل مايكروسوفت تبيع الآن؟"
+          "title": "Cintas Falls 2% as FTC and Canada Move to Block $5.5 Billion UniFirst Deal",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/cintas-falls-2-ftc-canada-145642779.html",
+          "provider": "TIKR",
+          "time_utc": "2026-12-03 14:56",
+          "title_ar": "انخفض سهم Cintas بنسبة 2٪ مع تحرك FTC وكندا لمنع صفقة UniFirst بقيمة 5.5 مليار دولار"
         },
         {
-          "title": "Microsoft Stock Could Be Undervalued Heading Into 2027",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-stock-could-undervalued-heading-153327825.html",
-          "provider": "24/7 Wall St.",
-          "time_utc": "2026-12-02 15:33",
-          "title_ar": "يمكن أن تكون أسهم Microsoft مقومة بأقل من قيمتها مع اقتراب عام 2027"
+          "title": "Update: Cintas Vows to Fight US, Canadian Efforts to Block $5.5 Billion UniFirst Deal",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/cintas-vows-fight-us-canadian-122313188.html",
+          "provider": "MT Newswires",
+          "time_utc": "2026-12-03 12:23",
+          "title_ar": "تحديث: سينتاس تتعهد بمحاربة الجهود الأمريكية والكندية لمنع صفقة UniFirst بقيمة 5.5 مليار دولار"
         }
       ],
       "news_src": "yahoo",
+      "stars": 4,
+      "reasons": [
+        "rsi5",
+        "no_crash",
+        "above200"
+      ],
+      "pattern": "rsi2"
+    },
+    {
+      "symbol": "EBAY",
+      "sector": "Consumer Discretionary",
+      "close": 107.39,
+      "change_pct": -1.52,
+      "rvol": 1.52,
+      "adr_pct": 3.36,
+      "rsi2": 3.9,
+      "tradingview": "https://www.tradingview.com/chart/?symbol=EBAY",
+      "order": {
+        "type": "open",
+        "entry": 107.39,
+        "stop": 104.22,
+        "risk_pct": 2.95,
+        "target_2r": 113.73,
+        "shares_per_100": 31
+      },
+      "rs_pct": 44,
+      "dist200_pct": 0.4,
+      "halal": "✅ متوافق مبدئياً (الديون 21.4%، النقد 5.9%) — أكّد الدخل المحرّم في Zoya",
+      "halal_status": "pass",
+      "debt_pct": 21.4,
+      "cash_pct": 5.9,
+      "earnings_date": "2027-02-24",
+      "earnings_in_days": 83,
+      "news": [
+        {
+          "title": "eBay Inc. (EBAY) stock price, news, quote and history",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBNWF9OOGREVUVQeTl6TURvd2V0Z0tnVVJnNXlaUXhGb1d4VC1OS3dxWFJONVpJcnU1UmxFQXJzTDZXalJFSzdySldSVHIxTlRBbXcxV3JyMjMyR3ZpekNqck1n?oc=5",
+          "provider": "Yahoo Finance Australia",
+          "time_utc": "2026-12-02 18:58",
+          "title_ar": "(EBAY) سعر السهم والأخبار والاقتباس والتاريخ"
+        },
+        {
+          "title": "eBay Inc. (EBAY) Stock Price, News, Quote & History",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1IU1lMM3ZYUlh0a1oyTHZENjNPLUxueF96YlJOX1JERElTLUJlWUNWeUc1R0FsOVNFUnFlU0FXSVlKbjhfd3FGbThUWjVEcUNsVGRlVFp5bC1NMDdDZk5IUVV3?oc=5",
+          "provider": "Yahoo! Finance Canada",
+          "time_utc": "2026-12-01 15:51",
+          "title_ar": "(EBAY) سعر السهم والأخبار والاقتباس والتاريخ"
+        }
+      ],
+      "news_src": "google",
+      "stars": 3,
+      "reasons": [
+        "rsi5",
+        "no_crash"
+      ],
+      "pattern": "rsi2"
+    },
+    {
+      "symbol": "AAPL",
+      "sector": "Information Technology",
+      "close": 346.85,
+      "change_pct": -1.17,
+      "rvol": 0.76,
+      "adr_pct": 2.05,
+      "rsi2": 6.2,
+      "tradingview": "https://www.tradingview.com/chart/?symbol=AAPL",
+      "order": {
+        "type": "open",
+        "entry": 346.85,
+        "stop": 343.72,
+        "risk_pct": 0.9,
+        "target_2r": 353.11,
+        "shares_per_100": 31
+      },
+      "rs_pct": 66,
+      "dist200_pct": 13.3,
+      "halal": "✅ متوافق مبدئياً (الديون 2.7%، النقد 1.6%) — أكّد الدخل المحرّم في Zoya",
+      "halal_status": "pass",
+      "debt_pct": 2.7,
+      "cash_pct": 1.6,
+      "earnings_date": "2027-01-28",
+      "earnings_in_days": 56,
+      "news": [
+        {
+          "title": "Apple (NASDAQ:AAPL) Stock: OpenAI Trade Secrets Fight Grows as Shares Ease Back",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZHYyeDlaSXJxVTdlaVZIQ05ER3B2MkdfZzdQV0prd2pMTk1tczRLYnlZakc3Y01lRDV1eUY4TVNGWjU0cFo5RWhaU1BROVpyQnZKSVh2S1BybU9ONE5ER3pGY0hDaG51azNycXpZZTJsU3A4WklXdWhTVDhKZVFmZEJZb1ZsR1hBd29ScUNtZUd4N1FpNDVTY1Jlckh6V3ltTDVzSmlLN1FBbmpBVDVzdzdMdnc?oc=5",
+          "provider": "Kalkine",
+          "time_utc": "2026-12-03 19:19",
+          "title_ar": "سهم Apple (NASDAQ:AAPL): معركة الأسرار التجارية لـ OpenAI تنمو مع تراجع الأسهم"
+        },
+        {
+          "title": "Apple (Securitize Tokenized Stock) (AAPL) Price, MarketCap, Charts and Fundamentals Info",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE02TlFxcHZvZmc1UkRqSzJwRUM0MTVRSEFPV3IzVXIxdldDWlNBWUNwR2JmSlpwVk50aEl6cFp3OEtKTWtabDF5YjdtODhBbXlmQzhYY0stZGgweWVtRER3b0p5aUtkWE1yRGgyUF9kVQ?oc=5",
+          "provider": "BeInCrypto",
+          "time_utc": "2026-12-03 07:17",
+          "title_ar": "Apple (أسهم توريق الرمز المميز) (AAPL) السعر وقيمة السوق والرسوم البيانية والمعلومات الأساسية"
+        }
+      ],
+      "news_src": "google",
       "stars": 3,
       "reasons": [
         "no_crash",
@@ -346,91 +605,225 @@
   ],
   "radar": [
     {
-      "symbol": "CRM",
+      "symbol": "DOCU",
       "sector": "Information Technology",
-      "close": 194.01,
-      "change_pct": -0.25,
-      "rvol": 0.39,
-      "adr_pct": 3.75,
-      "rsi2": 40.2,
-      "tradingview": "https://www.tradingview.com/chart/?symbol=CRM",
-      "company": "Salesforce, Inc.",
+      "close": 76.72,
+      "change_pct": -5.4,
+      "rvol": 2.69,
+      "adr_pct": 3.97,
+      "rsi2": 27.7,
+      "tradingview": "https://www.tradingview.com/chart/?symbol=DOCU",
+      "company": "DocuSign, Inc.",
       "when": "after_close_today",
-      "report_date": "2026-12-02",
-      "eps_est": 3.45,
+      "report_date": "2026-12-03",
+      "eps_est": 1.18,
       "eps_act": null,
       "surprise_pct": null,
-      "gap_trigger": 201.77,
-      "uptrend": false,
-      "dist_high_pct": -27.6,
-      "rs_pct": 49,
-      "halal": "✅ متوافق مبدئياً (الديون 20.4%، النقد 5.5%) — أكّد الدخل المحرّم في Zoya",
+      "gap_trigger": 79.79,
+      "uptrend": true,
+      "dist_high_pct": -10.7,
+      "rs_pct": 95,
+      "halal": "✅ متوافق مبدئياً (الديون 1.5%، النقد 6.4%) — أكّد الدخل المحرّم في Zoya",
       "halal_status": "pass",
-      "debt_pct": 20.4,
-      "cash_pct": 5.5,
-      "ah_pct": null,
-      "earnings_date": "2026-12-02",
+      "debt_pct": 1.5,
+      "cash_pct": 6.4,
+      "ah_pct": 1.99,
+      "earnings_date": "2026-12-03",
       "earnings_in_days": 0,
       "news": [
         {
-          "title": "CRM Stock: 3 Big Reasons Salesforce Could Be Ready for Its Next Bull Run",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/crm-stock-3-big-reasons-163354049.html",
-          "provider": "24/7 Wall St.",
-          "time_utc": "2026-12-02 16:33",
-          "title_ar": "مخزون CRM: 3 أسباب رئيسية تجعل Salesforce جاهزة للانطلاقة الصاعدة التالية"
+          "title": "DocuSign: Fiscal Q3 Earnings Snapshot",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/docusign-fiscal-q3-earnings-snapshot-211754994.html",
+          "provider": "Associated Press",
+          "time_utc": "2026-12-03 21:17",
+          "title_ar": "DocuSign: لقطة سريعة لأرباح الربع الثالث من العام المالي"
         },
         {
-          "title": "Salesforce (CRM) Stock Fair Value Edges Lower As Analysts Split On AI And Braze",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/salesforce-crm-stock-fair-value-131200804.html",
+          "title": "Every Homebuyer Signs With DocuSign—Now Profit Is Set to Jump 222%",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/every-homebuyer-signs-docusign-now-201312155.html",
+          "provider": "Investing.com",
+          "time_utc": "2026-12-02 20:13",
+          "title_ar": "يوقع كل مشتري منزل باستخدام DocuSign — الآن من المقرر أن ترتفع الأرباح بنسبة 222%"
+        }
+      ],
+      "news_src": "yahoo",
+      "stars": 3,
+      "reasons": [
+        "uptrend",
+        "rs80"
+      ]
+    },
+    {
+      "symbol": "VEEV",
+      "sector": "Health Care",
+      "close": 267.48,
+      "change_pct": -1.73,
+      "rvol": 1.18,
+      "adr_pct": 3.2,
+      "rsi2": 38.6,
+      "tradingview": "https://www.tradingview.com/chart/?symbol=VEEV",
+      "company": "Veeva Systems Inc.",
+      "when": "after_close_today",
+      "report_date": "2026-12-03",
+      "eps_est": 2.34,
+      "eps_act": null,
+      "surprise_pct": null,
+      "gap_trigger": 278.18,
+      "uptrend": false,
+      "dist_high_pct": -17.9,
+      "rs_pct": 95,
+      "halal": "✅ متوافق مبدئياً (الديون 0.4%، النقد 19.9%) — أكّد الدخل المحرّم في Zoya",
+      "halal_status": "pass",
+      "debt_pct": 0.4,
+      "cash_pct": 19.9,
+      "ah_pct": -7.34,
+      "earnings_date": "2026-12-03",
+      "earnings_in_days": 0,
+      "news": [
+        {
+          "title": "Veeva: Fiscal Q3 Earnings Snapshot",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/veeva-fiscal-q3-earnings-snapshot-211420005.html",
+          "provider": "Associated Press",
+          "time_utc": "2026-12-03 21:14",
+          "title_ar": "Veeva: لقطة سريعة لأرباح الربع الثالث من العام المالي"
+        },
+        {
+          "title": "Veeva Systems (VEEV) Draws Earnings Attention, Is The Stock Cheap After The Pullback?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/veeva-systems-veev-draws-earnings-011717813.html",
           "provider": "Simply Wall St.",
-          "time_utc": "2026-12-02 13:12",
-          "title_ar": "انخفضت القيمة العادلة لسهم Salesforce (CRM) مع انقسام المحللين حول الذكاء الاصطناعي والنحاس"
+          "time_utc": "2026-12-03 01:17",
+          "title_ar": "تجذب Veeva Systems (VEEV) انتباه الأرباح، فهل السهم رخيص بعد التراجع؟"
         }
       ],
       "news_src": "yahoo",
       "stars": 1,
-      "reasons": []
+      "reasons": [
+        "rs80",
+        "ah_down"
+      ]
     },
     {
-      "symbol": "HRL",
-      "sector": "Consumer Staples",
-      "close": 22.06,
-      "change_pct": -0.65,
-      "rvol": 0.75,
-      "adr_pct": 2.68,
-      "rsi2": 3.0,
-      "tradingview": "https://www.tradingview.com/chart/?symbol=HRL",
-      "company": "Hormel Foods Corporation",
-      "when": "before_open",
+      "symbol": "GWRE",
+      "sector": "Information Technology",
+      "close": 151.1,
+      "change_pct": -1.24,
+      "rvol": 2.07,
+      "adr_pct": 4.52,
+      "rsi2": 38.3,
+      "tradingview": "https://www.tradingview.com/chart/?symbol=GWRE",
+      "company": "Guidewire Software, Inc.",
+      "when": "after_close_today",
       "report_date": "2026-12-03",
-      "eps_est": 0.37,
+      "eps_est": 0.72,
       "eps_act": null,
       "surprise_pct": null,
-      "gap_trigger": 22.94,
+      "gap_trigger": 157.14,
       "uptrend": false,
-      "dist_high_pct": -15.3,
-      "rs_pct": 42,
-      "halal": "✅ متوافق مبدئياً (الديون 18.7%، النقد 5.7%) — أكّد الدخل المحرّم في Zoya",
+      "dist_high_pct": -34.3,
+      "rs_pct": 46,
+      "halal": "✅ متوافق مبدئياً (الديون 5.2%، النقد 5.6%) — أكّد الدخل المحرّم في Zoya",
       "halal_status": "pass",
-      "debt_pct": 18.7,
-      "cash_pct": 5.7,
-      "ah_pct": null,
+      "debt_pct": 5.2,
+      "cash_pct": 5.6,
+      "ah_pct": -15.29,
       "earnings_date": "2026-12-03",
-      "earnings_in_days": 1,
+      "earnings_in_days": 0,
       "news": [
         {
-          "title": "Hormel Foods (HRL) Stock Still Looks Rich Despite Its 61st Dividend Raise",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQNk5IN21HeW9BeTNzN3ktUXk1STBXUnBvV3RSbmJCQjVEeURDTXlBeG5kQXpRdDhZS09Fck5jRWdza1kyci1qMERReXZLalZkQml3em1Ecy1DX3ZZeWRCeFdEYmVjaWk3cl9Hd2VMY1ByUlpJdzlCQlpMeTBneER0bUd2czVNWHFZSGZLTnBYT2d3MFBJS010M2laZG90QXJBM1VtOW1tSzhHUnEtRm14NGNYY3pQeHFNVGpYa3hYNTNzVnJJMUhXMTNCcllZZENoYW5oWVhxUGjSAd4BQVVfeXFMT2JvYU1hSlFNczdBMDc5cUhnRHB5aTB5WFZYR2dMbUNtRU5PQktDSnZPMElnUExqR3BUbU5jcWNaandnUmZIWGNDb0pnbmlwa3dFSDg4ck1XdlpiNUdYSmt1WGhUX1Vha3Yzc2R2ejh4V1BHZjQzRTZhNTlEb1lCdXI2NmtXZHA2U25JZWZOOUgtOU1uSE96WXBsc1ljMDVzcGJLSjJZXzloT0pMWU5keEdXNlI3eWpUamMxMjJJay1ybTBYV25Lbk9IME8zQTJVUTdNRmJLM3ZiVVR6MmRB?oc=5",
-          "provider": "Simply Wall St",
-          "time_utc": "2026-12-02 15:12",
-          "title_ar": "لا يزال سهم Hormel Foods (HRL) يبدو غنيًا على الرغم من زيادة أرباحه الـ 61"
+          "title": "Guidewire Software: Fiscal Q1 Earnings Snapshot",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/guidewire-software-fiscal-q1-earnings-211752546.html",
+          "provider": "Associated Press",
+          "time_utc": "2026-12-03 21:17",
+          "title_ar": "برنامج Guidewire: لقطة سريعة لأرباح الربع الأول من العام المالي"
+        }
+      ],
+      "news_src": "yahoo",
+      "stars": 1,
+      "reasons": [
+        "ah_down"
+      ]
+    },
+    {
+      "symbol": "PATH",
+      "sector": "Information Technology",
+      "close": 11.41,
+      "change_pct": -4.12,
+      "rvol": 2.03,
+      "adr_pct": 4.63,
+      "rsi2": 9.9,
+      "tradingview": "https://www.tradingview.com/chart/?symbol=PATH",
+      "company": "UiPath, Inc.",
+      "when": "after_close_today",
+      "report_date": "2026-12-03",
+      "eps_est": 0.19,
+      "eps_act": null,
+      "surprise_pct": null,
+      "gap_trigger": 11.87,
+      "uptrend": false,
+      "dist_high_pct": -42.5,
+      "rs_pct": 43,
+      "halal": "✅ متوافق مبدئياً (الديون 1.2%، النقد 19.4%) — أكّد الدخل المحرّم في Zoya",
+      "halal_status": "pass",
+      "debt_pct": 1.2,
+      "cash_pct": 19.4,
+      "ah_pct": -9.09,
+      "earnings_date": "2026-12-03",
+      "earnings_in_days": 0,
+      "news": [
+        {
+          "title": "UiPath: Fiscal Q3 Earnings Snapshot",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/uipath-fiscal-q3-earnings-snapshot-212145807.html",
+          "provider": "Associated Press",
+          "time_utc": "2026-12-03 21:21",
+          "title_ar": "UiPath: لقطة سريعة لأرباح الربع الثالث من العام المالي"
         },
         {
-          "title": "Hormel Foods earnings up next as Brakebush deal reshapes outlook By Investing.com",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWVhXVFowSW9wLWhiXy05S2FxMTA2UFRUckdsdVN5Y0FpQ19hMklJZmhkNk5fcnoxd1V6b19VMVRjNjAwWnAtX0x2MVJVYnNGUjJzSkY5NDZjUnQwaFhWZWdITzFjMElGV0FPUHdMamZuVkNqYUlEYnZXZTA1WGVRQm42cFY4Z0FxYk1LSDlnbVdlOENVTF8zYWRsMGVKYWJHSm8teUEtU1VsOGdrTHE3SHNwbDhaalB1aFM4Sk9EN2t5S00?oc=5",
-          "provider": "Investing.com South Africa",
-          "time_utc": "2026-12-02 15:00",
-          "title_ar": "أرباح Hormel Foods ترتفع بعد صفقة Brakebush التي أعادت تشكيل التوقعات بواسطة Investing.com"
+          "title": "Stock Market Today, Dec. 2: UiPath Slides Ahead of Earnings as Analysts Cut Price Targets",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-2-230448491.html",
+          "provider": "Motley Fool",
+          "time_utc": "2026-12-02 23:04",
+          "title_ar": "سوق الأسهم اليوم، 2 ديسمبر: انخفاض UiPath قبل الأرباح مع قيام المحللين بخفض أهداف الأسعار"
+        }
+      ],
+      "news_src": "yahoo",
+      "stars": 1,
+      "reasons": [
+        "ah_down"
+      ]
+    },
+    {
+      "symbol": "COO",
+      "sector": "Health Care",
+      "close": 57.78,
+      "change_pct": -2.96,
+      "rvol": 1.72,
+      "adr_pct": 2.85,
+      "rsi2": 16.2,
+      "tradingview": "https://www.tradingview.com/chart/?symbol=COO",
+      "company": "The Cooper Companies, Inc.",
+      "when": "after_close_today",
+      "report_date": "2026-12-03",
+      "eps_est": 1.07,
+      "eps_act": null,
+      "surprise_pct": null,
+      "gap_trigger": 60.09,
+      "uptrend": false,
+      "dist_high_pct": -35.7,
+      "rs_pct": 35,
+      "halal": "✅ متوافق مبدئياً (الديون 18.0%، النقد 1.0%) — أكّد الدخل المحرّم في Zoya",
+      "halal_status": "pass",
+      "debt_pct": 18.0,
+      "cash_pct": 1.0,
+      "ah_pct": -0.48,
+      "earnings_date": "2026-12-03",
+      "earnings_in_days": 0,
+      "news": [
+        {
+          "title": "Can Cooper Companies (The) (NASDAQ:COO) Prove Its Strength In Care Demand?",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOHNWM25lcElxWXpYODR5eWJtV0xwX0tyb1p6TFpXZEdDMmQwUWZrV0xaMExNQnlSR2t0c2E1VUlVd3hEZm8tdm1XaGJXOHYtOG1zYy16Q1ZvZjVFYXhHZlVtWTBGbzRIalYwaUk4VU5DVVQ2YkUtck43OXRTbW55OWZ3U1FFQWNEVkljczh0SnllRzZYTnhLNjZvRkwzVkZuMGV6cWQ3eVNVa1NiLW9WNWFnbDI?oc=5",
+          "provider": "Kalkine Media",
+          "time_utc": "2026-12-01 18:15",
+          "title_ar": "هل تستطيع شركات كوبر (NASDAQ:COO) إثبات قوتها في الطلب على الرعاية؟"
         }
       ],
       "news_src": "google",
@@ -438,5 +831,49 @@
       "reasons": []
     }
   ],
-  "watch": []
+  "watch": [
+    {
+      "symbol": "BOX",
+      "sector": "Information Technology",
+      "close": 48.01,
+      "change_pct": -3.09,
+      "rvol": 2.01,
+      "adr_pct": 3.62,
+      "rsi2": 56.1,
+      "tradingview": "https://www.tradingview.com/chart/?symbol=BOX",
+      "near_ma": "ema10",
+      "ma_level": 46.18,
+      "dist_ma_pct": 3.2,
+      "rs_pct": 99,
+      "halal": "✅ متوافق مبدئياً (الديون 13.5%، النقد 10.8%) — أكّد الدخل المحرّم في Zoya",
+      "halal_status": "pass",
+      "debt_pct": 13.5,
+      "cash_pct": 10.8,
+      "earnings_date": "2027-03-02",
+      "earnings_in_days": 89,
+      "news": [
+        {
+          "title": "Box (BOX) Shares Climbed, What Is Driving Attention Now?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/box-box-shares-climbed-driving-011613676.html",
+          "provider": "Simply Wall St.",
+          "time_utc": "2026-12-03 01:16",
+          "title_ar": "ارتفعت أسهم الصندوق (BOX)، ما الذي يجذب الاهتمام الآن؟"
+        },
+        {
+          "title": "Box (BOX) Q3 2027 Earnings Call Transcript",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/box-box-q3-2027-earnings-172901732.html",
+          "provider": "Motley Fool",
+          "time_utc": "2026-12-02 17:29",
+          "title_ar": "المربع (الصندوق) نص استدعاء أرباح الربع الثالث لعام 2027"
+        }
+      ],
+      "news_src": "yahoo",
+      "stars": 4,
+      "reasons": [
+        "rs95",
+        "short_ma",
+        "tight"
+      ]
+    }
+  ]
 }

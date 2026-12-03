@@ -117,6 +117,18 @@
    "totalDebt": 858329984
   }
  },
+ "ACM": {
+  "checked": "2026-12-03",
+  "info": {
+   "avgClose36m": 95.1455,
+   "industry": "Engineering & Construction",
+   "marketCap": 10777537536,
+   "sector": "Industrials",
+   "sharesOutstanding": 128810057,
+   "totalCash": 1254606976,
+   "totalDebt": 3350953984
+  }
+ },
  "ACN": {
   "checked": "2026-11-17",
   "info": {
@@ -403,6 +415,18 @@
    "sharesOutstanding": 301258000,
    "totalCash": 3173731072,
    "totalDebt": 3516135936
+  }
+ },
+ "APTV": {
+  "checked": "2026-12-03",
+  "info": {
+   "avgClose36m": 67.6967,
+   "industry": "Auto Parts",
+   "marketCap": 7704488960,
+   "sector": "Consumer Cyclical",
+   "sharesOutstanding": 202430074,
+   "totalCash": 670000000,
+   "totalDebt": 5695000064
   }
  },
  "AR": {
@@ -938,11 +962,13 @@
   }
  },
  "COO": {
-  "checked": "2026-11-03",
+  "checked": "2026-12-03",
   "info": {
+   "avgClose36m": 81.8313,
    "industry": "Medical Instruments & Supplies",
-   "marketCap": 11559540736,
+   "marketCap": 10987172864,
    "sector": "Healthcare",
+   "sharesOutstanding": 190155294,
    "totalCash": 154700000,
    "totalDebt": 2801200128
   }
@@ -1261,6 +1287,18 @@
    "sector": "Healthcare",
    "totalCash": 797000000,
    "totalDebt": 6397000192
+  }
+ },
+ "DHI": {
+  "checked": "2026-12-03",
+  "info": {
+   "avgClose36m": 149.9278,
+   "industry": "Residential Construction",
+   "marketCap": 39363313664,
+   "sector": "Consumer Cyclical",
+   "sharesOutstanding": 267595589,
+   "totalCash": 2060400000,
+   "totalDebt": 6179299840
   }
  },
  "DHR": {
@@ -1689,6 +1727,18 @@
    "totalDebt": 451700000
   }
  },
+ "FBIN": {
+  "checked": "2026-12-03",
+  "info": {
+   "avgClose36m": 60.5441,
+   "industry": "Building Products & Equipment",
+   "marketCap": 5853882368,
+   "sector": "Industrials",
+   "sharesOutstanding": 118475656,
+   "totalCash": 230900000,
+   "totalDebt": 2563300096
+  }
+ },
  "FERG": {
   "checked": "2026-11-20",
   "info": {
@@ -1851,6 +1901,18 @@
    "sharesOutstanding": 131619584,
    "totalCash": 215955008,
    "totalDebt": 1655581056
+  }
+ },
+ "GILD": {
+  "checked": "2026-12-03",
+  "info": {
+   "avgClose36m": 108.7699,
+   "industry": "Drug Manufacturers - General",
+   "marketCap": 213090172928,
+   "sector": "Healthcare",
+   "sharesOutstanding": 1240338614,
+   "totalCash": 7952000000,
+   "totalDebt": 26230999040
   }
  },
  "GKOS": {
@@ -2933,6 +2995,18 @@
    "sector": "Consumer Cyclical",
    "totalCash": 189700000,
    "totalDebt": 2472499968
+  }
+ },
+ "ORLY": {
+  "checked": "2026-12-03",
+  "info": {
+   "avgClose36m": 85.4219,
+   "industry": "Auto Parts",
+   "marketCap": 72866119680,
+   "sector": "Consumer Cyclical",
+   "sharesOutstanding": 802048733,
+   "totalCash": 194444992,
+   "totalDebt": 10296431616
   }
  },
  "OSW": {
@@ -4035,6 +4109,18 @@
    "sharesOutstanding": 161908850,
    "totalCash": 7242947072,
    "totalDebt": 151695008
+  }
+ },
+ "VFC": {
+  "checked": "2026-12-03",
+  "info": {
+   "avgClose36m": 16.6898,
+   "industry": "Apparel Manufacturing",
+   "marketCap": 7668088832,
+   "sector": "Consumer Cyclical",
+   "sharesOutstanding": 393639062,
+   "totalCash": 442951008,
+   "totalDebt": 5000814080
   }
  },
  "VLO": {
