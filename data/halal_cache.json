@@ -1031,6 +1031,18 @@
    "totalDebt": 4722796032
   }
  },
+ "CRI": {
+  "checked": "2026-12-04",
+  "info": {
+   "avgClose36m": 47.2548,
+   "industry": "Apparel Retail",
+   "marketCap": 1331203840,
+   "sector": "Consumer Cyclical",
+   "sharesOutstanding": 36692500,
+   "totalCash": 525956992,
+   "totalDebt": 1178808064
+  }
+ },
  "CRL": {
   "checked": "2026-11-10",
   "info": {

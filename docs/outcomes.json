@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-03 21:36",
+  "generated_utc": "2026-12-04 11:05",
   "first_signal": "2026-11-03",
   "last_price_date": "2026-12-03",
   "method": "next open -> close after 5/10/20 sessions, minus SPY; first appearance only",
@@ -47,7 +47,7 @@
     },
     "ep": {
       "all": {
-        "signals": 16,
+        "signals": 17,
         "5d": {
           "done": 14,
           "avg_ret_pct": -0.5,
@@ -74,7 +74,7 @@
         }
       },
       "shown": {
-        "signals": 15,
+        "signals": 16,
         "5d": {
           "done": 13,
           "avg_ret_pct": -0.72,
@@ -161,20 +161,20 @@
       "all": {
         "signals": 29,
         "5d": {
-          "done": 21,
-          "avg_ret_pct": 0.47,
-          "avg_excess_pct": 1.6,
-          "median_excess_pct": 0.48,
-          "beat_market_pct": 57.1,
-          "win_pct": 57.1
+          "done": 20,
+          "avg_ret_pct": 0.49,
+          "avg_excess_pct": 1.76,
+          "median_excess_pct": 1.21,
+          "beat_market_pct": 60.0,
+          "win_pct": 55.0
         },
         "10d": {
-          "done": 21,
-          "avg_ret_pct": -2.79,
-          "avg_excess_pct": 1.04,
-          "median_excess_pct": 0.99,
-          "beat_market_pct": 57.1,
-          "win_pct": 33.3
+          "done": 20,
+          "avg_ret_pct": -2.93,
+          "avg_excess_pct": 0.74,
+          "median_excess_pct": 0.59,
+          "beat_market_pct": 55.0,
+          "win_pct": 35.0
         },
         "20d": {
           "done": 0

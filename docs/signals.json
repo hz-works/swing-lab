@@ -1,13 +1,13 @@
 {
   "date": "2026-12-03",
-  "generated_utc": "2026-12-03 21:36",
+  "generated_utc": "2026-12-04 11:05",
   "market": {
     "ok": true,
     "spy": 739.18,
     "spy_sma200": 732.18
   },
   "counts": {
-    "ep": 1,
+    "ep": 2,
     "rsi2": 8,
     "pullback": 2,
     "breakout": 9,
@@ -17,8 +17,8 @@
   "halal_excluded": {
     "ep": 0,
     "rsi2": 8,
-    "pullback": 8,
-    "breakout": 6,
+    "pullback": 7,
+    "breakout": 7,
     "radar": 0,
     "watch": 2
   },
@@ -36,7 +36,7 @@
         "days_since_gap": 0,
         "gap_pct": 18.7,
         "gap_vol_x": 4.8,
-        "gap_day_high": 309.13,
+        "gap_day_high": 309.22,
         "gap_day_low": 271.0,
         "pre_run_pct": 22.2,
         "rs_pct": 96,
@@ -46,24 +46,69 @@
         "debt_pct": 28.5,
         "cash_pct": 4.8,
         "earnings_date": "2027-02-05",
-        "earnings_in_days": 64,
+        "earnings_in_days": 63,
         "news": [
           {
-            "title": "One Of Biogen's Lupus Studies Missed Its Mark. So, Why Did Shares Fly 19%?",
-            "url": "https://www.investors.com/news/technology/biogen-stock-lupus-treatment/?src=A00220&yptr=yahoo",
-            "provider": "Investor's Business Daily",
-            "time_utc": "2026-12-03 21:10",
-            "title_ar": "إحدى دراسات مرض الذئبة التي أجرتها شركة بيوجين أخطأت علامتها. إذًا، لماذا ارتفعت الأسهم بنسبة 19%؟"
+            "title": "Biogen Sees Path to Lupus Drug Filing After Phase 3 Skin Disease Win, SLE Setback",
+            "url": "https://finance.yahoo.com/healthcare/articles/biogen-sees-path-lupus-drug-061216388.html",
+            "provider": "MarketBeat",
+            "time_utc": "2026-12-04 06:12",
+            "title_ar": "ترى شركة Biogen الطريق إلى تسجيل أدوية مرض الذئبة بعد فوز المرحلة الثالثة من المرض الجلدي وانتكاسة مرض الذئبة الحمراء"
           },
           {
-            "title": "Biogen’s Lupus Trial Hits a Snag—Yet the Stock Is Having Its Best Day Since 2022",
-            "url": "https://www.barrons.com/articles/biogen-lupus-drug-stock-price-221074c2?siteid=yhoof2&yptr=yahoo",
-            "provider": "Barrons.com",
-            "time_utc": "2026-12-03 18:21",
-            "title_ar": "تواجه تجربة مرض الذئبة في Biogen عقبة - ومع ذلك فإن السهم يمر بأفضل يوم له منذ عام 2022"
+            "title": "Biogen Stock Gets FDA Breakthrough Tag After Lupus Trial Success",
+            "url": "https://finance.yahoo.com/healthcare/articles/biogen-stock-gets-fda-breakthrough-002022468.html",
+            "provider": "Simply Wall St.",
+            "time_utc": "2026-12-04 00:20",
+            "title_ar": "حصل Biogen Stock على علامة اختراق من إدارة الغذاء والدواء (FDA) بعد نجاح تجربة مرض الذئبة"
           }
         ],
         "news_src": "yahoo",
+        "stars": 2,
+        "reasons": [
+          "fresh"
+        ]
+      },
+      {
+        "symbol": "PANW",
+        "sector": "Information Technology",
+        "close": 461.91,
+        "change_pct": 14.17,
+        "rvol": 2.9,
+        "adr_pct": 5.88,
+        "rsi2": 97.5,
+        "tradingview": "https://www.tradingview.com/chart/?symbol=PANW",
+        "days_since_gap": 0,
+        "gap_pct": 14.2,
+        "gap_vol_x": 3.0,
+        "gap_day_high": 474.29,
+        "gap_day_low": 444.91,
+        "pre_run_pct": 20.1,
+        "rs_pct": 97,
+        "order": null,
+        "halal": "✅ متوافق مبدئياً (الديون 1.5%، النقد 1.8%) — أكّد الدخل المحرّم في Zoya",
+        "halal_status": "pass",
+        "debt_pct": 1.5,
+        "cash_pct": 1.8,
+        "earnings_date": "2027-02-16",
+        "earnings_in_days": 74,
+        "news": [
+          {
+            "title": "Palo Alto Networks, Inc. (PANW) Stock Forecasts",
+            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQV3RYU1BiSHd6cW9tUE43SlpMY3Rjc2tkRTRsMUNraUxqRmJ0ZGUxSmlXMDg0cGJPZ1lXam9Md2lEa3BLa0hPOWM0aExNSmRhVFpra29kbHN0UkFEcFBIYU01dUNGV1RYeEN5Q1dSaEJKdVMwTy1QX09PbG13OXhwTV9Sc0dISFZkalBUQg?oc=5",
+            "provider": "Yahoo Finance",
+            "time_utc": "2026-12-04 04:48",
+            "title_ar": "توقعات أسهم شركة Palo Alto Networks, Inc. (PANW)."
+          },
+          {
+            "title": "Palo Alto Networks Inc (PANW) Stock Up 14.2% but GF Value Says Overvalued -- GF Score: 75/100",
+            "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSkhCN2VNWGFVc1R4OGg0WXVtYV82VUo4b3RSV00zbGRRbGlBQkN6MEJ6YjBnSTN2bUhxNUM3Vk9BWnJBOXF2NWcwOWNHT3dKWlM5c2hndWF2M0ZDY2xwZGlrM2FnLUw1YWtQbnRXSkw5Ny1Ed0l6NnYzMGZod3U1WWtQMVB6bW9VaEl4SlpSTWdORTFaVHlZaTU5LUdyV1MzQnpibTYyU2Z6YWR5cV8xQVVoTXJFTkEyc3dkX0RrTWo?oc=5",
+            "provider": "GuruFocus",
+            "time_utc": "2026-12-03 22:25",
+            "title_ar": "ارتفع سهم شركة Palo Alto Networks Inc (PANW) بنسبة 14.2% ولكن قيمة GF تقول إنها مبالغ فيها - درجة GF: 75/100"
+          }
+        ],
+        "news_src": "google",
         "stars": 2,
         "reasons": [
           "fresh"
@@ -95,21 +140,21 @@
         "debt_pct": 3.6,
         "cash_pct": 0.5,
         "earnings_date": "2026-12-17",
-        "earnings_in_days": 14,
+        "earnings_in_days": 13,
         "news": [
+          {
+            "title": "Cintas Fell 2% on the FTC’s Suit. UniFirst Has a $310-a-Share Deal at Stake",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/cintas-fell-2-ftc-suit-044147206.html",
+            "provider": "TIKR",
+            "time_utc": "2026-12-04 04:41",
+            "title_ar": "انخفضت شركة Cintas بنسبة 2٪ في دعوى لجنة التجارة الفيدرالية. لدى UniFirst صفقة بقيمة 310 دولارات للسهم الواحد"
+          },
           {
             "title": "Cintas Falls 2% as FTC and Canada Move to Block $5.5 Billion UniFirst Deal",
             "url": "https://finance.yahoo.com/markets/stocks/articles/cintas-falls-2-ftc-canada-145642779.html",
             "provider": "TIKR",
             "time_utc": "2026-12-03 14:56",
             "title_ar": "انخفض سهم Cintas بنسبة 2٪ مع تحرك FTC وكندا لمنع صفقة UniFirst بقيمة 5.5 مليار دولار"
-          },
-          {
-            "title": "Update: Cintas Vows to Fight US, Canadian Efforts to Block $5.5 Billion UniFirst Deal",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/cintas-vows-fight-us-canadian-122313188.html",
-            "provider": "MT Newswires",
-            "time_utc": "2026-12-03 12:23",
-            "title_ar": "تحديث: سينتاس تتعهد بمحاربة الجهود الأمريكية والكندية لمنع صفقة UniFirst بقيمة 5.5 مليار دولار"
           }
         ],
         "news_src": "yahoo",
@@ -125,7 +170,7 @@
         "sector": "Health Care",
         "close": 171.8,
         "change_pct": -1.38,
-        "rvol": 0.82,
+        "rvol": 0.84,
         "adr_pct": 2.52,
         "rsi2": 5.4,
         "tradingview": "https://www.tradingview.com/chart/?symbol=GILD",
@@ -137,21 +182,21 @@
         "debt_pct": 19.4,
         "cash_pct": 5.9,
         "earnings_date": "2027-02-09",
-        "earnings_in_days": 68,
+        "earnings_in_days": 67,
         "news": [
+          {
+            "title": "How Many Shares of Johnson & Johnson, Gilead Sciences or Merck Pay $1,000 a Month in Dividends?",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/many-shares-johnson-johnson-gilead-212051331.html",
+            "provider": "TIKR",
+            "time_utc": "2026-12-03 21:20",
+            "title_ar": "ما هو عدد أسهم شركات Johnson & Johnson أو Gilead Sciences أو Merck التي تدفع أرباحًا قدرها 1000 دولار شهريًا؟"
+          },
           {
             "title": "Gilead's Cancer-Treatment Data Unlikely to Outshine Rival Carvykti, RBC Says",
             "url": "https://finance.yahoo.com/healthcare/articles/gilead-apos-cancer-treatment-data-183533136.html",
             "provider": "MT Newswires",
             "time_utc": "2026-12-03 18:35",
             "title_ar": "يقول RBC إن بيانات علاج السرطان الخاصة بشركة جلعاد من غير المرجح أن تتفوق على منافسها كارفيكتي"
-          },
-          {
-            "title": "Is Gilead Sciences Stock Outperforming the Nasdaq?",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/gilead-sciences-stock-outperforming-nasdaq-130206371.html",
-            "provider": "Barchart",
-            "time_utc": "2026-12-03 13:02",
-            "title_ar": "هل يتفوق سهم جلعاد ساينسز على مؤشر ناسداك؟"
           }
         ],
         "news_src": "yahoo",
@@ -186,20 +231,20 @@
         "debt_pct": 21.4,
         "cash_pct": 5.9,
         "earnings_date": "2027-02-24",
-        "earnings_in_days": 83,
+        "earnings_in_days": 82,
         "news": [
           {
-            "title": "eBay Inc. (EBAY) stock price, news, quote and history",
-            "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBNWF9OOGREVUVQeTl6TURvd2V0Z0tnVVJnNXlaUXhGb1d4VC1OS3dxWFJONVpJcnU1UmxFQXJzTDZXalJFSzdySldSVHIxTlRBbXcxV3JyMjMyR3ZpekNqck1n?oc=5",
-            "provider": "Yahoo Finance Australia",
-            "time_utc": "2026-12-02 18:58",
-            "title_ar": "(EBAY) سعر السهم والأخبار والاقتباس والتاريخ"
+            "title": "eBay Inc. (EBAY) Stock Forecasts",
+            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeU85SUUtZjRWekRMSGtLb3o3UWtabzFuX3YwNFVLejdWRTk5Rk16Vnd4WjczdGhCbkI0aDBndWtPYnA5UTdDQldDc3RCX205SnNwZUZZcktXa0JkYk5VLXl1c3QzekdiRm1JR1RvTmdMSmlHc0xzUTJhdl92QzNQSnZWRURxQ3JaYkdyVw?oc=5",
+            "provider": "Yahoo Finance",
+            "time_utc": "2026-12-04 04:26",
+            "title_ar": "توقعات أسهم شركة eBay (EBAY)."
           },
           {
-            "title": "eBay Inc. (EBAY) Stock Price, News, Quote & History",
-            "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1IU1lMM3ZYUlh0a1oyTHZENjNPLUxueF96YlJOX1JERElTLUJlWUNWeUc1R0FsOVNFUnFlU0FXSVlKbjhfd3FGbThUWjVEcUNsVGRlVFp5bC1NMDdDZk5IUVV3?oc=5",
-            "provider": "Yahoo! Finance Canada",
-            "time_utc": "2026-12-01 15:51",
+            "title": "eBay Inc. (EBAY) stock price, news, quote and history",
+            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE16LUY0bVNDY2xXZ0g2MzlCRlJ4NWJDd1FZeFhGbmUtS3JCaGdESW10ckU3R3NxWWVLbGRybTcwRDFOVC1WVGZwUHEydGlUVFp2U0E?oc=5",
+            "provider": "Yahoo Finance Australia",
+            "time_utc": "2026-12-02 08:39",
             "title_ar": "(EBAY) سعر السهم والأخبار والاقتباس والتاريخ"
           }
         ],
@@ -215,7 +260,7 @@
         "sector": "Information Technology",
         "close": 346.85,
         "change_pct": -1.17,
-        "rvol": 0.76,
+        "rvol": 0.77,
         "adr_pct": 2.05,
         "rsi2": 6.2,
         "tradingview": "https://www.tradingview.com/chart/?symbol=AAPL",
@@ -234,24 +279,17 @@
         "debt_pct": 2.7,
         "cash_pct": 1.6,
         "earnings_date": "2027-01-28",
-        "earnings_in_days": 56,
+        "earnings_in_days": 55,
         "news": [
           {
-            "title": "Apple (NASDAQ:AAPL) Stock: OpenAI Trade Secrets Fight Grows as Shares Ease Back",
-            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZHYyeDlaSXJxVTdlaVZIQ05ER3B2MkdfZzdQV0prd2pMTk1tczRLYnlZakc3Y01lRDV1eUY4TVNGWjU0cFo5RWhaU1BROVpyQnZKSVh2S1BybU9ONE5ER3pGY0hDaG51azNycXpZZTJsU3A4WklXdWhTVDhKZVFmZEJZb1ZsR1hBd29ScUNtZUd4N1FpNDVTY1Jlckh6V3ltTDVzSmlLN1FBbmpBVDVzdzdMdnc?oc=5",
-            "provider": "Kalkine",
-            "time_utc": "2026-12-03 19:19",
-            "title_ar": "سهم Apple (NASDAQ:AAPL): معركة الأسرار التجارية لـ OpenAI تنمو مع تراجع الأسهم"
-          },
-          {
-            "title": "Apple (Securitize Tokenized Stock) (AAPL) Price, MarketCap, Charts and Fundamentals Info",
-            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE02TlFxcHZvZmc1UkRqSzJwRUM0MTVRSEFPV3IzVXIxdldDWlNBWUNwR2JmSlpwVk50aEl6cFp3OEtKTWtabDF5YjdtODhBbXlmQzhYY0stZGgweWVtRER3b0p5aUtkWE1yRGgyUF9kVQ?oc=5",
-            "provider": "BeInCrypto",
-            "time_utc": "2026-12-03 07:17",
-            "title_ar": "Apple (أسهم توريق الرمز المميز) (AAPL) السعر وقيمة السوق والرسوم البيانية والمعلومات الأساسية"
+            "title": "Apple (AAPL) Stock Could Be 31% Overvalued Following Encryption Push",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/apple-aapl-stock-could-31-061518354.html",
+            "provider": "Simply Wall St.",
+            "time_utc": "2026-12-04 06:15",
+            "title_ar": "قد تكون قيمة أسهم Apple (AAPL) مبالغ فيها بنسبة 31% بعد عملية التشفير"
           }
         ],
-        "news_src": "google",
+        "news_src": "yahoo",
         "stars": 3,
         "reasons": [
           "no_crash",
@@ -263,7 +301,7 @@
         "sector": "Consumer Staples",
         "close": 126.04,
         "change_pct": -0.47,
-        "rvol": 0.63,
+        "rvol": 0.65,
         "adr_pct": 2.12,
         "rsi2": 6.4,
         "tradingview": "https://www.tradingview.com/chart/?symbol=WMT",
@@ -282,21 +320,21 @@
         "debt_pct": 10.1,
         "cash_pct": 1.5,
         "earnings_date": "2027-02-18",
-        "earnings_in_days": 77,
+        "earnings_in_days": 76,
         "news": [
           {
-            "title": "Walmart (WMT) Adds Four Texas Clubs As Mexico AI Store Rollout Expands",
-            "url": "https://finance.yahoo.com/technology/ai/articles/walmart-wmt-adds-four-texas-171249418.html",
-            "provider": "Simply Wall St.",
-            "time_utc": "2026-12-03 17:12",
-            "title_ar": "تضيف Walmart (WMT) أربعة أندية في تكساس مع توسع طرح متجر الذكاء الاصطناعي في المكسيك"
+            "title": "Walmart Offers to Buy Back Flipkart Employee Shares as IPO Plans Delayed",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/walmart-offers-buy-back-flipkart-094748703.html",
+            "provider": "MT Newswires",
+            "time_utc": "2026-12-04 09:47",
+            "title_ar": "تعرض Walmart إعادة شراء أسهم موظفي Flipkart مع تأخر خطط الاكتتاب العام"
           },
           {
-            "title": "Walmart's Biggest India Investment Enters New Chapter",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/walmarts-biggest-india-investment-enters-154718451.html",
-            "provider": "GuruFocus.com",
-            "time_utc": "2026-12-03 15:47",
-            "title_ar": "أكبر استثمار لشركة Walmart في الهند يدخل فصلًا جديدًا"
+            "title": "Walmart-owned Flipkart names Rohit Bhagat as CEO",
+            "url": "https://finance.yahoo.com/news/walmart-owned-flipkart-names-rohit-092437026.html",
+            "provider": "Retail Insight Network",
+            "time_utc": "2026-12-04 09:24",
+            "title_ar": "شركة Flipkart المملوكة لشركة Walmart تعين روهيت بهجت في منصب الرئيس التنفيذي"
           }
         ],
         "news_src": "yahoo",
@@ -313,8 +351,8 @@
         "sector": "Health Care",
         "close": 181.73,
         "change_pct": -1.19,
-        "rvol": 0.67,
-        "adr_pct": 2.66,
+        "rvol": 0.75,
+        "adr_pct": 2.67,
         "rsi2": 47.5,
         "tradingview": "https://www.tradingview.com/chart/?symbol=A",
         "rs_pct": 87,
@@ -325,20 +363,20 @@
         "debt_pct": 11.0,
         "cash_pct": 4.7,
         "earnings_date": "2027-02-24",
-        "earnings_in_days": 83,
+        "earnings_in_days": 82,
         "news": [
+          {
+            "title": "Agilent Technologies Inc. stock underperforms Thursday when compared to competitors",
+            "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQMWdBcVpQQkpDaElEeFNPdVNGY3pBLWJBb214dlBVMmdkNUZHOVNhNGI1d0N0bklrUGg1bHp1M1Q5eUhXQ19JRFJYNEk3Q2tjWmFYc0VxbEdCY1hZLVFxVDAtRkNzZ2RmeHBBTVpUaVkzQU1iVExTV2UwdnV3V0FUNGJlRzgzcHo2VlJGQlpyelVBVWJWRm5yUk1RbEpwbEZyZFl3b0JqTzNBZEJzMHRXRzZzRENkUFNuSm5PODhMdW8wRjBHdE9HNGxGVDNXSXhBU29IMGx4QXZMdG5PUndYNWRQcWdJUTBPVjQ4amt5ODZKQQ?oc=5",
+            "provider": "MarketWatch",
+            "time_utc": "2026-12-03 21:50",
+            "title_ar": "كان أداء سهم Agilent Technologies Inc. ضعيفًا يوم الخميس مقارنة بالمنافسين"
+          },
           {
             "title": "Agilent Technologies, Inc. (A) Stock Forecasts",
             "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNOGJxc1RWc1dSaFBqeWdGNGhseTVsdFpOM2gxRHlLNW5hOUtEcC1OMk1VQTVPTXU2amtaeEEzdkRMLXdjai1vRnluQVRMcVdTU0w4WFJwMUpEOHpvVGYwNDduUld3NTFCOUIyUmwycUl4ZV80a05yTHNibnJsSWViYkFfOUFET0VzTWN5cHhES3ZhU2s?oc=5",
             "provider": "Yahoo! Finance Canada",
             "time_utc": "2026-12-03 05:24",
-            "title_ar": "Agilent Technologies، Inc. (أ) توقعات الأسهم"
-          },
-          {
-            "title": "Agilent Technologies, Inc. (A) Stock forecasts",
-            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSUNjY0ZjTHdZNXlrRU5iX003b3pqaTdoTkFJN0xKMnBLTlN0UlJlMTJzVlVzd3ZkdmxsdDhpSVNrOFFONjR4OWJya05JWVg1VGpyNjJyMGFIMHVTNXRvZ0dYOGtPc1NpZUlVX1BxQjRhUkJnMHpVNkIzQVphQWN1T0JhTU16NVpMOUFEaHFuM1BZWW8?oc=5",
-            "provider": "Yahoo Finance UK",
-            "time_utc": "2026-12-03 04:44",
             "title_ar": "Agilent Technologies، Inc. (أ) توقعات الأسهم"
           }
         ],
@@ -355,7 +393,7 @@
         "sector": "Health Care",
         "close": 285.6,
         "change_pct": -0.21,
-        "rvol": 0.71,
+        "rvol": 0.72,
         "adr_pct": 2.39,
         "rsi2": 25.5,
         "tradingview": "https://www.tradingview.com/chart/?symbol=ABBV",
@@ -375,7 +413,7 @@
         "debt_pct": 22.8,
         "cash_pct": 3.0,
         "earnings_date": "2027-02-03",
-        "earnings_in_days": 62,
+        "earnings_in_days": 61,
         "news": [
           {
             "title": "Can Qulipta and Ubrelvy Expand AbbVie's Reach in the Migraine Market?",
@@ -408,7 +446,7 @@
       "sector": "Health Care",
       "close": 285.6,
       "change_pct": -0.21,
-      "rvol": 0.71,
+      "rvol": 0.72,
       "adr_pct": 2.39,
       "rsi2": 25.5,
       "tradingview": "https://www.tradingview.com/chart/?symbol=ABBV",
@@ -428,7 +466,7 @@
       "debt_pct": 22.8,
       "cash_pct": 3.0,
       "earnings_date": "2027-02-03",
-      "earnings_in_days": 62,
+      "earnings_in_days": 61,
       "news": [
         {
           "title": "Can Qulipta and Ubrelvy Expand AbbVie's Reach in the Migraine Market?",
@@ -478,21 +516,21 @@
       "debt_pct": 3.6,
       "cash_pct": 0.5,
       "earnings_date": "2026-12-17",
-      "earnings_in_days": 14,
+      "earnings_in_days": 13,
       "news": [
+        {
+          "title": "Cintas Fell 2% on the FTC’s Suit. UniFirst Has a $310-a-Share Deal at Stake",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/cintas-fell-2-ftc-suit-044147206.html",
+          "provider": "TIKR",
+          "time_utc": "2026-12-04 04:41",
+          "title_ar": "انخفضت شركة Cintas بنسبة 2٪ في دعوى لجنة التجارة الفيدرالية. لدى UniFirst صفقة بقيمة 310 دولارات للسهم الواحد"
+        },
         {
           "title": "Cintas Falls 2% as FTC and Canada Move to Block $5.5 Billion UniFirst Deal",
           "url": "https://finance.yahoo.com/markets/stocks/articles/cintas-falls-2-ftc-canada-145642779.html",
           "provider": "TIKR",
           "time_utc": "2026-12-03 14:56",
           "title_ar": "انخفض سهم Cintas بنسبة 2٪ مع تحرك FTC وكندا لمنع صفقة UniFirst بقيمة 5.5 مليار دولار"
-        },
-        {
-          "title": "Update: Cintas Vows to Fight US, Canadian Efforts to Block $5.5 Billion UniFirst Deal",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/cintas-vows-fight-us-canadian-122313188.html",
-          "provider": "MT Newswires",
-          "time_utc": "2026-12-03 12:23",
-          "title_ar": "تحديث: سينتاس تتعهد بمحاربة الجهود الأمريكية والكندية لمنع صفقة UniFirst بقيمة 5.5 مليار دولار"
         }
       ],
       "news_src": "yahoo",
@@ -528,20 +566,20 @@
       "debt_pct": 21.4,
       "cash_pct": 5.9,
       "earnings_date": "2027-02-24",
-      "earnings_in_days": 83,
+      "earnings_in_days": 82,
       "news": [
         {
-          "title": "eBay Inc. (EBAY) stock price, news, quote and history",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBNWF9OOGREVUVQeTl6TURvd2V0Z0tnVVJnNXlaUXhGb1d4VC1OS3dxWFJONVpJcnU1UmxFQXJzTDZXalJFSzdySldSVHIxTlRBbXcxV3JyMjMyR3ZpekNqck1n?oc=5",
-          "provider": "Yahoo Finance Australia",
-          "time_utc": "2026-12-02 18:58",
-          "title_ar": "(EBAY) سعر السهم والأخبار والاقتباس والتاريخ"
+          "title": "eBay Inc. (EBAY) Stock Forecasts",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeU85SUUtZjRWekRMSGtLb3o3UWtabzFuX3YwNFVLejdWRTk5Rk16Vnd4WjczdGhCbkI0aDBndWtPYnA5UTdDQldDc3RCX205SnNwZUZZcktXa0JkYk5VLXl1c3QzekdiRm1JR1RvTmdMSmlHc0xzUTJhdl92QzNQSnZWRURxQ3JaYkdyVw?oc=5",
+          "provider": "Yahoo Finance",
+          "time_utc": "2026-12-04 04:26",
+          "title_ar": "توقعات أسهم شركة eBay (EBAY)."
         },
         {
-          "title": "eBay Inc. (EBAY) Stock Price, News, Quote & History",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1IU1lMM3ZYUlh0a1oyTHZENjNPLUxueF96YlJOX1JERElTLUJlWUNWeUc1R0FsOVNFUnFlU0FXSVlKbjhfd3FGbThUWjVEcUNsVGRlVFp5bC1NMDdDZk5IUVV3?oc=5",
-          "provider": "Yahoo! Finance Canada",
-          "time_utc": "2026-12-01 15:51",
+          "title": "eBay Inc. (EBAY) stock price, news, quote and history",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE16LUY0bVNDY2xXZ0g2MzlCRlJ4NWJDd1FZeFhGbmUtS3JCaGdESW10ckU3R3NxWWVLbGRybTcwRDFOVC1WVGZwUHEydGlUVFp2U0E?oc=5",
+          "provider": "Yahoo Finance Australia",
+          "time_utc": "2026-12-02 08:39",
           "title_ar": "(EBAY) سعر السهم والأخبار والاقتباس والتاريخ"
         }
       ],
@@ -558,7 +596,7 @@
       "sector": "Information Technology",
       "close": 346.85,
       "change_pct": -1.17,
-      "rvol": 0.76,
+      "rvol": 0.77,
       "adr_pct": 2.05,
       "rsi2": 6.2,
       "tradingview": "https://www.tradingview.com/chart/?symbol=AAPL",
@@ -577,24 +615,17 @@
       "debt_pct": 2.7,
       "cash_pct": 1.6,
       "earnings_date": "2027-01-28",
-      "earnings_in_days": 56,
+      "earnings_in_days": 55,
       "news": [
         {
-          "title": "Apple (NASDAQ:AAPL) Stock: OpenAI Trade Secrets Fight Grows as Shares Ease Back",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZHYyeDlaSXJxVTdlaVZIQ05ER3B2MkdfZzdQV0prd2pMTk1tczRLYnlZakc3Y01lRDV1eUY4TVNGWjU0cFo5RWhaU1BROVpyQnZKSVh2S1BybU9ONE5ER3pGY0hDaG51azNycXpZZTJsU3A4WklXdWhTVDhKZVFmZEJZb1ZsR1hBd29ScUNtZUd4N1FpNDVTY1Jlckh6V3ltTDVzSmlLN1FBbmpBVDVzdzdMdnc?oc=5",
-          "provider": "Kalkine",
-          "time_utc": "2026-12-03 19:19",
-          "title_ar": "سهم Apple (NASDAQ:AAPL): معركة الأسرار التجارية لـ OpenAI تنمو مع تراجع الأسهم"
-        },
-        {
-          "title": "Apple (Securitize Tokenized Stock) (AAPL) Price, MarketCap, Charts and Fundamentals Info",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE02TlFxcHZvZmc1UkRqSzJwRUM0MTVRSEFPV3IzVXIxdldDWlNBWUNwR2JmSlpwVk50aEl6cFp3OEtKTWtabDF5YjdtODhBbXlmQzhYY0stZGgweWVtRER3b0p5aUtkWE1yRGgyUF9kVQ?oc=5",
-          "provider": "BeInCrypto",
-          "time_utc": "2026-12-03 07:17",
-          "title_ar": "Apple (أسهم توريق الرمز المميز) (AAPL) السعر وقيمة السوق والرسوم البيانية والمعلومات الأساسية"
+          "title": "Apple (AAPL) Stock Could Be 31% Overvalued Following Encryption Push",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/apple-aapl-stock-could-31-061518354.html",
+          "provider": "Simply Wall St.",
+          "time_utc": "2026-12-04 06:15",
+          "title_ar": "قد تكون قيمة أسهم Apple (AAPL) مبالغ فيها بنسبة 31% بعد عملية التشفير"
         }
       ],
-      "news_src": "google",
+      "news_src": "yahoo",
       "stars": 3,
       "reasons": [
         "no_crash",
@@ -609,7 +640,7 @@
       "sector": "Information Technology",
       "close": 76.72,
       "change_pct": -5.4,
-      "rvol": 2.69,
+      "rvol": 2.83,
       "adr_pct": 3.97,
       "rsi2": 27.7,
       "tradingview": "https://www.tradingview.com/chart/?symbol=DOCU",
@@ -617,8 +648,8 @@
       "when": "after_close_today",
       "report_date": "2026-12-03",
       "eps_est": 1.18,
-      "eps_act": null,
-      "surprise_pct": null,
+      "eps_act": 1.25,
+      "surprise_pct": 6.03,
       "gap_trigger": 79.79,
       "uptrend": true,
       "dist_high_pct": -10.7,
@@ -627,23 +658,23 @@
       "halal_status": "pass",
       "debt_pct": 1.5,
       "cash_pct": 6.4,
-      "ah_pct": 1.99,
-      "earnings_date": "2026-12-03",
-      "earnings_in_days": 0,
+      "ah_pct": null,
+      "earnings_date": "2027-03-16",
+      "earnings_in_days": 102,
       "news": [
         {
-          "title": "DocuSign: Fiscal Q3 Earnings Snapshot",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/docusign-fiscal-q3-earnings-snapshot-211754994.html",
-          "provider": "Associated Press",
-          "time_utc": "2026-12-03 21:17",
-          "title_ar": "DocuSign: لقطة سريعة لأرباح الربع الثالث من العام المالي"
+          "title": "DOCU Stock Rises Overnight: CEO Touts DocuSign As The Agreement Infrastructure For ‘Enterprise AI Agents’",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/docu-stock-rises-overnight-ceo-061820488.html",
+          "provider": "Stocktwits",
+          "time_utc": "2026-12-04 06:18",
+          "title_ar": "ارتفاع أسهم DOCU بين عشية وضحاها: الرئيس التنفيذي يروج لـ DocuSign باعتبارها البنية التحتية للاتفاقية لـ \"وكلاء الذكاء الاصطناعي للمؤسسات\""
         },
         {
-          "title": "Every Homebuyer Signs With DocuSign—Now Profit Is Set to Jump 222%",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/every-homebuyer-signs-docusign-now-201312155.html",
-          "provider": "Investing.com",
-          "time_utc": "2026-12-02 20:13",
-          "title_ar": "يوقع كل مشتري منزل باستخدام DocuSign — الآن من المقرر أن ترتفع الأرباح بنسبة 222%"
+          "title": "Docusign Inc (DOCU) (Q3 2027) Earnings Call Highlights: Record Margins, IAM Momentum and ...",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/docusign-inc-docu-q3-2027-002050153.html",
+          "provider": "GuruFocus.com",
+          "time_utc": "2026-12-04 00:20",
+          "title_ar": "Docusign Inc (DOCU) (الربع الثالث من عام 2027) أبرز نقاط استدعاء الأرباح: هوامش التسجيل وزخم IAM و..."
         }
       ],
       "news_src": "yahoo",
@@ -658,7 +689,7 @@
       "sector": "Health Care",
       "close": 267.48,
       "change_pct": -1.73,
-      "rvol": 1.18,
+      "rvol": 1.28,
       "adr_pct": 3.2,
       "rsi2": 38.6,
       "tradingview": "https://www.tradingview.com/chart/?symbol=VEEV",
@@ -666,8 +697,8 @@
       "when": "after_close_today",
       "report_date": "2026-12-03",
       "eps_est": 2.34,
-      "eps_act": null,
-      "surprise_pct": null,
+      "eps_act": 2.4,
+      "surprise_pct": 2.4,
       "gap_trigger": 278.18,
       "uptrend": false,
       "dist_high_pct": -17.9,
@@ -676,30 +707,29 @@
       "halal_status": "pass",
       "debt_pct": 0.4,
       "cash_pct": 19.9,
-      "ah_pct": -7.34,
-      "earnings_date": "2026-12-03",
-      "earnings_in_days": 0,
+      "ah_pct": null,
+      "earnings_date": "2027-03-10",
+      "earnings_in_days": 96,
       "news": [
         {
-          "title": "Veeva: Fiscal Q3 Earnings Snapshot",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/veeva-fiscal-q3-earnings-snapshot-211420005.html",
-          "provider": "Associated Press",
-          "time_utc": "2026-12-03 21:14",
-          "title_ar": "Veeva: لقطة سريعة لأرباح الربع الثالث من العام المالي"
+          "title": "Veeva Systems Q3 Earnings Call Highlights",
+          "url": "https://finance.yahoo.com/healthcare/articles/veeva-systems-q3-earnings-call-011455073.html",
+          "provider": "MarketBeat",
+          "time_utc": "2026-12-04 01:14",
+          "title_ar": "أبرز نتائج أرباح الربع الثالث من Veeva Systems"
         },
         {
-          "title": "Veeva Systems (VEEV) Draws Earnings Attention, Is The Stock Cheap After The Pullback?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/veeva-systems-veev-draws-earnings-011717813.html",
-          "provider": "Simply Wall St.",
-          "time_utc": "2026-12-03 01:17",
-          "title_ar": "تجذب Veeva Systems (VEEV) انتباه الأرباح، فهل السهم رخيص بعد التراجع؟"
+          "title": "Veeva Systems Inc (VEEV) Q3 2027 Earnings Call Highlights: Revenue Tops $953 Million as AI and ...",
+          "url": "https://finance.yahoo.com/technology/ai/articles/veeva-systems-inc-veev-q3-002037173.html",
+          "provider": "GuruFocus.com",
+          "time_utc": "2026-12-04 00:20",
+          "title_ar": "أبرز نقاط الاتصال بأرباح شركة Veeva Systems Inc (VEEV) للربع الثالث من عام 2027: الإيرادات تصل إلى 953 مليون دولار أمريكي مع حلول الذكاء الاصطناعي..."
         }
       ],
       "news_src": "yahoo",
-      "stars": 1,
+      "stars": 2,
       "reasons": [
-        "rs80",
-        "ah_down"
+        "rs80"
       ]
     },
     {
@@ -707,7 +737,7 @@
       "sector": "Information Technology",
       "close": 151.1,
       "change_pct": -1.24,
-      "rvol": 2.07,
+      "rvol": 2.27,
       "adr_pct": 4.52,
       "rsi2": 38.3,
       "tradingview": "https://www.tradingview.com/chart/?symbol=GWRE",
@@ -715,8 +745,8 @@
       "when": "after_close_today",
       "report_date": "2026-12-03",
       "eps_est": 0.72,
-      "eps_act": null,
-      "surprise_pct": null,
+      "eps_act": 0.9,
+      "surprise_pct": 24.65,
       "gap_trigger": 157.14,
       "uptrend": false,
       "dist_high_pct": -34.3,
@@ -725,22 +755,29 @@
       "halal_status": "pass",
       "debt_pct": 5.2,
       "cash_pct": 5.6,
-      "ah_pct": -15.29,
-      "earnings_date": "2026-12-03",
-      "earnings_in_days": 0,
+      "ah_pct": null,
+      "earnings_date": "2027-03-04",
+      "earnings_in_days": 90,
       "news": [
         {
-          "title": "Guidewire Software: Fiscal Q1 Earnings Snapshot",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/guidewire-software-fiscal-q1-earnings-211752546.html",
-          "provider": "Associated Press",
-          "time_utc": "2026-12-03 21:17",
-          "title_ar": "برنامج Guidewire: لقطة سريعة لأرباح الربع الأول من العام المالي"
+          "title": "What Guidewire Software (GWRE) Said on Its Q1 Earnings Call",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/guidewire-software-gwre-said-q1-011454276.html",
+          "provider": "MarketBeat",
+          "time_utc": "2026-12-04 01:14",
+          "title_ar": "ما قالته شركة Guidewire Software (GWRE) في مكالمة أرباح الربع الأول"
+        },
+        {
+          "title": "Guidewire Software Inc (GWRE) (Q1 2027) Earnings Call Highlights: ARR Jumps 19% to $1. ...",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/guidewire-software-inc-gwre-q1-002040768.html",
+          "provider": "GuruFocus.com",
+          "time_utc": "2026-12-04 00:20",
+          "title_ar": "أبرز أخبار أرباح شركة Guidewire Software Inc (GWRE) (الربع الأول من عام 2027): ارتفاع سعر السهم بنسبة 19% إلى 1 دولار. ..."
         }
       ],
       "news_src": "yahoo",
-      "stars": 1,
+      "stars": 2,
       "reasons": [
-        "ah_down"
+        "strong_report"
       ]
     },
     {
@@ -748,7 +785,7 @@
       "sector": "Information Technology",
       "close": 11.41,
       "change_pct": -4.12,
-      "rvol": 2.03,
+      "rvol": 2.23,
       "adr_pct": 4.63,
       "rsi2": 9.9,
       "tradingview": "https://www.tradingview.com/chart/?symbol=PATH",
@@ -756,8 +793,8 @@
       "when": "after_close_today",
       "report_date": "2026-12-03",
       "eps_est": 0.19,
-      "eps_act": null,
-      "surprise_pct": null,
+      "eps_act": 0.21,
+      "surprise_pct": 9.6,
       "gap_trigger": 11.87,
       "uptrend": false,
       "dist_high_pct": -42.5,
@@ -766,37 +803,35 @@
       "halal_status": "pass",
       "debt_pct": 1.2,
       "cash_pct": 19.4,
-      "ah_pct": -9.09,
-      "earnings_date": "2026-12-03",
-      "earnings_in_days": 0,
+      "ah_pct": null,
+      "earnings_date": "2027-03-10",
+      "earnings_in_days": 96,
       "news": [
         {
-          "title": "UiPath: Fiscal Q3 Earnings Snapshot",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/uipath-fiscal-q3-earnings-snapshot-212145807.html",
-          "provider": "Associated Press",
-          "time_utc": "2026-12-03 21:21",
-          "title_ar": "UiPath: لقطة سريعة لأرباح الربع الثالث من العام المالي"
+          "title": "UiPath Q3 Earnings Call Highlights",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/uipath-q3-earnings-call-highlights-011455937.html",
+          "provider": "MarketBeat",
+          "time_utc": "2026-12-04 01:14",
+          "title_ar": "يسلط الضوء على مكالمة أرباح UiPath Q3"
         },
         {
-          "title": "Stock Market Today, Dec. 2: UiPath Slides Ahead of Earnings as Analysts Cut Price Targets",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-2-230448491.html",
-          "provider": "Motley Fool",
-          "time_utc": "2026-12-02 23:04",
-          "title_ar": "سوق الأسهم اليوم، 2 ديسمبر: انخفاض UiPath قبل الأرباح مع قيام المحللين بخفض أهداف الأسعار"
+          "title": "UiPath Inc (PATH) (Q3 2027) Earnings Call Highlights: Strong Margins and Large-Deal Momentum ...",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/uipath-inc-path-q3-2027-002025905.html",
+          "provider": "GuruFocus.com",
+          "time_utc": "2026-12-04 00:20",
+          "title_ar": "UiPath Inc (PATH) (الربع الثالث من عام 2027) أبرز نقاط الاتصال بالأرباح: هوامش قوية وزخم كبير للصفقات ..."
         }
       ],
       "news_src": "yahoo",
       "stars": 1,
-      "reasons": [
-        "ah_down"
-      ]
+      "reasons": []
     },
     {
       "symbol": "COO",
       "sector": "Health Care",
       "close": 57.78,
       "change_pct": -2.96,
-      "rvol": 1.72,
+      "rvol": 1.73,
       "adr_pct": 2.85,
       "rsi2": 16.2,
       "tradingview": "https://www.tradingview.com/chart/?symbol=COO",
@@ -804,8 +839,8 @@
       "when": "after_close_today",
       "report_date": "2026-12-03",
       "eps_est": 1.07,
-      "eps_act": null,
-      "surprise_pct": null,
+      "eps_act": 1.08,
+      "surprise_pct": 1.12,
       "gap_trigger": 60.09,
       "uptrend": false,
       "dist_high_pct": -35.7,
@@ -814,19 +849,26 @@
       "halal_status": "pass",
       "debt_pct": 18.0,
       "cash_pct": 1.0,
-      "ah_pct": -0.48,
-      "earnings_date": "2026-12-03",
-      "earnings_in_days": 0,
+      "ah_pct": null,
+      "earnings_date": "2027-03-11",
+      "earnings_in_days": 97,
       "news": [
         {
-          "title": "Can Cooper Companies (The) (NASDAQ:COO) Prove Its Strength In Care Demand?",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOHNWM25lcElxWXpYODR5eWJtV0xwX0tyb1p6TFpXZEdDMmQwUWZrV0xaMExNQnlSR2t0c2E1VUlVd3hEZm8tdm1XaGJXOHYtOG1zYy16Q1ZvZjVFYXhHZlVtWTBGbzRIalYwaUk4VU5DVVQ2YkUtck43OXRTbW55OWZ3U1FFQWNEVkljczh0SnllRzZYTnhLNjZvRkwzVkZuMGV6cWQ3eVNVa1NiLW9WNWFnbDI?oc=5",
-          "provider": "Kalkine Media",
-          "time_utc": "2026-12-01 18:15",
-          "title_ar": "هل تستطيع شركات كوبر (NASDAQ:COO) إثبات قوتها في الطلب على الرعاية؟"
+          "title": "Cooper Companies Q4 Earnings Call Highlights",
+          "url": "https://finance.yahoo.com/healthcare/articles/cooper-companies-q4-earnings-call-011454132.html",
+          "provider": "MarketBeat",
+          "time_utc": "2026-12-04 01:14",
+          "title_ar": "أبرز نتائج أرباح شركات كوبر للربع الرابع"
+        },
+        {
+          "title": "The Cooper Companies Inc (COO) (Q4 2026) Earnings Call Highlights: Solid Q4 Beat, $50 Million ...",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/cooper-companies-inc-coo-q4-002025568.html",
+          "provider": "GuruFocus.com",
+          "time_utc": "2026-12-04 00:20",
+          "title_ar": "أبرز نقاط أرباح شركة Cooper Companies Inc (COO) (الربع الرابع من عام 2026): فوز قوي في الربع الرابع، 50 مليون دولار ..."
         }
       ],
-      "news_src": "google",
+      "news_src": "yahoo",
       "stars": 1,
       "reasons": []
     }
@@ -850,7 +892,7 @@
       "debt_pct": 13.5,
       "cash_pct": 10.8,
       "earnings_date": "2027-03-02",
-      "earnings_in_days": 89,
+      "earnings_in_days": 88,
       "news": [
         {
           "title": "Box (BOX) Shares Climbed, What Is Driving Attention Now?",

@@ -1604,7 +1604,9 @@ date,symbol,pattern,rank,close,market_ok,shown,halal
 2026-12-02,VSXY,radar,5,94.92,True,False,fail
 2026-12-02,KR,radar,6,67.3,True,False,fail
 2026-12-02,KSS,watch,1,26.87,True,False,fail
+2026-12-03,DLTR,pullback,7,148.4,True,False,fail
 2026-12-03,BIIB,ep,1,308.25,True,True,pass
+2026-12-03,PANW,ep,2,461.91,True,True,pass
 2026-12-03,CTAS,rsi2,1,218.39,True,True,pass
 2026-12-03,GILD,rsi2,2,171.8,True,True,pass
 2026-12-03,EBAY,rsi2,3,107.39,True,True,pass
@@ -1627,10 +1629,9 @@ date,symbol,pattern,rank,close,market_ok,shown,halal
 2026-12-03,BDX,pullback,4,215.12,True,False,fail
 2026-12-03,SWK,pullback,5,109.36,True,False,fail
 2026-12-03,HOG,pullback,6,33.36,True,False,fail
-2026-12-03,DLTR,pullback,7,148.4,True,False,fail
-2026-12-03,LW,pullback,8,52.13,True,False,fail
-2026-12-03,ZBH,pullback,9,106.09,True,False,fail
-2026-12-03,ETSY,pullback,10,82.12,True,False,fail
+2026-12-03,LW,pullback,7,52.13,True,False,fail
+2026-12-03,ZBH,pullback,8,106.09,True,False,fail
+2026-12-03,ETSY,pullback,9,82.12,True,False,fail
 2026-12-03,PGNY,breakout,1,36.78,True,False,pass
 2026-12-03,FA,breakout,2,22.05,True,False,fail
 2026-12-03,GEHC,breakout,3,82.72,True,False,pass
@@ -1644,8 +1645,9 @@ date,symbol,pattern,rank,close,market_ok,shown,halal
 2026-12-03,HZN,breakout,11,81.44,True,False,fail
 2026-12-03,MAR,breakout,12,424.05,True,False,doubtful
 2026-12-03,TRMB,breakout,13,54.49,True,False,pass
-2026-12-03,ADM,breakout,14,67.23,True,False,fail
-2026-12-03,APTV,breakout,15,38.06,True,False,fail
+2026-12-03,CRI,breakout,14,36.28,True,False,fail
+2026-12-03,ADM,breakout,15,67.23,True,False,fail
+2026-12-03,APTV,breakout,16,38.06,True,False,fail
 2026-12-03,DOCU,radar,1,76.72,True,False,pass
 2026-12-03,VEEV,radar,2,267.48,True,False,pass
 2026-12-03,GWRE,radar,3,151.1,True,False,pass
