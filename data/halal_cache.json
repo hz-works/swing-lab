@@ -1410,11 +1410,13 @@
   }
  },
  "DOW": {
-  "checked": "2026-11-04",
+  "checked": "2026-12-05",
   "info": {
+   "avgClose36m": 38.4751,
    "industry": "Chemicals",
-   "marketCap": 23521456128,
+   "marketCap": 21311084544,
    "sector": "Basic Materials",
+   "sharesOutstanding": 723881907,
    "totalCash": 4486000128,
    "totalDebt": 18965999616
   }
@@ -2489,6 +2491,18 @@
    "sharesOutstanding": 590588700,
    "totalCash": 1676000000,
    "totalDebt": 24157999104
+  }
+ },
+ "KRC": {
+  "checked": "2026-12-05",
+  "info": {
+   "avgClose36m": 36.2855,
+   "industry": "REIT - Office",
+   "marketCap": 4005965568,
+   "sector": "Real Estate",
+   "sharesOutstanding": 116308988,
+   "totalCash": 94301000,
+   "totalDebt": 4504018944
   }
  },
  "KSS": {
@@ -3609,6 +3623,18 @@
    "totalDebt": 6412100096
   }
  },
+ "SHAK": {
+  "checked": "2026-12-05",
+  "info": {
+   "avgClose36m": 93.8131,
+   "industry": "Restaurants",
+   "marketCap": 3185241344,
+   "sector": "Consumer Cyclical",
+   "sharesOutstanding": 40421151,
+   "totalCash": 319004000,
+   "totalDebt": 973075008
+  }
+ },
  "SHW": {
   "checked": "2026-11-17",
   "info": {
@@ -4181,6 +4207,18 @@
    "totalDebt": 1678000000
   }
  },
+ "VNT": {
+  "checked": "2026-12-05",
+  "info": {
+   "avgClose36m": 36.7695,
+   "industry": "Scientific & Technical Instruments",
+   "marketCap": 6078256128,
+   "sector": "Technology",
+   "sharesOutstanding": 132800000,
+   "totalCash": 258400000,
+   "totalDebt": 1932499968
+  }
+ },
  "VRSK": {
   "checked": "2026-12-02",
   "info": {
@@ -4321,6 +4359,18 @@
    "sharesOutstanding": 733609863,
    "totalCash": 2274909952,
    "totalDebt": 21189011456
+  }
+ },
+ "WH": {
+  "checked": "2026-12-05",
+  "info": {
+   "avgClose36m": 81.492,
+   "industry": "Lodging",
+   "marketCap": 5727815680,
+   "sector": "Consumer Cyclical",
+   "sharesOutstanding": 72900802,
+   "totalCash": 71000000,
+   "totalDebt": 2727000064
   }
  },
  "WING": {
