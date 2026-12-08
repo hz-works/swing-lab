@@ -855,6 +855,18 @@
    "totalDebt": 2373900032
   }
  },
+ "CHWY": {
+  "checked": "2026-12-08",
+  "info": {
+   "avgClose36m": 28.1214,
+   "industry": "Internet Retail",
+   "marketCap": 8199315968,
+   "sector": "Consumer Cyclical",
+   "sharesOutstanding": 225449020,
+   "totalCash": 612200000,
+   "totalDebt": 1161200000
+  }
+ },
  "CI": {
   "checked": "2026-11-18",
   "info": {
@@ -947,6 +959,18 @@
    "sharesOutstanding": 115889924,
    "totalCash": 570800000,
    "totalDebt": 2965900032
+  }
+ },
+ "CNM": {
+  "checked": "2026-12-08",
+  "info": {
+   "avgClose36m": 50.2411,
+   "industry": "Industrial Distribution",
+   "marketCap": 7219716096,
+   "sector": "Industrials",
+   "sharesOutstanding": 180566816,
+   "totalCash": 312000000,
+   "totalDebt": 2748999936
   }
  },
  "CON": {
@@ -1753,6 +1777,18 @@
    "totalDebt": 2563300096
   }
  },
+ "FDX": {
+  "checked": "2026-12-08",
+  "info": {
+   "avgClose36m": 237.2385,
+   "industry": "Integrated Freight & Logistics",
+   "marketCap": 72402731008,
+   "sector": "Industrials",
+   "sharesOutstanding": 234199353,
+   "totalCash": 11480999936,
+   "totalDebt": 34127998976
+  }
+ },
  "FERG": {
   "checked": "2026-11-20",
   "info": {
@@ -1821,6 +1857,18 @@
    "sharesOutstanding": 347657035,
    "totalCash": 4536000000,
    "totalDebt": 7578999808
+  }
+ },
+ "FTI": {
+  "checked": "2026-12-08",
+  "info": {
+   "avgClose36m": 41.6696,
+   "industry": "Oil & Gas Equipment & Services",
+   "marketCap": 23870478336,
+   "sector": "Energy",
+   "sharesOutstanding": 388833346,
+   "totalCash": 1049299968,
+   "totalDebt": 1299600000
   }
  },
  "FTRE": {
@@ -2607,6 +2655,18 @@
    "sharesOutstanding": 137780447,
    "totalCash": 166300000,
    "totalDebt": 3956699904
+  }
+ },
+ "LYFT": {
+  "checked": "2026-12-08",
+  "info": {
+   "avgClose36m": 15.4072,
+   "industry": "Software - Application",
+   "marketCap": 6254182912,
+   "sector": "Technology",
+   "sharesOutstanding": 377896271,
+   "totalCash": 1904861952,
+   "totalDebt": 1287836032
   }
  },
  "LYV": {
@@ -4253,6 +4313,18 @@
    "sharesOutstanding": 253537674,
    "totalCash": 6303300096,
    "totalDebt": 6478400000
+  }
+ },
+ "VSTS": {
+  "checked": "2026-12-08",
+  "info": {
+   "avgClose36m": 11.8332,
+   "industry": "Rental & Leasing Services",
+   "marketCap": 2137163648,
+   "sector": "Industrials",
+   "sharesOutstanding": 132250224,
+   "totalCash": 92212000,
+   "totalDebt": 1294272000
   }
  },
  "VSXY": {
