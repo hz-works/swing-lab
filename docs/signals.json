@@ -1,26 +1,26 @@
 {
-  "date": "2026-12-07",
-  "generated_utc": "2026-12-08 07:46",
+  "date": "2026-12-08",
+  "generated_utc": "2026-12-09 06:48",
   "market": {
     "ok": false,
-    "spy": 721.14,
-    "spy_sma200": 732.61
+    "spy": 724.36,
+    "spy_sma200": 732.84
   },
   "counts": {
     "ep": 2,
-    "rsi2": 5,
-    "pullback": 13,
-    "breakout": 7,
-    "radar": 1,
-    "watch": 2
+    "rsi2": 8,
+    "pullback": 7,
+    "breakout": 9,
+    "radar": 4,
+    "watch": 3
   },
   "halal_excluded": {
     "ep": 0,
-    "rsi2": 11,
-    "pullback": 12,
-    "breakout": 8,
+    "rsi2": 21,
+    "pullback": 14,
+    "breakout": 6,
     "radar": 3,
-    "watch": 4
+    "watch": 1
   },
   "patterns": {
     "ep": [],

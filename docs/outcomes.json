@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-08 07:46",
+  "generated_utc": "2026-12-09 06:48",
   "first_signal": "2026-11-03",
-  "last_price_date": "2026-12-07",
+  "last_price_date": "2026-12-08",
   "method": "next open -> close after 5/10/20 sessions, minus SPY; first appearance only",
   "patterns": {
     "breakout": {
@@ -24,12 +24,12 @@
           "win_pct": 36.4
         },
         "20d": {
-          "done": 7,
-          "avg_ret_pct": -5.91,
-          "avg_excess_pct": -2.71,
-          "median_excess_pct": -1.93,
-          "beat_market_pct": 28.6,
-          "win_pct": 28.6
+          "done": 9,
+          "avg_ret_pct": -3.52,
+          "avg_excess_pct": -0.33,
+          "median_excess_pct": -1.48,
+          "beat_market_pct": 44.4,
+          "win_pct": 33.3
         }
       },
       "shown": {
@@ -177,12 +177,12 @@
           "win_pct": 35.0
         },
         "20d": {
-          "done": 5,
-          "avg_ret_pct": 4.73,
-          "avg_excess_pct": 7.53,
+          "done": 11,
+          "avg_ret_pct": 3.29,
+          "avg_excess_pct": 6.28,
           "median_excess_pct": 3.84,
-          "beat_market_pct": 80.0,
-          "win_pct": 60.0
+          "beat_market_pct": 72.7,
+          "win_pct": 54.5
         }
       },
       "shown": {
@@ -218,12 +218,12 @@
           "win_pct": 50.4
         },
         "20d": {
-          "done": 42,
-          "avg_ret_pct": 0.69,
-          "avg_excess_pct": 3.35,
+          "done": 44,
+          "avg_ret_pct": 0.97,
+          "avg_excess_pct": 3.65,
           "median_excess_pct": 2.06,
-          "beat_market_pct": 64.3,
-          "win_pct": 47.6
+          "beat_market_pct": 63.6,
+          "win_pct": 47.7
         }
       },
       "shown": {
@@ -245,12 +245,12 @@
           "win_pct": 37.0
         },
         "20d": {
-          "done": 9,
-          "avg_ret_pct": 3.06,
-          "avg_excess_pct": 5.71,
+          "done": 11,
+          "avg_ret_pct": 3.73,
+          "avg_excess_pct": 6.48,
           "median_excess_pct": 1.09,
-          "beat_market_pct": 66.7,
-          "win_pct": 55.6
+          "beat_market_pct": 63.6,
+          "win_pct": 54.5
         }
       }
     },
@@ -274,12 +274,12 @@
           "win_pct": 23.1
         },
         "20d": {
-          "done": 5,
-          "avg_ret_pct": -2.86,
-          "avg_excess_pct": -0.06,
-          "median_excess_pct": 0.27,
-          "beat_market_pct": 60.0,
-          "win_pct": 20.0
+          "done": 6,
+          "avg_ret_pct": -1.78,
+          "avg_excess_pct": 1.09,
+          "median_excess_pct": 0.52,
+          "beat_market_pct": 66.7,
+          "win_pct": 33.3
         }
       },
       "shown": {

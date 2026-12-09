@@ -485,6 +485,18 @@
    "totalDebt": 1968884992
   }
  },
+ "AVAV": {
+  "checked": "2026-12-09",
+  "info": {
+   "avgClose36m": 192.4921,
+   "industry": "Aerospace & Defense",
+   "marketCap": 5317878272,
+   "sector": "Industrials",
+   "sharesOutstanding": 50820702,
+   "totalCash": 580227008,
+   "totalDebt": 850822976
+  }
+ },
  "AVTR": {
   "checked": "2026-11-11",
   "info": {
@@ -641,6 +653,18 @@
    "totalDebt": 4466800128
   }
  },
+ "BMRN": {
+  "checked": "2026-12-09",
+  "info": {
+   "avgClose36m": 67.0188,
+   "industry": "Biotechnology",
+   "marketCap": 12533986304,
+   "sector": "Healthcare",
+   "sharesOutstanding": 193694734,
+   "totalCash": 736006976,
+   "totalDebt": 4190210048
+  }
+ },
  "BMY": {
   "checked": "2026-11-18",
   "info": {
@@ -687,6 +711,18 @@
    "sharesOutstanding": 152722385,
    "totalCash": 119700000,
    "totalDebt": 1737200000
+  }
+ },
+ "BROS": {
+  "checked": "2026-12-09",
+  "info": {
+   "avgClose36m": 49.6964,
+   "industry": "Restaurants",
+   "marketCap": 5079342592,
+   "sector": "Consumer Cyclical",
+   "sharesOutstanding": 137950644,
+   "totalCash": 194923008,
+   "totalDebt": 1298061056
   }
  },
  "BSY": {
@@ -2645,6 +2681,30 @@
    "totalDebt": 4313245184
   }
  },
+ "LULU": {
+  "checked": "2026-12-09",
+  "info": {
+   "avgClose36m": 251.8111,
+   "industry": "Apparel Retail",
+   "marketCap": 11133194240,
+   "sector": "Consumer Cyclical",
+   "sharesOutstanding": 105594064,
+   "totalCash": 1389736960,
+   "totalDebt": 2141127040
+  }
+ },
+ "LUV": {
+  "checked": "2026-12-09",
+  "info": {
+   "avgClose36m": 34.928,
+   "industry": "Airlines",
+   "marketCap": 21596360704,
+   "sector": "Industrials",
+   "sharesOutstanding": 489602380,
+   "totalCash": 3624000000,
+   "totalDebt": 6871000064
+  }
+ },
  "LW": {
   "checked": "2026-11-12",
   "info": {
@@ -2955,6 +3015,18 @@
    "sector": "Utilities",
    "totalCash": 162000000,
    "totalDebt": 23466999808
+  }
+ },
+ "NSC": {
+  "checked": "2026-12-09",
+  "info": {
+   "avgClose36m": 271.9926,
+   "industry": "Railroads",
+   "marketCap": 74017939456,
+   "sector": "Industrials",
+   "sharesOutstanding": 224616686,
+   "totalCash": 1598000000,
+   "totalDebt": 17146999808
   }
  },
  "NTAP": {
@@ -3305,6 +3377,18 @@
    "sharesOutstanding": 202082128,
    "totalCash": 295000000,
    "totalDebt": 4107000064
+  }
+ },
+ "PLAB": {
+  "checked": "2026-12-09",
+  "info": {
+   "avgClose36m": 27.4918,
+   "industry": "Semiconductor Equipment & Materials",
+   "marketCap": 1492628352,
+   "sector": "Technology",
+   "sharesOutstanding": 58997167,
+   "totalCash": 672811008,
+   "totalDebt": 3893000
   }
  },
  "PLTR": {
@@ -3671,6 +3755,18 @@
    "sharesOutstanding": 261961461,
    "totalCash": 67646000,
    "totalDebt": 2443017984
+  }
+ },
+ "SBUX": {
+  "checked": "2026-12-09",
+  "info": {
+   "avgClose36m": 93.3521,
+   "industry": "Restaurants",
+   "marketCap": 123757854720,
+   "sector": "Consumer Cyclical",
+   "sharesOutstanding": 1140100000,
+   "totalCash": 3864199936,
+   "totalDebt": 22435999744
   }
  },
  "SGI": {
@@ -4159,6 +4255,18 @@
    "sharesOutstanding": 214494967,
    "totalCash": 476000000,
    "totalDebt": 7048999936
+  }
+ },
+ "UNP": {
+  "checked": "2026-12-09",
+  "info": {
+   "avgClose36m": 246.3095,
+   "industry": "Railroads",
+   "marketCap": 174709620736,
+   "sector": "Industrials",
+   "sharesOutstanding": 594250416,
+   "totalCash": 3086000128,
+   "totalDebt": 31111999488
   }
  },
  "UPS": {
