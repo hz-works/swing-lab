@@ -141,6 +141,18 @@
    "totalDebt": 13396989952
   }
  },
+ "ADBE": {
+  "checked": "2026-12-10",
+  "info": {
+   "avgClose36m": 391.4007,
+   "industry": "Software - Application",
+   "marketCap": 80992526336,
+   "sector": "Technology",
+   "sharesOutstanding": 389200000,
+   "totalCash": 5946999808,
+   "totalDebt": 6543000064
+  }
+ },
  "ADI": {
   "checked": "2026-11-19",
   "info": {
@@ -223,6 +235,18 @@
    "sharesOutstanding": 167573333,
    "totalCash": 147954000,
    "totalDebt": 1920747008
+  }
+ },
+ "AHR": {
+  "checked": "2026-12-10",
+  "info": {
+   "avgClose36m": 36.4512,
+   "industry": "REIT - Healthcare Facilities",
+   "marketCap": 14179381248,
+   "sector": "Real Estate",
+   "sharesOutstanding": 232068432,
+   "totalCash": 223616000,
+   "totalDebt": 1519522048
   }
  },
  "ALKS": {
@@ -495,6 +519,18 @@
    "sharesOutstanding": 50820702,
    "totalCash": 580227008,
    "totalDebt": 850822976
+  }
+ },
+ "AVGO": {
+  "checked": "2026-12-10",
+  "info": {
+   "avgClose36m": 258.1771,
+   "industry": "Semiconductors",
+   "marketCap": 1510233341952,
+   "sector": "Technology",
+   "sharesOutstanding": 4773629865,
+   "totalCash": 28623998976,
+   "totalDebt": 57223000064
   }
  },
  "AVTR": {
@@ -913,6 +949,18 @@
    "sharesOutstanding": 263502561,
    "totalCash": 7295000064,
    "totalDebt": 31142000640
+  }
+ },
+ "CIEN": {
+  "checked": "2026-12-10",
+  "info": {
+   "avgClose36m": 177.3148,
+   "industry": "Communication Equipment",
+   "marketCap": 37472903168,
+   "sector": "Technology",
+   "sharesOutstanding": 141808525,
+   "totalCash": 2630000896,
+   "totalDebt": 3285876992
   }
  },
  "CL": {
@@ -4255,6 +4303,18 @@
    "sharesOutstanding": 214494967,
    "totalCash": 476000000,
    "totalDebt": 7048999936
+  }
+ },
+ "UNH": {
+  "checked": "2026-12-10",
+  "info": {
+   "avgClose36m": 429.4967,
+   "industry": "Healthcare Plans",
+   "marketCap": 322281406464,
+   "sector": "Healthcare",
+   "sharesOutstanding": 896022611,
+   "totalCash": 28548999168,
+   "totalDebt": 74330996736
   }
  },
  "UNP": {
