@@ -286,11 +286,11 @@
   }
  },
  "AMCR": {
-  "checked": "2026-11-12",
+  "checked": "2026-12-16",
   "info": {
-   "avgClose36m": 46.4036,
+   "avgClose36m": 46.3124,
    "industry": "Packaging & Containers",
-   "marketCap": 20228841472,
+   "marketCap": 18741698560,
    "sector": "Consumer Cyclical",
    "sharesOutstanding": 461845690,
    "totalCash": 832000000,
@@ -310,11 +310,11 @@
   }
  },
  "AMRX": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-16",
   "info": {
-   "avgClose36m": 10.2081,
+   "avgClose36m": 10.6916,
    "industry": "Drug Manufacturers - Specialty & Generic",
-   "marketCap": 7449063936,
+   "marketCap": 7142460928,
    "sector": "Healthcare",
    "sharesOutstanding": 348412726,
    "totalCash": 162211008,
@@ -762,11 +762,11 @@
   }
  },
  "BRKR": {
-  "checked": "2026-11-12",
+  "checked": "2026-12-16",
   "info": {
-   "avgClose36m": 54.9376,
+   "avgClose36m": 54.7043,
    "industry": "Medical Devices",
-   "marketCap": 9213742080,
+   "marketCap": 8373768704,
    "sector": "Healthcare",
    "sharesOutstanding": 152722385,
    "totalCash": 119700000,
@@ -882,11 +882,11 @@
   }
  },
  "CCI": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-16",
   "info": {
-   "avgClose36m": 96.3321,
+   "avgClose36m": 95.562,
    "industry": "REIT - Specialty",
-   "marketCap": 38646456320,
+   "marketCap": 36544577536,
    "sector": "Real Estate",
    "sharesOutstanding": 425481189,
    "totalCash": 133000000,
@@ -1212,11 +1212,11 @@
   }
  },
  "CROX": {
-  "checked": "2026-11-12",
+  "checked": "2026-12-16",
   "info": {
-   "avgClose36m": 110.3974,
+   "avgClose36m": 112.1229,
    "industry": "Footwear & Accessories",
-   "marketCap": 7173344256,
+   "marketCap": 6498899968,
    "sector": "Consumer Cyclical",
    "sharesOutstanding": 45725039,
    "totalCash": 163456992,
@@ -1792,11 +1792,11 @@
   }
  },
  "EPAM": {
-  "checked": "2026-11-10",
+  "checked": "2026-12-16",
   "info": {
-   "avgClose36m": 186.8855,
+   "avgClose36m": 183.597,
    "industry": "Information Technology Services",
-   "marketCap": 8366296576,
+   "marketCap": 7546861568,
    "sector": "Technology",
    "sharesOutstanding": 51023335,
    "totalCash": 965172992,
@@ -1888,11 +1888,11 @@
   }
  },
  "FA": {
-  "checked": "2026-11-12",
+  "checked": "2026-12-16",
   "info": {
-   "avgClose36m": 16.538,
+   "avgClose36m": 16.7216,
    "industry": "Specialty Business Services",
-   "marketCap": 3673285120,
+   "marketCap": 3570102784,
    "sector": "Industrials",
    "sharesOutstanding": 171970264,
    "totalCash": 246854000,
@@ -2090,13 +2090,13 @@
   }
  },
  "GDDY": {
-  "checked": "2026-11-12",
+  "checked": "2026-12-16",
   "info": {
-   "avgClose36m": 134.238,
+   "avgClose36m": 134.5004,
    "industry": "Software - Infrastructure",
-   "marketCap": 13622788096,
+   "marketCap": 11421958144,
    "sector": "Technology",
-   "sharesOutstanding": 121274701,
+   "sharesOutstanding": 113809861,
    "totalCash": 1164899968,
    "totalDebt": 3841999872
   }
@@ -2186,15 +2186,15 @@
   }
  },
  "GO": {
-  "checked": "2026-11-10",
+  "checked": "2026-12-16",
   "info": {
-   "avgClose36m": 16.0607,
+   "avgClose36m": 15.5027,
    "industry": "Grocery Stores",
-   "marketCap": 1415917440,
+   "marketCap": 1123539840,
    "sector": "Consumer Defensive",
-   "sharesOutstanding": 99084492,
-   "totalCash": 74199000,
-   "totalDebt": 1850872064
+   "sharesOutstanding": 99165036,
+   "totalCash": 59832000,
+   "totalDebt": 1822046976
   }
  },
  "GPC": {
@@ -2352,11 +2352,11 @@
   }
  },
  "HOG": {
-  "checked": "2026-11-12",
+  "checked": "2026-12-16",
   "info": {
-   "avgClose36m": 28.8296,
+   "avgClose36m": 28.8676,
    "industry": "Recreational Vehicles",
-   "marketCap": 3276191744,
+   "marketCap": 2738912768,
    "sector": "Consumer Cyclical",
    "sharesOutstanding": 100992350,
    "totalCash": 1409524992,
@@ -3357,6 +3357,18 @@
    "totalDebt": 2472499968
   }
  },
+ "ORCL": {
+  "checked": "2026-12-16",
+  "info": {
+   "avgClose36m": 165.5965,
+   "industry": "Software - Infrastructure",
+   "marketCap": 337710120960,
+   "sector": "Technology",
+   "sharesOutstanding": 3117708046,
+   "totalCash": 34737999872,
+   "totalDebt": 172646006784
+  }
+ },
  "ORLY": {
   "checked": "2026-12-03",
   "info": {
@@ -3629,6 +3641,18 @@
    "totalDebt": 16966884352
   }
  },
+ "PODD": {
+  "checked": "2026-12-16",
+  "info": {
+   "avgClose36m": 227.6575,
+   "industry": "Medical Devices",
+   "marketCap": 9791721472,
+   "sector": "Healthcare",
+   "sharesOutstanding": 69371043,
+   "totalCash": 584400000,
+   "totalDebt": 1038400000
+  }
+ },
  "PPG": {
   "checked": "2026-11-17",
   "info": {
@@ -3675,6 +3699,18 @@
    "sharesOutstanding": 138801872,
    "totalCash": 436600000,
    "totalDebt": 3464000000
+  }
+ },
+ "PRVA": {
+  "checked": "2026-12-16",
+  "info": {
+   "avgClose36m": 21.8239,
+   "industry": "Health Information Services",
+   "marketCap": 3406302464,
+   "sector": "Healthcare",
+   "sharesOutstanding": 127768286,
+   "totalCash": 446283008,
+   "totalDebt": 8256000
   }
  },
  "PSA": {
