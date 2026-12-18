@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-17 02:29",
+  "generated_utc": "2026-12-18 01:32",
   "first_signal": "2026-11-03",
   "last_price_date": "2026-12-16",
   "method": "next open -> close after 5/10/20 sessions, minus SPY; first appearance only",

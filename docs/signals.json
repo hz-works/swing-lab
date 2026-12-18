@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "generated_utc": "2026-12-17 02:29",
+  "generated_utc": "2026-12-18 01:31",
   "market": {
     "ok": false,
     "spy": 696.15,
@@ -19,7 +19,7 @@
     "rsi2": 32,
     "pullback": 13,
     "breakout": 4,
-    "radar": 2,
+    "radar": 3,
     "watch": 0
   },
   "patterns": {

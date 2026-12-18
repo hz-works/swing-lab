@@ -2449,3 +2449,4 @@ date,symbol,pattern,rank,close,market_ok,shown,halal
 2026-12-16,ACN,radar,2,220.9,False,False,pass
 2026-12-16,KMX,radar,3,49.42,False,False,fail
 2026-12-16,GIS,radar,4,30.29,False,False,fail
+2026-12-16,LEN,radar,5,69.93,False,False,fail

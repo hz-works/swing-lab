@@ -130,11 +130,11 @@
   }
  },
  "ACN": {
-  "checked": "2026-11-17",
+  "checked": "2026-12-18",
   "info": {
-   "avgClose36m": 282.2697,
+   "avgClose36m": 279.6646,
    "industry": "Information Technology Services",
-   "marketCap": 141351665664,
+   "marketCap": 126406000640,
    "sector": "Technology",
    "sharesOutstanding": 590737475,
    "totalCash": 12837769216,
@@ -1012,11 +1012,11 @@
   }
  },
  "CMCSA": {
-  "checked": "2026-11-17",
+  "checked": "2026-12-18",
   "info": {
-   "avgClose36m": 32.3466,
+   "avgClose36m": 31.9765,
    "industry": "Telecom Services",
-   "marketCap": 89875963904,
+   "marketCap": 90692698112,
    "sector": "Communication Services",
    "sharesOutstanding": 3541561960,
    "totalCash": 7596000256,
@@ -1024,11 +1024,11 @@
   }
  },
  "CMG": {
-  "checked": "2026-11-17",
+  "checked": "2026-12-18",
   "info": {
-   "avgClose36m": 46.4679,
+   "avgClose36m": 46.2796,
    "industry": "Restaurants",
-   "marketCap": 45324054528,
+   "marketCap": 43755483136,
    "sector": "Consumer Cyclical",
    "sharesOutstanding": 1264975000,
    "totalCash": 902563968,
@@ -1828,11 +1828,11 @@
   }
  },
  "EW": {
-  "checked": "2026-11-17",
+  "checked": "2026-12-18",
   "info": {
-   "avgClose36m": 80.0059,
+   "avgClose36m": 80.9445,
    "industry": "Medical Devices",
-   "marketCap": 60622249984,
+   "marketCap": 61122502656,
    "sector": "Healthcare",
    "sharesOutstanding": 575000000,
    "totalCash": 4644700160,
@@ -2352,11 +2352,11 @@
   }
  },
  "HIW": {
-  "checked": "2026-11-17",
+  "checked": "2026-12-18",
   "info": {
-   "avgClose36m": 28.1569,
+   "avgClose36m": 28.3919,
    "industry": "REIT - Office",
-   "marketCap": 3430636800,
+   "marketCap": 3190244864,
    "sector": "Real Estate",
    "sharesOutstanding": 110315322,
    "totalCash": 279204992,
@@ -2766,11 +2766,11 @@
   }
  },
  "KMX": {
-  "checked": "2026-11-17",
+  "checked": "2026-12-18",
   "info": {
-   "avgClose36m": 63.2035,
+   "avgClose36m": 62.7777,
    "industry": "Auto & Truck Dealerships",
-   "marketCap": 7129786880,
+   "marketCap": 7989960192,
    "sector": "Consumer Cyclical",
    "sharesOutstanding": 141942807,
    "totalCash": 170524992,
@@ -2835,6 +2835,18 @@
    "sharesOutstanding": 121994697,
    "totalCash": 630000000,
    "totalDebt": 6563999744
+  }
+ },
+ "LEN": {
+  "checked": "2026-12-18",
+  "info": {
+   "avgClose36m": 123.5945,
+   "industry": "Residential Construction",
+   "marketCap": 15722825728,
+   "sector": "Consumer Cyclical",
+   "sharesOutstanding": 207876222,
+   "totalCash": 8610205696,
+   "totalDebt": 4271604992
   }
  },
  "LFST": {
@@ -3476,15 +3488,15 @@
   }
  },
  "PANW": {
-  "checked": "2026-11-17",
+  "checked": "2026-12-18",
   "info": {
-   "avgClose36m": 204.2064,
+   "avgClose36m": 211.1978,
    "industry": "Software - Infrastructure",
-   "marketCap": 253237886976,
+   "marketCap": 382577770496,
    "sector": "Technology",
-   "sharesOutstanding": 818771631,
-   "totalCash": 3071000064,
-   "totalDebt": 2567000064
+   "sharesOutstanding": 821000000,
+   "totalCash": 3055000064,
+   "totalDebt": 2712000000
   }
  },
  "PATH": {
@@ -3690,11 +3702,11 @@
   }
  },
  "PPG": {
-  "checked": "2026-11-17",
+  "checked": "2026-12-18",
   "info": {
-   "avgClose36m": 118.8105,
+   "avgClose36m": 118.2873,
    "industry": "Specialty Chemicals",
-   "marketCap": 26689138688,
+   "marketCap": 25180391424,
    "sector": "Basic Materials",
    "sharesOutstanding": 220900000,
    "totalCash": 1642000000,
@@ -3828,11 +3840,11 @@
   }
  },
  "RCL": {
-  "checked": "2026-11-17",
+  "checked": "2026-12-18",
   "info": {
-   "avgClose36m": 235.3275,
+   "avgClose36m": 240.6697,
    "industry": "Travel Services",
-   "marketCap": 82217893888,
+   "marketCap": 82134966272,
    "sector": "Consumer Cyclical",
    "sharesOutstanding": 267470925,
    "totalCash": 851000000,
@@ -4770,11 +4782,11 @@
   }
  },
  "VRSN": {
-  "checked": "2026-11-17",
+  "checked": "2026-12-18",
   "info": {
-   "avgClose36m": 236.1995,
+   "avgClose36m": 239.0569,
    "industry": "Software - Infrastructure",
-   "marketCap": 27421290496,
+   "marketCap": 29056520192,
    "sector": "Technology",
    "sharesOutstanding": 89700000,
    "totalCash": 476100000,
