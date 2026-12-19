@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-18 01:32",
+  "generated_utc": "2026-12-19 01:22",
   "first_signal": "2026-11-03",
-  "last_price_date": "2026-12-16",
+  "last_price_date": "2026-12-17",
   "method": "next open -> close after 5/10/20 sessions, minus SPY; first appearance only",
   "patterns": {
     "breakout": {
@@ -16,19 +16,19 @@
           "win_pct": 52.6
         },
         "10d": {
-          "done": 36,
-          "avg_ret_pct": -3.18,
-          "avg_excess_pct": 0.57,
-          "median_excess_pct": 2.39,
-          "beat_market_pct": 66.7,
-          "win_pct": 36.1
+          "done": 38,
+          "avg_ret_pct": -3.27,
+          "avg_excess_pct": 0.39,
+          "median_excess_pct": 2.11,
+          "beat_market_pct": 63.2,
+          "win_pct": 34.2
         },
         "20d": {
-          "done": 20,
-          "avg_ret_pct": -1.38,
-          "avg_excess_pct": 3.31,
-          "median_excess_pct": 5.26,
-          "beat_market_pct": 75.0,
+          "done": 22,
+          "avg_ret_pct": -1.43,
+          "avg_excess_pct": 3.05,
+          "median_excess_pct": 3.87,
+          "beat_market_pct": 72.7,
           "win_pct": 50.0
         }
       },
@@ -57,12 +57,12 @@
           "win_pct": 47.1
         },
         "10d": {
-          "done": 15,
-          "avg_ret_pct": -3.24,
-          "avg_excess_pct": 0.81,
+          "done": 17,
+          "avg_ret_pct": -3.02,
+          "avg_excess_pct": 0.79,
           "median_excess_pct": 2.55,
-          "beat_market_pct": 53.3,
-          "win_pct": 33.3
+          "beat_market_pct": 52.9,
+          "win_pct": 35.3
         },
         "20d": {
           "done": 14,
@@ -84,12 +84,12 @@
           "win_pct": 43.8
         },
         "10d": {
-          "done": 14,
-          "avg_ret_pct": -3.04,
-          "avg_excess_pct": 1.11,
-          "median_excess_pct": 3.15,
-          "beat_market_pct": 57.1,
-          "win_pct": 35.7
+          "done": 16,
+          "avg_ret_pct": -2.83,
+          "avg_excess_pct": 1.06,
+          "median_excess_pct": 2.8,
+          "beat_market_pct": 56.2,
+          "win_pct": 37.5
         },
         "20d": {
           "done": 13,
@@ -113,20 +113,20 @@
           "win_pct": 45.9
         },
         "10d": {
-          "done": 73,
-          "avg_ret_pct": -2.64,
-          "avg_excess_pct": 1.54,
-          "median_excess_pct": 2.55,
-          "beat_market_pct": 61.6,
-          "win_pct": 28.8
+          "done": 74,
+          "avg_ret_pct": -2.62,
+          "avg_excess_pct": 1.52,
+          "median_excess_pct": 2.43,
+          "beat_market_pct": 62.2,
+          "win_pct": 28.4
         },
         "20d": {
-          "done": 65,
-          "avg_ret_pct": -1.76,
-          "avg_excess_pct": 2.34,
-          "median_excess_pct": 3.25,
-          "beat_market_pct": 67.7,
-          "win_pct": 43.1
+          "done": 66,
+          "avg_ret_pct": -1.71,
+          "avg_excess_pct": 2.37,
+          "median_excess_pct": 3.31,
+          "beat_market_pct": 68.2,
+          "win_pct": 43.9
         }
       },
       "shown": {
@@ -140,12 +140,12 @@
           "win_pct": 50.0
         },
         "10d": {
-          "done": 17,
-          "avg_ret_pct": -2.32,
-          "avg_excess_pct": 1.79,
-          "median_excess_pct": 2.55,
-          "beat_market_pct": 64.7,
-          "win_pct": 35.3
+          "done": 18,
+          "avg_ret_pct": -2.27,
+          "avg_excess_pct": 1.72,
+          "median_excess_pct": 2.17,
+          "beat_market_pct": 66.7,
+          "win_pct": 33.3
         },
         "20d": {
           "done": 12,
@@ -169,20 +169,20 @@
           "win_pct": 50.0
         },
         "10d": {
-          "done": 23,
-          "avg_ret_pct": -2.99,
-          "avg_excess_pct": 0.86,
-          "median_excess_pct": 0.19,
-          "beat_market_pct": 52.2,
-          "win_pct": 34.8
+          "done": 28,
+          "avg_ret_pct": -3.4,
+          "avg_excess_pct": 0.13,
+          "median_excess_pct": -0.26,
+          "beat_market_pct": 50.0,
+          "win_pct": 32.1
         },
         "20d": {
-          "done": 18,
-          "avg_ret_pct": 1.1,
-          "avg_excess_pct": 5.34,
-          "median_excess_pct": 4.91,
-          "beat_market_pct": 66.7,
-          "win_pct": 50.0
+          "done": 20,
+          "avg_ret_pct": -0.44,
+          "avg_excess_pct": 3.63,
+          "median_excess_pct": 2.75,
+          "beat_market_pct": 60.0,
+          "win_pct": 45.0
         }
       },
       "shown": {
@@ -210,20 +210,20 @@
           "win_pct": 48.9
         },
         "10d": {
-          "done": 131,
-          "avg_ret_pct": -0.67,
-          "avg_excess_pct": 1.0,
-          "median_excess_pct": 0.98,
-          "beat_market_pct": 55.0,
-          "win_pct": 48.1
+          "done": 137,
+          "avg_ret_pct": -0.92,
+          "avg_excess_pct": 0.77,
+          "median_excess_pct": 0.93,
+          "beat_market_pct": 53.3,
+          "win_pct": 46.7
         },
         "20d": {
-          "done": 104,
-          "avg_ret_pct": -0.78,
-          "avg_excess_pct": 3.66,
-          "median_excess_pct": 2.15,
-          "beat_market_pct": 65.4,
-          "win_pct": 32.7
+          "done": 123,
+          "avg_ret_pct": -1.02,
+          "avg_excess_pct": 3.12,
+          "median_excess_pct": 1.87,
+          "beat_market_pct": 61.0,
+          "win_pct": 32.5
         }
       },
       "shown": {
@@ -237,20 +237,20 @@
           "win_pct": 33.3
         },
         "10d": {
-          "done": 35,
-          "avg_ret_pct": -3.98,
-          "avg_excess_pct": -0.58,
-          "median_excess_pct": -0.64,
-          "beat_market_pct": 42.9,
-          "win_pct": 31.4
+          "done": 39,
+          "avg_ret_pct": -4.09,
+          "avg_excess_pct": -0.83,
+          "median_excess_pct": -0.9,
+          "beat_market_pct": 41.0,
+          "win_pct": 30.8
         },
         "20d": {
-          "done": 26,
-          "avg_ret_pct": -1.12,
-          "avg_excess_pct": 3.79,
-          "median_excess_pct": 3.35,
-          "beat_market_pct": 61.5,
-          "win_pct": 30.8
+          "done": 27,
+          "avg_ret_pct": -1.08,
+          "avg_excess_pct": 3.74,
+          "median_excess_pct": 3.28,
+          "beat_market_pct": 63.0,
+          "win_pct": 29.6
         }
       }
     },
@@ -266,12 +266,12 @@
           "win_pct": 21.4
         },
         "10d": {
-          "done": 13,
-          "avg_ret_pct": -3.29,
-          "avg_excess_pct": 2.17,
-          "median_excess_pct": -0.07,
-          "beat_market_pct": 46.2,
-          "win_pct": 23.1
+          "done": 14,
+          "avg_ret_pct": -3.55,
+          "avg_excess_pct": 1.66,
+          "median_excess_pct": -0.29,
+          "beat_market_pct": 42.9,
+          "win_pct": 21.4
         },
         "20d": {
           "done": 13,

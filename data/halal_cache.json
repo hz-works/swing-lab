@@ -594,15 +594,15 @@
   }
  },
  "BAH": {
-  "checked": "2026-11-18",
+  "checked": "2026-12-19",
   "info": {
-   "avgClose36m": 113.4822,
-   "industry": "Consulting Services",
-   "marketCap": 9968551936,
-   "sector": "Industrials",
-   "sharesOutstanding": 118602638,
-   "totalCash": 334000000,
-   "totalDebt": 4707999744
+   "avgClose36m": 112.6682,
+   "industry": null,
+   "marketCap": null,
+   "sector": null,
+   "sharesOutstanding": null,
+   "totalCash": null,
+   "totalDebt": null
   }
  },
  "BALL": {
@@ -1307,6 +1307,18 @@
    "totalDebt": 3647642880
   }
  },
+ "CVNA": {
+  "checked": "2026-12-19",
+  "info": {
+   "avgClose36m": 52.1865,
+   "industry": null,
+   "marketCap": null,
+   "sector": null,
+   "sharesOutstanding": null,
+   "totalCash": null,
+   "totalDebt": null
+  }
+ },
  "CVX": {
   "checked": "2026-11-18",
   "info": {
@@ -1708,15 +1720,15 @@
   }
  },
  "EL": {
-  "checked": "2026-11-17",
+  "checked": "2026-12-19",
   "info": {
-   "avgClose36m": 96.8221,
-   "industry": "Household & Personal Products",
-   "marketCap": 37870780416,
-   "sector": "Consumer Defensive",
-   "sharesOutstanding": 247823116,
-   "totalCash": 3198000128,
-   "totalDebt": 9200000000
+   "avgClose36m": 96.2363,
+   "industry": null,
+   "marketCap": null,
+   "sector": null,
+   "sharesOutstanding": null,
+   "totalCash": null,
+   "totalDebt": null
   }
  },
  "ELAN": {
@@ -2209,6 +2221,18 @@
    "totalDebt": 4333199872
   }
  },
+ "GMED": {
+  "checked": "2026-12-19",
+  "info": {
+   "avgClose36m": 72.5068,
+   "industry": null,
+   "marketCap": null,
+   "sector": null,
+   "sharesOutstanding": null,
+   "totalCash": null,
+   "totalDebt": null
+  }
+ },
  "GO": {
   "checked": "2026-12-16",
   "info": {
@@ -2672,15 +2696,15 @@
   }
  },
  "JNJ": {
-  "checked": "2026-11-18",
+  "checked": "2026-12-19",
   "info": {
-   "avgClose36m": 187.4326,
-   "industry": "Drug Manufacturers - General",
-   "marketCap": 656473587712,
-   "sector": "Healthcare",
-   "sharesOutstanding": 2407310266,
-   "totalCash": 17227999232,
-   "totalDebt": 44650999808
+   "avgClose36m": 190.3854,
+   "industry": null,
+   "marketCap": null,
+   "sector": null,
+   "sharesOutstanding": null,
+   "totalCash": null,
+   "totalDebt": null
   }
  },
  "KBR": {
@@ -2980,15 +3004,15 @@
   }
  },
  "LYV": {
-  "checked": "2026-11-17",
+  "checked": "2026-12-19",
   "info": {
-   "avgClose36m": 134.8536,
-   "industry": "Entertainment",
-   "marketCap": 41553301504,
-   "sector": "Communication Services",
-   "sharesOutstanding": 235696543,
-   "totalCash": 8257467904,
-   "totalDebt": 11905175552
+   "avgClose36m": 137.6076,
+   "industry": null,
+   "marketCap": null,
+   "sector": null,
+   "sharesOutstanding": null,
+   "totalCash": null,
+   "totalDebt": null
   }
  },
  "M": {
