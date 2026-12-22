@@ -618,11 +618,11 @@
   }
  },
  "BAX": {
-  "checked": "2026-11-12",
+  "checked": "2026-12-22",
   "info": {
-   "avgClose36m": 29.1526,
+   "avgClose36m": 28.7674,
    "industry": "Medical Instruments & Supplies",
-   "marketCap": 13316542464,
+   "marketCap": 13326889984,
    "sector": "Healthcare",
    "sharesOutstanding": 517348188,
    "totalCash": 1975000064,
@@ -906,11 +906,11 @@
   }
  },
  "CDW": {
-  "checked": "2026-11-16",
+  "checked": "2026-12-22",
   "info": {
-   "avgClose36m": 177.6919,
+   "avgClose36m": 176.3454,
    "industry": "Information Technology Services",
-   "marketCap": 20695881728,
+   "marketCap": 22956177408,
    "sector": "Technology",
    "sharesOutstanding": 124809323,
    "totalCash": 1538700032,
@@ -4020,15 +4020,15 @@
   }
  },
  "ROST": {
-  "checked": "2026-11-19",
+  "checked": "2026-12-22",
   "info": {
-   "avgClose36m": 167.7305,
+   "avgClose36m": 169.8311,
    "industry": "Apparel Retail",
-   "marketCap": 70241353728,
+   "marketCap": 62431612928,
    "sector": "Consumer Cyclical",
-   "sharesOutstanding": 319453110,
-   "totalCash": 4288123904,
-   "totalDebt": 4739150848
+   "sharesOutstanding": 318041833,
+   "totalCash": 4179980032,
+   "totalDebt": 4918236160
   }
  },
  "RRC": {
@@ -4080,11 +4080,11 @@
   }
  },
  "SARO": {
-  "checked": "2026-11-19",
+  "checked": "2026-12-22",
   "info": {
-   "avgClose36m": 27.3935,
+   "avgClose36m": 27.4389,
    "industry": "Aerospace & Defense",
-   "marketCap": 8849119232,
+   "marketCap": 9594204160,
    "sector": "Industrials",
    "sharesOutstanding": 328231433,
    "totalCash": 191328992,
