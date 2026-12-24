@@ -1,12 +1,12 @@
 {
-  "generated_utc": "2026-12-23 02:25",
+  "generated_utc": "2026-12-24 02:42",
   "first_signal": "2026-11-03",
-  "last_price_date": "2026-12-21",
+  "last_price_date": "2026-12-23",
   "method": "next open -> close after 5/10/20 sessions, minus SPY; first appearance only",
   "patterns": {
     "breakout": {
       "all": {
-        "signals": 38,
+        "signals": 44,
         "5d": {
           "done": 38,
           "avg_ret_pct": -1.56,
@@ -103,7 +103,7 @@
     },
     "pullback": {
       "all": {
-        "signals": 74,
+        "signals": 77,
         "5d": {
           "done": 74,
           "avg_ret_pct": -1.07,
@@ -130,7 +130,7 @@
         }
       },
       "shown": {
-        "signals": 18,
+        "signals": 21,
         "5d": {
           "done": 18,
           "avg_ret_pct": -0.17,
@@ -200,7 +200,7 @@
     },
     "rsi2": {
       "all": {
-        "signals": 137,
+        "signals": 139,
         "5d": {
           "done": 137,
           "avg_ret_pct": -0.31,
@@ -227,7 +227,7 @@
         }
       },
       "shown": {
-        "signals": 39,
+        "signals": 41,
         "5d": {
           "done": 39,
           "avg_ret_pct": -2.14,
@@ -256,7 +256,7 @@
     },
     "watch": {
       "all": {
-        "signals": 14,
+        "signals": 15,
         "5d": {
           "done": 14,
           "avg_ret_pct": -2.77,

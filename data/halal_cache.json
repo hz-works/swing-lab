@@ -557,6 +557,18 @@
    "totalDebt": 57223000064
   }
  },
+ "AVT": {
+  "checked": "2026-12-24",
+  "info": {
+   "avgClose36m": 60.3741,
+   "industry": "Electronics & Computer Distribution",
+   "marketCap": 6324686336,
+   "sector": "Technology",
+   "sharesOutstanding": 82234900,
+   "totalCash": 236780000,
+   "totalDebt": 4423659008
+  }
+ },
  "AVTR": {
   "checked": "2026-12-12",
   "info": {
@@ -858,13 +870,13 @@
   }
  },
  "CALY": {
-  "checked": "2026-11-18",
+  "checked": "2026-12-24",
   "info": {
-   "avgClose36m": 12.198,
+   "avgClose36m": 12.3295,
    "industry": "Leisure",
-   "marketCap": 3081091840,
+   "marketCap": 2944709632,
    "sector": "Consumer Cyclical",
-   "sharesOutstanding": 178510521,
+   "sharesOutstanding": 175176059,
    "totalCash": 433500000,
    "totalDebt": 268700000
   }
@@ -1375,6 +1387,18 @@
    "sharesOutstanding": 657912380,
    "totalCash": 3787000064,
    "totalDebt": 19935000576
+  }
+ },
+ "DAR": {
+  "checked": "2026-12-24",
+  "info": {
+   "avgClose36m": 43.4463,
+   "industry": "Packaged Foods",
+   "marketCap": 7458574336,
+   "sector": "Consumer Defensive",
+   "sharesOutstanding": 154935065,
+   "totalCash": 123616000,
+   "totalDebt": 3715096064
   }
  },
  "DBX": {
@@ -2090,11 +2114,11 @@
   }
  },
  "G": {
-  "checked": "2026-11-19",
+  "checked": "2026-12-24",
   "info": {
-   "avgClose36m": 39.3262,
+   "avgClose36m": 39.6235,
    "industry": "Information Technology Services",
-   "marketCap": 6829550592,
+   "marketCap": 7219188736,
    "sector": "Technology",
    "sharesOutstanding": 167226996,
    "totalCash": 502744000,
@@ -2587,6 +2611,18 @@
    "totalDebt": 37412000
   }
  },
+ "INTU": {
+  "checked": "2026-12-24",
+  "info": {
+   "avgClose36m": 555.2525,
+   "industry": "Software - Application",
+   "marketCap": 73507954688,
+   "sector": "Technology",
+   "sharesOutstanding": 263469358,
+   "totalCash": 5320999936,
+   "totalDebt": 7711000064
+  }
+ },
  "IQV": {
   "checked": "2026-11-12",
   "info": {
@@ -2909,6 +2945,18 @@
    "totalDebt": 20497999872
   }
  },
+ "LNG": {
+  "checked": "2026-12-24",
+  "info": {
+   "avgClose36m": 220.4462,
+   "industry": "Oil & Gas Midstream",
+   "marketCap": 63197032448,
+   "sector": "Energy",
+   "sharesOutstanding": 204203914,
+   "totalCash": 1676999936,
+   "totalDebt": 27686000640
+  }
+ },
  "LOW": {
   "checked": "2026-11-17",
   "info": {
@@ -3170,11 +3218,11 @@
   }
  },
  "MTCH": {
-  "checked": "2026-11-18",
+  "checked": "2026-12-24",
   "info": {
-   "avgClose36m": 34.4296,
+   "avgClose36m": 34.7095,
    "industry": "Internet Content & Information",
-   "marketCap": 9010166784,
+   "marketCap": 9654075392,
    "sector": "Communication Services",
    "sharesOutstanding": 227529464,
    "totalCash": 729142016,
@@ -3398,11 +3446,11 @@
   }
  },
  "OMC": {
-  "checked": "2026-11-20",
+  "checked": "2026-12-24",
   "info": {
-   "avgClose36m": 83.7225,
+   "avgClose36m": 83.9427,
    "industry": "Advertising Agencies",
-   "marketCap": 23241146368,
+   "marketCap": 24425304064,
    "sector": "Communication Services",
    "sharesOutstanding": 272847468,
    "totalCash": 3796400128,
@@ -4173,6 +4221,18 @@
    "totalDebt": 14799699968
   }
  },
+ "SIG": {
+  "checked": "2026-12-24",
+  "info": {
+   "avgClose36m": 88.3406,
+   "industry": "Luxury Goods",
+   "marketCap": 3628467456,
+   "sector": "Consumer Cyclical",
+   "sharesOutstanding": 37119870,
+   "totalCash": 341400000,
+   "totalDebt": 1211299968
+  }
+ },
  "SIRI": {
   "checked": "2026-12-01",
   "info": {
@@ -4485,6 +4545,18 @@
    "sharesOutstanding": 92147000,
    "totalCash": 1057889024,
    "totalDebt": 2912773120
+  }
+ },
+ "TPR": {
+  "checked": "2026-12-24",
+  "info": {
+   "avgClose36m": 90.5558,
+   "industry": "Luxury Goods",
+   "marketCap": 24124364800,
+   "sector": "Consumer Cyclical",
+   "sharesOutstanding": 196516496,
+   "totalCash": 782000000,
+   "totalDebt": 4254000128
   }
  },
  "TREX": {
@@ -4866,11 +4938,11 @@
   }
  },
  "VTRS": {
-  "checked": "2026-11-18",
+  "checked": "2026-12-24",
   "info": {
-   "avgClose36m": 12.3085,
+   "avgClose36m": 12.6265,
    "industry": "Drug Manufacturers - Specialty & Generic",
-   "marketCap": 23250104320,
+   "marketCap": 22378797056,
    "sector": "Healthcare",
    "sharesOutstanding": 1146454729,
    "totalCash": 2006300032,
@@ -5018,11 +5090,11 @@
   }
  },
  "WWW": {
-  "checked": "2026-11-19",
+  "checked": "2026-12-24",
   "info": {
-   "avgClose36m": 17.0902,
+   "avgClose36m": 17.5737,
    "industry": "Footwear & Accessories",
-   "marketCap": 2051349888,
+   "marketCap": 1889638912,
    "sector": "Consumer Cyclical",
    "sharesOutstanding": 82086831,
    "totalCash": 148100000,
