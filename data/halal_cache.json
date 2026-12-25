@@ -11,16 +11,28 @@
    "totalDebt": 3649999872
   }
  },
- "AAON": {
-  "checked": "2026-11-10",
+ "AA": {
+  "checked": "2026-12-25",
   "info": {
-   "avgClose36m": 92.3074,
+   "avgClose36m": 40.9513,
+   "industry": "Aluminum",
+   "marketCap": 9473879040,
+   "sector": "Basic Materials",
+   "sharesOutstanding": 263969874,
+   "totalCash": 4408000000,
+   "totalDebt": 4822000128
+  }
+ },
+ "AAON": {
+  "checked": "2026-12-25",
+  "info": {
+   "avgClose36m": 92.9117,
    "industry": "Building Products & Equipment",
-   "marketCap": 6184847872,
+   "marketCap": 7198979584,
    "sector": "Industrials",
-   "sharesOutstanding": 82453639,
+   "sharesOutstanding": 82462535,
    "totalCash": 13000,
-   "totalDebt": 394244000
+   "totalDebt": 406707008
   }
  },
  "AAP": {
@@ -511,6 +523,18 @@
    "totalDebt": 6468355072
   }
  },
+ "ARR": {
+  "checked": "2026-12-25",
+  "info": {
+   "avgClose36m": 17.3654,
+   "industry": "REIT - Mortgage",
+   "marketCap": 1761691008,
+   "sector": "Real Estate",
+   "sharesOutstanding": 148415420,
+   "totalCash": 11687074816,
+   "totalDebt": 19403530240
+  }
+ },
  "ARWR": {
   "checked": "2026-11-03",
   "info": {
@@ -555,6 +579,18 @@
    "sharesOutstanding": 4773629865,
    "totalCash": 28623998976,
    "totalDebt": 57223000064
+  }
+ },
+ "AVPT": {
+  "checked": "2026-12-25",
+  "info": {
+   "avgClose36m": 13.1993,
+   "industry": "Software - Infrastructure",
+   "marketCap": 3991457024,
+   "sector": "Technology",
+   "sharesOutstanding": 210076688,
+   "totalCash": 418318016,
+   "totalDebt": 29921000
   }
  },
  "AVT": {
@@ -675,6 +711,30 @@
    "sharesOutstanding": 271102845,
    "totalCash": 733000000,
    "totalDebt": 16881999872
+  }
+ },
+ "BFAM": {
+  "checked": "2026-12-25",
+  "info": {
+   "avgClose36m": 101.0194,
+   "industry": "Personal Services",
+   "marketCap": 2270013952,
+   "sector": "Consumer Cyclical",
+   "sharesOutstanding": 47931035,
+   "totalCash": 119535000,
+   "totalDebt": 2109379968
+  }
+ },
+ "BG": {
+  "checked": "2026-12-25",
+  "info": {
+   "avgClose36m": 97.0841,
+   "industry": "Farm Products",
+   "marketCap": 16872017920,
+   "sector": "Consumer Defensive",
+   "sharesOutstanding": 192142343,
+   "totalCash": 890000000,
+   "totalDebt": 18727000064
   }
  },
  "BIIB": {
@@ -1708,11 +1768,11 @@
   }
  },
  "EFX": {
-  "checked": "2026-11-18",
+  "checked": "2026-12-25",
   "info": {
-   "avgClose36m": 230.0051,
+   "avgClose36m": 228.2771,
    "industry": "Consulting Services",
-   "marketCap": 21023305728,
+   "marketCap": 20262694912,
    "sector": "Industrials",
    "sharesOutstanding": 117017174,
    "totalCash": 192900000,
@@ -1969,6 +2029,18 @@
    "sharesOutstanding": 118475656,
    "totalCash": 230900000,
    "totalDebt": 2563300096
+  }
+ },
+ "FCX": {
+  "checked": "2026-12-25",
+  "info": {
+   "avgClose36m": 49.5965,
+   "industry": "Copper",
+   "marketCap": 73440026624,
+   "sector": "Basic Materials",
+   "sharesOutstanding": 1434936034,
+   "totalCash": 4335000064,
+   "totalDebt": 10355999744
   }
  },
  "FDX": {
@@ -2294,15 +2366,15 @@
   }
  },
  "GWRE": {
-  "checked": "2026-11-10",
+  "checked": "2026-12-25",
   "info": {
-   "avgClose36m": 167.4474,
+   "avgClose36m": 169.1108,
    "industry": "Software - Application",
-   "marketCap": 12825188352,
+   "marketCap": 10991618048,
    "sector": "Technology",
-   "sharesOutstanding": 82631195,
-   "totalCash": 777160000,
-   "totalDebt": 714987008
+   "sharesOutstanding": 82631323,
+   "totalCash": 1103906944,
+   "totalDebt": 703078016
   }
  },
  "GXO": {
@@ -2588,11 +2660,11 @@
   }
  },
  "ILMN": {
-  "checked": "2026-11-16",
+  "checked": "2026-12-25",
   "info": {
-   "avgClose36m": 132.981,
+   "avgClose36m": 136.5804,
    "industry": "Diagnostics & Research",
-   "marketCap": 29937600512,
+   "marketCap": 35191799808,
    "sector": "Healthcare",
    "sharesOutstanding": 151200000,
    "totalCash": 1336999936,
@@ -3145,6 +3217,18 @@
    "sharesOutstanding": 516729574,
    "totalCash": 7399000064,
    "totalDebt": 15600000000
+  }
+ },
+ "MP": {
+  "checked": "2026-12-25",
+  "info": {
+   "avgClose36m": 37.3831,
+   "industry": "Other Industrial Metals & Mining",
+   "marketCap": 7408817152,
+   "sector": "Basic Materials",
+   "sharesOutstanding": 178267976,
+   "totalCash": 1337911040,
+   "totalDebt": 983617024
   }
  },
  "MPC": {
@@ -4451,6 +4535,18 @@
    "totalDebt": 6287000064
   }
  },
+ "TENB": {
+  "checked": "2026-12-25",
+  "info": {
+   "avgClose36m": 36.0023,
+   "industry": "Software - Infrastructure",
+   "marketCap": 5917221376,
+   "sector": "Technology",
+   "sharesOutstanding": 104507623,
+   "totalCash": 495260992,
+   "totalDebt": 841091968
+  }
+ },
  "TEX": {
   "checked": "2026-11-12",
   "info": {
@@ -4984,11 +5080,11 @@
   }
  },
  "WAY": {
-  "checked": "2026-11-18",
+  "checked": "2026-12-25",
   "info": {
-   "avgClose36m": 30.4437,
+   "avgClose36m": 30.326,
    "industry": "Health Information Services",
-   "marketCap": 5298466816,
+   "marketCap": 5431216640,
    "sector": "Healthcare",
    "sharesOutstanding": 192391658,
    "totalCash": 278908992,
@@ -5102,11 +5198,11 @@
   }
  },
  "XNCR": {
-  "checked": "2026-11-23",
+  "checked": "2026-12-25",
   "info": {
-   "avgClose36m": 17.2705,
+   "avgClose36m": 17.8326,
    "industry": "Biotechnology",
-   "marketCap": 2678166272,
+   "marketCap": 2755457536,
    "sector": "Healthcare",
    "sharesOutstanding": 75039689,
    "totalCash": 405079008,
