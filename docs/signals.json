@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "generated_utc": "2026-12-25 02:38",
+  "generated_utc": "2026-12-26 02:23",
   "market": {
     "ok": true,
     "spy": 740.23,
@@ -46,7 +46,7 @@
         "debt_pct": 14.8,
         "cash_pct": 20.1,
         "earnings_date": "2027-02-25",
-        "earnings_in_days": 62,
+        "earnings_in_days": 61,
         "news": [
           {
             "title": "MP Materials (MP): Buy, Hold, or Sell After the Recent Rally in Rare Earth Stocks?",
@@ -91,7 +91,7 @@
         "debt_pct": 1.1,
         "cash_pct": 15.1,
         "earnings_date": "2027-02-25",
-        "earnings_in_days": 62,
+        "earnings_in_days": 61,
         "news": [
           {
             "title": "AvePoint: Encouraging Operating Results, But Fairly Uncertain Future (NASDAQ:AVPT)",
@@ -134,7 +134,7 @@
         "debt_pct": 6.0,
         "cash_pct": 3.2,
         "earnings_date": "2027-02-10",
-        "earnings_in_days": 47,
+        "earnings_in_days": 46,
         "news": [
           {
             "title": "SharkNinja sell-off over FDA mask inquiry presents buying opportunity, says Jefferies",
@@ -177,7 +177,7 @@
         "debt_pct": 26.6,
         "cash_pct": 15.5,
         "earnings_date": "2027-03-03",
-        "earnings_in_days": 68,
+        "earnings_in_days": 67,
         "news": [
           {
             "title": "Abercrombie (ANF) Up 6.5% Since Last Earnings Report: Can It Continue?",
@@ -219,7 +219,7 @@
         "debt_pct": 22.4,
         "cash_pct": 13.2,
         "earnings_date": "2027-02-03",
-        "earnings_in_days": 40,
+        "earnings_in_days": 39,
         "news": [
           {
             "title": "Tenable Holdings, Inc. (TENB) Stock Forecasts",
@@ -229,11 +229,11 @@
             "title_ar": "توقعات أسهم Tenable Holdings, Inc. (TENB)."
           },
           {
-            "title": "Tenable One adoption rose 67% year over year as...",
-            "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9jWFNaOE1IZ0dVeG5XV05jQ0pmUlNjRHV5RU94U0ktODY5aEhVRjNTSU51aUlYU3hjb0ZUNVNnbi1zdnJOM1hsSjZWdTdJSTBqWFNPRWJwUEE2eXdQTnJNLURncHZLN0RhZEw2b215OVd2VnlCQXZodHBCYw?oc=5",
-            "provider": "Pluang",
-            "time_utc": "2026-12-23 21:02",
-            "title_ar": "ارتفع اعتماد Tenable One بنسبة 67٪ على أساس سنوي حيث..."
+            "title": "Tenable Holdings, Inc. (TENB) Stock Forecasts",
+            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZGhNUGxuMUUxQ1hsY2NSM3d2X2FHeXFiUVo2YWF0OVBVVXlSTElCQ2ZkZnREY1BSSVpnLXZtUUtwaWd0WnNPNm8weVhZRTctTHBPU0prenVtRlI5alJoVHp5Q2hxOWhLWE16R1YwcW5ZcHBjQk1mbW1td2ZZLXM1enQyUmNRVTZWYmhkeERwRQ?oc=5",
+            "provider": "Yahoo Finance",
+            "time_utc": "2026-12-24 02:26",
+            "title_ar": "توقعات أسهم Tenable Holdings, Inc. (TENB)."
           }
         ],
         "news_src": "google",
@@ -269,7 +269,7 @@
         "debt_pct": 1.6,
         "cash_pct": 6.3,
         "earnings_date": "2027-03-16",
-        "earnings_in_days": 81,
+        "earnings_in_days": 80,
         "news": [
           {
             "title": "Docusign vs. Synopsys: Which Tech Stock Is a Better Buy for 2027?",
@@ -277,13 +277,6 @@
             "provider": "Motley Fool",
             "time_utc": "2026-12-23 20:20",
             "title_ar": "Docusign vs. Synopsys: ما هي أسهم التكنولوجيا الأفضل للشراء لعام 2027؟"
-          },
-          {
-            "title": "Datadog vs. Docusign: Which Tech Company Is Having a Better Revenue Trend?",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/datadog-vs-docusign-tech-company-191501306.html",
-            "provider": "Motley Fool",
-            "time_utc": "2026-12-22 19:15",
-            "title_ar": "Datadog مقابل Docusign: ما هي شركة التكنولوجيا التي تتمتع باتجاه أفضل للإيرادات؟"
           }
         ],
         "news_src": "yahoo",
@@ -322,7 +315,7 @@
       "debt_pct": 1.6,
       "cash_pct": 6.3,
       "earnings_date": "2027-03-16",
-      "earnings_in_days": 81,
+      "earnings_in_days": 80,
       "news": [
         {
           "title": "Docusign vs. Synopsys: Which Tech Stock Is a Better Buy for 2027?",
@@ -330,13 +323,6 @@
           "provider": "Motley Fool",
           "time_utc": "2026-12-23 20:20",
           "title_ar": "Docusign vs. Synopsys: ما هي أسهم التكنولوجيا الأفضل للشراء لعام 2027؟"
-        },
-        {
-          "title": "Datadog vs. Docusign: Which Tech Company Is Having a Better Revenue Trend?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/datadog-vs-docusign-tech-company-191501306.html",
-          "provider": "Motley Fool",
-          "time_utc": "2026-12-22 19:15",
-          "title_ar": "Datadog مقابل Docusign: ما هي شركة التكنولوجيا التي تتمتع باتجاه أفضل للإيرادات؟"
         }
       ],
       "news_src": "yahoo",
@@ -373,7 +359,7 @@
       "debt_pct": 16.9,
       "cash_pct": 7.8,
       "earnings_date": "2027-02-25",
-      "earnings_in_days": 62,
+      "earnings_in_days": 61,
       "news": [
         {
           "title": "The Zacks Analyst Blog Highlights RadNet, LifeStance , Addus, DaVita  and Quest",
@@ -417,14 +403,21 @@
       "debt_pct": 25.4,
       "cash_pct": 4.8,
       "earnings_date": "2027-02-17",
-      "earnings_in_days": 54,
+      "earnings_in_days": 53,
       "news": [
         {
-          "title": "Waystar Holding Corp. Market Cap – FWB:T8Z",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5PNGNwYjZPNjk5dXNrU3VHUG1lZDRKZ1lXUUJUb2FvRFgzOEstSmt4S242dnJlMm1peDJMMTRNQXVCdnFzZ0pWRVYxTERKN1duamxFNng1S1prU2FXSkFHRGw3UDRHZWlyMzRia1hTd2JibGlZ?oc=5",
-          "provider": "TradingView",
-          "time_utc": "2026-12-23 20:50",
-          "title_ar": "القيمة السوقية لشركة Waystar Holding Corp – FWB:T8Z"
+          "title": "Waystar Holding Corp. (WAY) Stock Forecasts",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcWZNalVwZ3l0SmRSaEg1R0N2WkU1SUFqLTlUczdCMmNoSjZTZ0hnLVZlSm4yeUpvc2ptTklhcnFqWmlmUzRGXzFTNmNjVmtqMGhhdVBtNDdrMWdFaV9iNTJ3MmZvVnBfdUdBc3c3eG9VbUhXU0JWRWFXSUR1X1JSbVBPTzN1bkM5eXpQaURMWFVBUlU?oc=5",
+          "provider": "Yahoo! Finance Canada",
+          "time_utc": "2026-12-25 00:42",
+          "title_ar": "توقعات أسهم شركة Waystar Holding Corp. (WAY)."
+        },
+        {
+          "title": "Waystar Holding Corp. (WAY) Stock Forecasts",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNN0w3NExBWEF5X2ZRMlpHOE9RQmhEbl9fYXVvdHJtRmQxNEdLQ0lSTHFkRFdCcEVVQjlDS3YzZjR6bjdleV9OZ1ptRndxNWtyU2k0TzFfZ0hSLUhuUFVsX0lNcFBJZ3NNN29hZENNcTJWaGVBREQ1ektyS3JKM2ZPbThDblNmWjNHWlNwU0x5Zw?oc=5",
+          "provider": "Yahoo Finance",
+          "time_utc": "2026-12-23 23:14",
+          "title_ar": "توقعات أسهم شركة Waystar Holding Corp. (WAY)."
         }
       ],
       "news_src": "google",
@@ -457,21 +450,21 @@
       "debt_pct": 28.7,
       "cash_pct": 13.8,
       "earnings_date": "2027-02-24",
-      "earnings_in_days": 61,
+      "earnings_in_days": 60,
       "news": [
         {
-          "title": "Alkermes plc Stocks",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE01N1I5RG1kVFdkMk1BMnRueDVsT2MxMVlCcV9fVnZPVE1aNzktTnU3UW5hZGo4NkN4R0ZxN3NZTTE5MjNxaHB2b0U5WnBsdV9hbzJnQzdDYjVvaTRNMGc?oc=5",
-          "provider": "Oninvest",
-          "time_utc": "2026-12-23 08:00",
-          "title_ar": "أسهم Alkermes plc"
+          "title": "Alkermes plc (ALKS) Stock Price, News, Quote & History",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1uUlVBczRXQWtkQ2NnOC1nRENXRy1wSTBfNVUzNUZSanlNNVUzS2Q1OFNKRDJvak05bzFWeXhzVFppdlAzR1V0cVRQa0hHLUVRR3c?oc=5",
+          "provider": "Yahoo! Finance Canada",
+          "time_utc": "2026-12-23 17:57",
+          "title_ar": "Alkermes plc (ALKS) سعر السهم والأخبار والاقتباس والتاريخ"
         },
         {
-          "title": "Alkermes plc Market Cap – NASDAQ:ALKS",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1vQ081RHZoQXJaeGRCbkpnUV83MTFoYnhNeTFzbFJqMGtQSzY3Rm1LbHNmcURHYU1aTXRfSm1uTGpFYm5WamV1bnZ4UWFFdkVnNWpEbTN6OUtMbnlvTl94YVpyZlJhWHlhdFhVbkx1LW9pMk1OYUs2LTl3?oc=5",
-          "provider": "TradingView",
-          "time_utc": "2026-12-23 00:06",
-          "title_ar": "القيمة السوقية لشركة Alkermes plc – NASDAQ:ALKS"
+          "title": "Wells Fargo names Alkermes, PTC and United Therapeutics as top biotech picks for 2027",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObzI0amd2OHV2Vy12cVB1TDZaaUYzck1WM2tvSnhKRE4xcXVRbnVxVUdHMTBITW1jdmI4eDBoRUNTMWVzVWJSQ3lHRkxHbG1xbFZMam93aEJFSnBBMG4yZ2pPVG94RzlPMUlnd1pBOF9zeTd2NlJhTHFkUk9BeEg0Q05sR1VzX1FoLWZiTGpFQnhqbURjOXNBemVfbW5iRGJJS1VJS28zdWQweUJfbzRCSVdUVXBBZ2dvR0ZLbUd2OHc?oc=5",
+          "provider": "JournalArta",
+          "time_utc": "2026-12-23 11:51",
+          "title_ar": "Wells Fargo تسمي Alkermes وPTC وUnited Therapeutics كأفضل اختيارات التكنولوجيا الحيوية لعام 2027"
         }
       ],
       "news_src": "google",
