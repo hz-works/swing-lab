@@ -261,6 +261,18 @@
    "totalDebt": 1519522048
   }
  },
+ "ALB": {
+  "checked": "2026-12-29",
+  "info": {
+   "avgClose36m": 110.1711,
+   "industry": "Specialty Chemicals",
+   "marketCap": 9748793344,
+   "sector": "Basic Materials",
+   "sharesOutstanding": 118009849,
+   "totalCash": 1845998976,
+   "totalDebt": 1998168064
+  }
+ },
  "ALKS": {
   "checked": "2026-12-17",
   "info": {
@@ -999,6 +1011,18 @@
    "totalDebt": 24700000256
   }
  },
+ "CELH": {
+  "checked": "2026-12-29",
+  "info": {
+   "avgClose36m": 43.6957,
+   "industry": "Beverages - Non-Alcoholic",
+   "marketCap": 8280885760,
+   "sector": "Consumer Defensive",
+   "sharesOutstanding": 250556309,
+   "totalCash": 700617024,
+   "totalDebt": 674702976
+  }
+ },
  "CERT": {
   "checked": "2026-12-11",
   "info": {
@@ -1009,6 +1033,18 @@
    "sharesOutstanding": 152543402,
    "totalCash": 216762000,
    "totalDebt": 301193984
+  }
+ },
+ "CGNX": {
+  "checked": "2026-12-29",
+  "info": {
+   "avgClose36m": 44.3871,
+   "industry": "Scientific & Technical Instruments",
+   "marketCap": 8280833024,
+   "sector": "Technology",
+   "sharesOutstanding": 168378060,
+   "totalCash": 695692032,
+   "totalDebt": 70362000
   }
  },
  "CHD": {
@@ -1130,11 +1166,11 @@
   }
  },
  "CNK": {
-  "checked": "2026-11-18",
+  "checked": "2026-12-29",
   "info": {
-   "avgClose36m": 26.7348,
+   "avgClose36m": 27.589,
    "industry": "Entertainment",
-   "marketCap": 4604306432,
+   "marketCap": 4546361344,
    "sector": "Communication Services",
    "sharesOutstanding": 115889924,
    "totalCash": 570800000,
@@ -1459,6 +1495,18 @@
    "sharesOutstanding": 154935065,
    "totalCash": 123616000,
    "totalDebt": 3715096064
+  }
+ },
+ "DASH": {
+  "checked": "2026-12-29",
+  "info": {
+   "avgClose36m": 177.3572,
+   "industry": "Internet Retail",
+   "marketCap": 76391858176,
+   "sector": "Consumer Cyclical",
+   "sharesOutstanding": 411999036,
+   "totalCash": 5982000128,
+   "totalDebt": 3297999872
   }
  },
  "DBX": {
@@ -3100,15 +3148,27 @@
   }
  },
  "LW": {
-  "checked": "2026-11-12",
+  "checked": "2026-12-29",
   "info": {
-   "avgClose36m": 64.0848,
+   "avgClose36m": 62.004,
    "industry": "Packaged Foods",
-   "marketCap": 7609613824,
+   "marketCap": 6989602304,
    "sector": "Consumer Defensive",
    "sharesOutstanding": 137780447,
    "totalCash": 166300000,
    "totalDebt": 3956699904
+  }
+ },
+ "LYB": {
+  "checked": "2026-12-29",
+  "info": {
+   "avgClose36m": 71.6137,
+   "industry": "Specialty Chemicals",
+   "marketCap": 15347553280,
+   "sector": "Basic Materials",
+   "sharesOutstanding": 323242496,
+   "totalCash": 3254000128,
+   "totalDebt": 13710999552
   }
  },
  "LYFT": {
@@ -3346,11 +3406,13 @@
   }
  },
  "NCLH": {
-  "checked": "2026-11-03",
+  "checked": "2026-12-29",
   "info": {
+   "avgClose36m": 20.1528,
    "industry": "Travel Services",
-   "marketCap": 8034381312,
+   "marketCap": 8221030400,
    "sector": "Consumer Cyclical",
+   "sharesOutstanding": 459275445,
    "totalCash": 256508000,
    "totalDebt": 16026825728
   }
@@ -3413,6 +3475,18 @@
    "totalDebt": 2724814080
   }
  },
+ "NOW": {
+  "checked": "2026-12-29",
+  "info": {
+   "avgClose36m": 154.6026,
+   "industry": "Software - Application",
+   "marketCap": 82638954496,
+   "sector": "Technology",
+   "sharesOutstanding": 1037917000,
+   "totalCash": 4607000064,
+   "totalDebt": 8415000064
+  }
+ },
  "NRG": {
   "checked": "2026-11-06",
   "info": {
@@ -3436,15 +3510,15 @@
   }
  },
  "NTAP": {
-  "checked": "2026-11-18",
+  "checked": "2026-12-29",
   "info": {
-   "avgClose36m": 121.3304,
+   "avgClose36m": 124.5429,
    "industry": "Software - Infrastructure",
-   "marketCap": 33821388800,
+   "marketCap": 39232147456,
    "sector": "Technology",
-   "sharesOutstanding": 196419005,
-   "totalCash": 3576000000,
-   "totalDebt": 2534000128
+   "sharesOutstanding": 195447354,
+   "totalCash": 3396000000,
+   "totalDebt": 2532999936
   }
  },
  "NTNX": {
@@ -3641,6 +3715,18 @@
    "sector": "Energy",
    "totalCash": 4150000128,
    "totalDebt": 14625999872
+  }
+ },
+ "P": {
+  "checked": "2026-12-29",
+  "info": {
+   "avgClose36m": 69.2232,
+   "industry": "Computer Hardware",
+   "marketCap": 46096584704,
+   "sector": "Technology",
+   "sharesOutstanding": 334615174,
+   "totalCash": 1135751040,
+   "totalDebt": 253323008
   }
  },
  "PANW": {
@@ -5150,15 +5236,15 @@
   }
  },
  "WMG": {
-  "checked": "2026-11-18",
+  "checked": "2026-12-29",
   "info": {
-   "avgClose36m": 30.7604,
+   "avgClose36m": 30.7241,
    "industry": "Entertainment",
-   "marketCap": 17241696256,
+   "marketCap": 17910861824,
    "sector": "Communication Services",
-   "sharesOutstanding": 147729456,
-   "totalCash": 618000000,
-   "totalDebt": 4919000064
+   "sharesOutstanding": 150636208,
+   "totalCash": 589000000,
+   "totalDebt": 4909000192
   }
  },
  "WMT": {

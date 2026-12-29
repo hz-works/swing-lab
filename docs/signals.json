@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-24",
-  "generated_utc": "2026-12-26 02:23",
+  "date": "2026-12-28",
+  "generated_utc": "2026-12-29 04:16",
   "market": {
     "ok": true,
-    "spy": 740.23,
-    "spy_sma200": 732.85
+    "spy": 738.58,
+    "spy_sma200": 733.25
   },
   "counts": {
     "ep": 1,
-    "rsi2": 0,
-    "pullback": 12,
-    "breakout": 11,
+    "rsi2": 3,
+    "pullback": 6,
+    "breakout": 15,
     "radar": 0,
-    "watch": 1
+    "watch": 3
   },
   "halal_excluded": {
     "ep": 0,
@@ -27,88 +27,199 @@
       {
         "symbol": "MP",
         "sector": "Materials",
-        "close": 41.56,
-        "change_pct": 3.69,
-        "rvol": 2.79,
-        "adr_pct": 8.01,
-        "rsi2": 88.1,
+        "close": 42.09,
+        "change_pct": 1.28,
+        "rvol": 3.53,
+        "adr_pct": 8.11,
+        "rsi2": 90.9,
         "tradingview": "https://www.tradingview.com/chart/?symbol=MP",
-        "days_since_gap": 2,
+        "days_since_gap": 3,
         "gap_pct": 14.0,
         "gap_vol_x": 5.2,
         "gap_day_high": 42.44,
         "gap_day_low": 37.56,
         "pre_run_pct": -26.6,
-        "rs_pct": 20,
+        "rs_pct": 19,
         "order": null,
         "halal": "✅ متوافق مبدئياً (الديون 14.8%، النقد 20.1%) — أكّد الدخل المحرّم في Zoya",
         "halal_status": "pass",
         "debt_pct": 14.8,
         "cash_pct": 20.1,
         "earnings_date": "2027-02-25",
-        "earnings_in_days": 61,
+        "earnings_in_days": 58,
         "news": [
           {
-            "title": "MP Materials (MP): Buy, Hold, or Sell After the Recent Rally in Rare Earth Stocks?",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/mp-materials-mp-buy-hold-183200461.html",
-            "provider": "Zacks",
-            "time_utc": "2026-12-24 18:32",
-            "title_ar": "MP Materials (MP): هل تريد الشراء أو الاحتفاظ أو البيع بعد الارتفاع الأخير في مخزونات العناصر الأرضية النادرة؟"
+            "title": "Buy MP Materials For Long Term, Rather Than U.S. China Rare Earth Headlines (NYSE:MP)",
+            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOa1M0aUxPMS1URW5nRmZmRHpQNDhHSmpVZmZiS2k3UF8wLWRVNGJkV2Eyc3gzR0tsLUxlb2NERGZFZmdEV20zb2MzZC03bWxDTU9McDZXOEo4OGd3eFhUTjYtVGlLRjNqb1daQW9QLS1RSGZvcW9qSzVHZGxOQzBrYnJ6SmRZenFYUHZ0RV9Rb1RuUzlaTWFhaXVuTkI3alJnSE44RXMxZGhZRC1pNkU0T0Z4Yw?oc=5",
+            "provider": "Seeking Alpha",
+            "time_utc": "2026-12-28 15:15",
+            "title_ar": "شراء مواد MP على المدى الطويل، بدلاً من شراء مواد الأرض النادرة في الصين (NYSE:MP)"
           },
           {
-            "title": "Does Rare Earth Export Curbs Change The Bull Case For MP Materials Stock (MP)?",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/does-rare-earth-export-curbs-151123019.html",
-            "provider": "Simply Wall St.",
-            "time_utc": "2026-12-24 15:11",
-            "title_ar": "هل تؤدي القيود المفروضة على تصدير الأتربة النادرة إلى تغيير الحالة الصعودية لمخزون المواد MP (MP)؟"
+            "title": "Why MP Materials (NYSE:MP) Whipsawed on the NYSE Composite",
+            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSm9uMWZVQlphT2s0RUFJZFlpTjZaX0ZmZHZsdGtnRnlkb1g0cjRZcVlHVVN5S0pXMUl2TmdveFRhNTdPSktySTdUbXZKN09pb0VsakppQ1c1QlNoT2JVNzVwRVZUZTNwZHpXODQ3aDVlV1lMWUhuc2Zmd1RzUFRmc0dYYVg0WlFKUWJFaXZINHI?oc=5",
+            "provider": "kalkine.com",
+            "time_utc": "2026-12-28 14:30",
+            "title_ar": "لماذا تم إدراج MP Materials (NYSE:MP) في بورصة نيويورك المركبة"
           }
         ],
-        "news_src": "yahoo",
-        "stars": 4,
+        "news_src": "google",
+        "stars": 3,
         "reasons": [
           "vol5",
-          "fresh",
           "neglected"
         ]
       }
     ],
-    "rsi2": [],
+    "rsi2": [
+      {
+        "symbol": "LFST",
+        "sector": "Health Care",
+        "close": 14.52,
+        "change_pct": -2.22,
+        "rvol": 0.41,
+        "adr_pct": 4.51,
+        "rsi2": 9.8,
+        "tradingview": "https://www.tradingview.com/chart/?symbol=LFST",
+        "order": {
+          "type": "open",
+          "entry": 14.52,
+          "stop": 14.44,
+          "risk_pct": 0.55,
+          "target_2r": 14.68,
+          "shares_per_100": 1249
+        },
+        "rs_pct": 94,
+        "dist200_pct": 35.1,
+        "halal": "✅ متوافق مبدئياً (الديون 16.9%، النقد 7.8%) — أكّد الدخل المحرّم في Zoya",
+        "halal_status": "pass",
+        "debt_pct": 16.9,
+        "cash_pct": 7.8,
+        "earnings_date": "2027-02-25",
+        "earnings_in_days": 58,
+        "news": [],
+        "news_src": null,
+        "stars": 4,
+        "reasons": [
+          "rs80",
+          "no_crash",
+          "above200"
+        ]
+      },
+      {
+        "symbol": "ACM",
+        "sector": "Industrials",
+        "close": 80.49,
+        "change_pct": -1.01,
+        "rvol": 0.51,
+        "adr_pct": 2.64,
+        "rsi2": 8.2,
+        "tradingview": "https://www.tradingview.com/chart/?symbol=ACM",
+        "order": {
+          "type": "open",
+          "entry": 80.49,
+          "stop": 80.08,
+          "risk_pct": 0.51,
+          "target_2r": 81.31,
+          "shares_per_100": 243
+        },
+        "rs_pct": 78,
+        "dist200_pct": 11.3,
+        "halal": "✅ متوافق مبدئياً (الديون 27.3%، النقد 10.2%) — أكّد الدخل المحرّم في Zoya",
+        "halal_status": "pass",
+        "debt_pct": 27.3,
+        "cash_pct": 10.2,
+        "earnings_date": "2027-02-08",
+        "earnings_in_days": 41,
+        "news": [],
+        "news_src": null,
+        "stars": 3,
+        "reasons": [
+          "no_crash",
+          "above200"
+        ]
+      },
+      {
+        "symbol": "CELH",
+        "sector": "Consumer Staples",
+        "close": 33.05,
+        "change_pct": -3.87,
+        "rvol": 0.75,
+        "adr_pct": 6.0,
+        "rsi2": 9.5,
+        "tradingview": "https://www.tradingview.com/chart/?symbol=CELH",
+        "order": {
+          "type": "open",
+          "entry": 33.05,
+          "stop": 32.8,
+          "risk_pct": 0.76,
+          "target_2r": 33.55,
+          "shares_per_100": 400
+        },
+        "rs_pct": 72,
+        "dist200_pct": 5.7,
+        "halal": "✅ متوافق مبدئياً (الديون 6.2%، النقد 6.4%) — أكّد الدخل المحرّم في Zoya",
+        "halal_status": "pass",
+        "debt_pct": 6.2,
+        "cash_pct": 6.4,
+        "earnings_date": "2027-02-25",
+        "earnings_in_days": 58,
+        "news": [
+          {
+            "title": "Is Celsius Holdings (CELH) a Bargain After 3.9% Drop?",
+            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdjJXY3l4Y3g4dDNlcjl2Y2RybC1zb0hzN3dNVTJHNGozQkw5WW1wa2hORzRudlFlakFPaEUtb3B3clo5UVc4QnQ2cHNPRjZISDl5U255ZkVrVGh1Rng2b0lrMkxJWGhtb2xoNTFnNmRSU0R4MFYxNXUxSEZHRnJjZ0p2VkJOVnZYRDZuVjJKUlM?oc=5",
+            "provider": "GuruFocus",
+            "time_utc": "2026-12-28 22:30",
+            "title_ar": "هل تعتبر شركة سيلسيوس هولدنجز (CELH) صفقة رابحة بعد انخفاضها بنسبة 3.9٪؟"
+          },
+          {
+            "title": "Celsius slips as investors weigh a cautious recovery outlook amid a softer market",
+            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOTk0OUpKQXF6Ml9CTUJPUkZ0RnBpN05ndU0yUXFkMWNvNDZkR1JQTnBVbWtHRmNfV0ZqaUVDSjAyQVFMOEYydVNJcWctb1BRRHlzVmhyVm90TTJBeGdSQTdaUXIybUVYX0ktZmY0eVlHd2loaFBEdUNkS2xEVGk0eGJzSGQwbUx5UUlSRmhoM0w5c01EWUFsVHZ5X3cwLWx6Vnp3SHJyc3p0Ri12NTUzcW9TVkY?oc=5",
+            "provider": "Quiver Quantitative",
+            "time_utc": "2026-12-28 21:20",
+            "title_ar": "تنخفض درجة مئوية حيث يفكر المستثمرون في توقعات انتعاش حذرة وسط سوق أكثر ليونة"
+          }
+        ],
+        "news_src": "google",
+        "stars": 3,
+        "reasons": [
+          "no_crash",
+          "above200"
+        ]
+      }
+    ],
     "pullback": [
       {
         "symbol": "AVPT",
         "sector": "Information Technology",
-        "close": 19.0,
-        "change_pct": -0.21,
-        "rvol": 0.23,
-        "adr_pct": 3.53,
-        "rsi2": 38.2,
+        "close": 18.97,
+        "change_pct": -0.16,
+        "rvol": 0.59,
+        "adr_pct": 3.48,
+        "rsi2": 29.7,
         "tradingview": "https://www.tradingview.com/chart/?symbol=AVPT",
         "rs_pct": 98,
         "near_ma": "ema10",
-        "order": null,
+        "order": {
+          "type": "buy_stop",
+          "entry": 19.29,
+          "stop": 18.88,
+          "risk_pct": 2.13,
+          "target_2r": 20.11,
+          "shares_per_100": 243,
+          "limit": 19.58
+        },
         "halal": "✅ متوافق مبدئياً (الديون 1.1%، النقد 15.1%) — أكّد الدخل المحرّم في Zoya",
         "halal_status": "pass",
         "debt_pct": 1.1,
         "cash_pct": 15.1,
         "earnings_date": "2027-02-25",
-        "earnings_in_days": 61,
-        "news": [
-          {
-            "title": "AvePoint: Encouraging Operating Results, But Fairly Uncertain Future (NASDAQ:AVPT)",
-            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZlVkU0hTaDlIR3RSZ0VwdGlHMjF2QkNzSHJXcFR4Y3JSdXNOcmVHZF9PS2RCSjFMb1h5dllPYXV2YmpBdXdmZkZKbktheWktWmVXZWw0Q1F3WEM5eF8zaVlQRWFvdFhxOTNWTXQ5aHE1ZUVJUXNtUmItX2RPbmVvWjA1Q2FxTGdEeUJnckdlazJQSTl2LUZvUnp4U2ZpY0RBNFpMSXBzUWtGUXc?oc=5",
-            "provider": "Seeking Alpha",
-            "time_utc": "2026-12-24 15:59",
-            "title_ar": "AvePoint: نتائج تشغيل مشجعة، ولكن المستقبل غير مؤكد إلى حد ما (NASDAQ:AVPT)"
-          },
-          {
-            "title": "Form 144 AvePoint For: 23 December By Investing.com",
-            "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcjVudURXRnc1RFVhazRyd0pqVFZvVXFCeXpmWVUwUXFTdndtZXc4UXFzenh2SFdqbkNCcWZfLXZUNDNxZ1dwZVhla1dTaVNzaHNMaWtVREE1WGk5b2tTazVLdGU2dTZVRDM0SGczNzlXVU1LamlsMmFXYkkwaEhhcnU5QXJFdEVyYkdZa283NWtvQnBuOG1iXzN3?oc=5",
-            "provider": "Investing.com India",
-            "time_utc": "2026-12-24 01:39",
-            "title_ar": "نموذج 144 AvePoint لـ: 23 ديسمبر بواسطة Investing.com"
-          }
+        "earnings_in_days": 58,
+        "news": [],
+        "news_src": null,
+        "news_err": [
+          "google: ParseError: not well-formed (invalid token): line 1, column 252"
         ],
-        "news_src": "google",
         "stars": 5,
         "reasons": [
           "rs95",
@@ -118,171 +229,163 @@
         ]
       },
       {
-        "symbol": "SN",
-        "sector": "Consumer Discretionary",
-        "close": 245.93,
-        "change_pct": 0.52,
-        "rvol": 0.36,
-        "adr_pct": 3.82,
-        "rsi2": 58.5,
-        "tradingview": "https://www.tradingview.com/chart/?symbol=SN",
+        "symbol": "BOX",
+        "sector": "Information Technology",
+        "close": 45.08,
+        "change_pct": -2.02,
+        "rvol": 0.54,
+        "adr_pct": 3.65,
+        "rsi2": 11.5,
+        "tradingview": "https://www.tradingview.com/chart/?symbol=BOX",
         "rs_pct": 98,
-        "near_ma": "ema10",
-        "order": null,
-        "halal": "✅ متوافق مبدئياً (الديون 6.0%، النقد 3.2%) — أكّد الدخل المحرّم في Zoya",
-        "halal_status": "pass",
-        "debt_pct": 6.0,
-        "cash_pct": 3.2,
-        "earnings_date": "2027-02-10",
-        "earnings_in_days": 46,
-        "news": [
-          {
-            "title": "SharkNinja sell-off over FDA mask inquiry presents buying opportunity, says Jefferies",
-            "url": "https://finance.yahoo.com/healthcare/articles/sharkninja-sell-off-over-fda-163000393.html",
-            "provider": "Proactive",
-            "time_utc": "2026-12-24 16:30",
-            "title_ar": "يقول جيفريز إن عمليات بيع SharkNinja بسبب الاستفسار عن قناع إدارة الغذاء والدواء الأمريكية تمثل فرصة شراء"
-          },
-          {
-            "title": "SharkNinja (SN) Could Be 5% Below Fair Value As Index Exit Raises Questions",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/sharkninja-sn-could-5-below-071249810.html",
-            "provider": "Simply Wall St.",
-            "time_utc": "2026-12-24 07:12",
-            "title_ar": "قد يكون SharkNinja (SN) أقل بنسبة 5٪ من القيمة العادلة حيث يثير خروج المؤشر تساؤلات"
-          }
-        ],
-        "news_src": "yahoo",
-        "stars": 5,
-        "reasons": [
-          "rs95",
-          "quiet",
-          "short_ma",
-          "tight"
-        ]
-      },
-      {
-        "symbol": "ANF",
-        "sector": "Consumer Discretionary",
-        "close": 186.39,
-        "change_pct": -1.08,
-        "rvol": 0.62,
-        "adr_pct": 4.43,
-        "rsi2": 64.5,
-        "tradingview": "https://www.tradingview.com/chart/?symbol=ANF",
-        "rs_pct": 100,
-        "near_ma": "ema10",
-        "order": null,
-        "halal": "✅ متوافق مبدئياً (الديون 26.6%، النقد 15.5%) — أكّد الدخل المحرّم في Zoya",
-        "halal_status": "pass",
-        "debt_pct": 26.6,
-        "cash_pct": 15.5,
-        "earnings_date": "2027-03-03",
-        "earnings_in_days": 67,
-        "news": [
-          {
-            "title": "Abercrombie (ANF) Up 6.5% Since Last Earnings Report: Can It Continue?",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/abercrombie-anf-6-5-since-153004032.html",
-            "provider": "Zacks",
-            "time_utc": "2026-12-24 15:30",
-            "title_ar": "ارتفعت أسهم شركة Abercrombie (ANF) بنسبة 6.5% منذ تقرير الأرباح الأخير: هل يمكن أن تستمر؟"
-          },
-          {
-            "title": "The Zacks Analyst Blog Highlights Abercrombie & Fitch, Ralph Lauren, Wolverine, Wide and Crocs",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-abercrombie-051300627.html",
-            "provider": "Zacks",
-            "time_utc": "2026-12-24 05:13",
-            "title_ar": "تسلط مدونة Zacks Analyst الضوء على شركة Abercrombie & Fitch، وRalph Lauren، وWolverine، وWide and Crocs"
-          }
-        ],
-        "news_src": "yahoo",
-        "stars": 4,
-        "reasons": [
-          "rs95",
-          "quiet",
-          "short_ma"
-        ]
-      },
-      {
-        "symbol": "TENB",
-        "sector": "Information Technology",
-        "close": 56.62,
-        "change_pct": 2.44,
-        "rvol": 0.28,
-        "adr_pct": 5.81,
-        "rsi2": 81.1,
-        "tradingview": "https://www.tradingview.com/chart/?symbol=TENB",
-        "rs_pct": 99,
-        "near_ma": "ema10",
-        "order": null,
-        "halal": "✅ متوافق مبدئياً (الديون 22.4%، النقد 13.2%) — أكّد الدخل المحرّم في Zoya",
-        "halal_status": "pass",
-        "debt_pct": 22.4,
-        "cash_pct": 13.2,
-        "earnings_date": "2027-02-03",
-        "earnings_in_days": 39,
-        "news": [
-          {
-            "title": "Tenable Holdings, Inc. (TENB) Stock Forecasts",
-            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPc2hydkdfUnB1YjI5emhweDlVZVdreDlsc1Mta1NQSVdvSUI5RkEta3VNbWpwOWZSRlhLNk1DMHFQUWJmQ0NSeHZpUUJlS2R1aE41dEg3TGMzT2RISUd3b05IcHdHN2JtbmxmcUprVndNci1WaFFReEs0S19PbUpfOGxkT29mdFY4R29pcXZKT2I3LWl0?oc=5",
-            "provider": "Yahoo! Finance Canada",
-            "time_utc": "2026-12-24 09:01",
-            "title_ar": "توقعات أسهم Tenable Holdings, Inc. (TENB)."
-          },
-          {
-            "title": "Tenable Holdings, Inc. (TENB) Stock Forecasts",
-            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZGhNUGxuMUUxQ1hsY2NSM3d2X2FHeXFiUVo2YWF0OVBVVXlSTElCQ2ZkZnREY1BSSVpnLXZtUUtwaWd0WnNPNm8weVhZRTctTHBPU0prenVtRlI5alJoVHp5Q2hxOWhLWE16R1YwcW5ZcHBjQk1mbW1td2ZZLXM1enQyUmNRVTZWYmhkeERwRQ?oc=5",
-            "provider": "Yahoo Finance",
-            "time_utc": "2026-12-24 02:26",
-            "title_ar": "توقعات أسهم Tenable Holdings, Inc. (TENB)."
-          }
-        ],
-        "news_src": "google",
-        "stars": 4,
-        "reasons": [
-          "rs95",
-          "quiet",
-          "short_ma"
-        ]
-      },
-      {
-        "symbol": "DOCU",
-        "sector": "Information Technology",
-        "close": 80.84,
-        "change_pct": 1.62,
-        "rvol": 0.22,
-        "adr_pct": 4.13,
-        "rsi2": 68.4,
-        "tradingview": "https://www.tradingview.com/chart/?symbol=DOCU",
-        "rs_pct": 99,
         "near_ma": "ema10",
         "order": {
           "type": "buy_stop",
-          "entry": 81.49,
-          "stop": 78.26,
-          "risk_pct": 3.96,
-          "target_2r": 87.95,
-          "shares_per_100": 30,
-          "limit": 82.71
+          "entry": 46.11,
+          "stop": 44.92,
+          "risk_pct": 2.59,
+          "target_2r": 48.5,
+          "shares_per_100": 83,
+          "limit": 46.8
         },
-        "halal": "✅ متوافق مبدئياً (الديون 1.6%، النقد 6.3%) — أكّد الدخل المحرّم في Zoya",
+        "halal": "✅ متوافق مبدئياً (الديون 16.3%، النقد 11.3%) — أكّد الدخل المحرّم في Zoya",
         "halal_status": "pass",
-        "debt_pct": 1.6,
-        "cash_pct": 6.3,
-        "earnings_date": "2027-03-16",
-        "earnings_in_days": 80,
+        "debt_pct": 16.3,
+        "cash_pct": 11.3,
+        "earnings_date": "2027-03-02",
+        "earnings_in_days": 63,
         "news": [
           {
-            "title": "Docusign vs. Synopsys: Which Tech Stock Is a Better Buy for 2027?",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/docusign-vs-synopsys-tech-stock-202001153.html",
-            "provider": "Motley Fool",
-            "time_utc": "2026-12-23 20:20",
-            "title_ar": "Docusign vs. Synopsys: ما هي أسهم التكنولوجيا الأفضل للشراء لعام 2027؟"
+            "title": "BOX (NYSE:BOX) COO Sells 5,293 Shares of Company Stock",
+            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWlhfWDR2YlpJNWQxRnhZeXpKWVN0NVV2eUNZanV5RXBhNndZUlZOcmVNRmZLVG5jd2IwSjlXMlhiOUlJVVhZamthNVJXUEYzM2Z0cTE3SDU3WnJKMU95WF9EeHRFOEFJWUNxT3Ryel9SRGc2ZE9pdkFha0JaSThiYzZvOXdqY3BsSVFYU0tOYUc1bnF2YUZnT3Fnekp6anNQZmRKMkhLbmY4djVDeDF5UkEzNA?oc=5",
+            "provider": "MarketBeat",
+            "time_utc": "2026-12-29 00:12",
+            "title_ar": "BOX (NYSE:BOX) يقوم COO ببيع 5,293 سهمًا من أسهم الشركة"
           }
         ],
-        "news_src": "yahoo",
-        "stars": 4,
+        "news_src": "google",
+        "stars": 5,
         "reasons": [
           "rs95",
+          "quiet",
+          "short_ma",
+          "tight"
+        ]
+      },
+      {
+        "symbol": "ABNB",
+        "sector": "Consumer Discretionary",
+        "close": 182.44,
+        "change_pct": -1.18,
+        "rvol": 0.4,
+        "adr_pct": 2.54,
+        "rsi2": 20.3,
+        "tradingview": "https://www.tradingview.com/chart/?symbol=ABNB",
+        "rs_pct": 85,
+        "near_ma": "ema10",
+        "order": {
+          "type": "buy_stop",
+          "entry": 184.04,
+          "stop": 180.33,
+          "risk_pct": 2.02,
+          "target_2r": 191.46,
+          "shares_per_100": 26,
+          "limit": 186.8
+        },
+        "halal": "⚠️ نشاط مشكوك (Travel Services) — الديون 4.2%، النقد 21.1% — تحقق في Zoya",
+        "halal_status": "doubtful",
+        "debt_pct": 4.2,
+        "cash_pct": 21.1,
+        "earnings_date": "2027-02-11",
+        "earnings_in_days": 44,
+        "news": [
+          {
+            "title": "Form 144 Airbnb For: 28 December",
+            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVGxlSDRFODZuY1IxbTFRdXZ5TTc1eldDcGloWWotUUJsNFpyOEU5cURoQl8xb2dBajlCb0YzallMRDFzbXh0aE5UaHBpYWxPMXRLckJVNlBXaXowMUNvNkhFSngtQlUxTnp4R2JpeUxlNlZVaVg5em5PTWs3dGpqU3JYZWJZR1BkSi11VjhtUVlBV181NTNF?oc=5",
+            "provider": "Investing.com India",
+            "time_utc": "2026-12-29 00:17",
+            "title_ar": "نموذج 144 Airbnb لـ: 28 ديسمبر"
+          },
+          {
+            "title": "Form 4 Airbnb Inc: Brian Chesky (Director, 10% Owner, CEO and Chairman) For: 22 December",
+            "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWUhUakdGb0tNbXd1aFJjTW5EZ05Dbkx0NEE4S0MzUHlKMXJlM1gyY1A3TV9nSWxKTjJwN3lsQ05EYU1zX29vUk1HVzRJQ01QdV8wTzZaUU5HeDRzZmJTTXpTNnZjU0NFSjNQZkQwZHNIT3ZPSEpfVnNFWWVKcDhiaXd2N0g2V052czhFSTYxQzY1R3lzTnVBYUJrQnJGR0tGZHdiblNjVi1JOGJObFBfVFoxQndlT3lNT1VEVFdxWUlITy1lT3FUaTlXZnBjQ1BBYmc3REE2TXZ3dw?oc=5",
+            "provider": "Investing.com Canada",
+            "time_utc": "2026-12-28 23:14",
+            "title_ar": "النموذج 4 من Airbnb Inc: بريان تشيسكي (المدير، مالك 10%، الرئيس التنفيذي ورئيس مجلس الإدارة) لـ: 22 ديسمبر"
+          }
+        ],
+        "news_src": "google",
+        "stars": 4,
+        "reasons": [
+          "quiet",
+          "short_ma",
+          "tight"
+        ]
+      },
+      {
+        "symbol": "SONO",
+        "sector": "Consumer Discretionary",
+        "close": 20.31,
+        "change_pct": 0.59,
+        "rvol": 1.09,
+        "adr_pct": 4.28,
+        "rsi2": 61.9,
+        "tradingview": "https://www.tradingview.com/chart/?symbol=SONO",
+        "rs_pct": 96,
+        "near_ma": "ema10",
+        "order": {
+          "type": "buy_stop",
+          "entry": 20.58,
+          "stop": 19.85,
+          "risk_pct": 3.55,
+          "target_2r": 22.04,
+          "shares_per_100": 136,
+          "limit": 20.89
+        },
+        "halal": "✅ متوافق مبدئياً (الديون 3.3%، النقد 13.1%) — أكّد الدخل المحرّم في Zoya",
+        "halal_status": "pass",
+        "debt_pct": 3.3,
+        "cash_pct": 13.1,
+        "earnings_date": "2027-02-02",
+        "earnings_in_days": 35,
+        "news": [],
+        "news_src": null,
+        "stars": 3,
+        "reasons": [
+          "rs95",
+          "short_ma"
+        ]
+      },
+      {
+        "symbol": "LFST",
+        "sector": "Health Care",
+        "close": 14.52,
+        "change_pct": -2.22,
+        "rvol": 0.41,
+        "adr_pct": 4.51,
+        "rsi2": 9.8,
+        "tradingview": "https://www.tradingview.com/chart/?symbol=LFST",
+        "rs_pct": 94,
+        "near_ma": "ema10",
+        "order": {
+          "type": "buy_stop",
+          "entry": 14.87,
+          "stop": 14.44,
+          "risk_pct": 2.89,
+          "target_2r": 15.73,
+          "shares_per_100": 232,
+          "limit": 15.09
+        },
+        "halal": "✅ متوافق مبدئياً (الديون 16.9%، النقد 7.8%) — أكّد الدخل المحرّم في Zoya",
+        "halal_status": "pass",
+        "debt_pct": 16.9,
+        "cash_pct": 7.8,
+        "earnings_date": "2027-02-25",
+        "earnings_in_days": 58,
+        "news": [],
+        "news_src": null,
+        "stars": 3,
+        "reasons": [
           "quiet",
           "short_ma"
         ]
@@ -291,45 +394,121 @@
   },
   "orders": [
     {
-      "symbol": "DOCU",
+      "symbol": "AVPT",
       "sector": "Information Technology",
-      "close": 80.84,
-      "change_pct": 1.62,
-      "rvol": 0.22,
-      "adr_pct": 4.13,
-      "rsi2": 68.4,
-      "tradingview": "https://www.tradingview.com/chart/?symbol=DOCU",
-      "rs_pct": 99,
+      "close": 18.97,
+      "change_pct": -0.16,
+      "rvol": 0.59,
+      "adr_pct": 3.48,
+      "rsi2": 29.7,
+      "tradingview": "https://www.tradingview.com/chart/?symbol=AVPT",
+      "rs_pct": 98,
       "near_ma": "ema10",
       "order": {
         "type": "buy_stop",
-        "entry": 81.49,
-        "stop": 78.26,
-        "risk_pct": 3.96,
-        "target_2r": 87.95,
-        "shares_per_100": 30,
-        "limit": 82.71
+        "entry": 19.29,
+        "stop": 18.88,
+        "risk_pct": 2.13,
+        "target_2r": 20.11,
+        "shares_per_100": 243,
+        "limit": 19.58
       },
-      "halal": "✅ متوافق مبدئياً (الديون 1.6%، النقد 6.3%) — أكّد الدخل المحرّم في Zoya",
+      "halal": "✅ متوافق مبدئياً (الديون 1.1%، النقد 15.1%) — أكّد الدخل المحرّم في Zoya",
       "halal_status": "pass",
-      "debt_pct": 1.6,
-      "cash_pct": 6.3,
-      "earnings_date": "2027-03-16",
-      "earnings_in_days": 80,
-      "news": [
-        {
-          "title": "Docusign vs. Synopsys: Which Tech Stock Is a Better Buy for 2027?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/docusign-vs-synopsys-tech-stock-202001153.html",
-          "provider": "Motley Fool",
-          "time_utc": "2026-12-23 20:20",
-          "title_ar": "Docusign vs. Synopsys: ما هي أسهم التكنولوجيا الأفضل للشراء لعام 2027؟"
-        }
+      "debt_pct": 1.1,
+      "cash_pct": 15.1,
+      "earnings_date": "2027-02-25",
+      "earnings_in_days": 58,
+      "news": [],
+      "news_src": null,
+      "news_err": [
+        "google: ParseError: not well-formed (invalid token): line 1, column 252"
       ],
-      "news_src": "yahoo",
-      "stars": 4,
+      "stars": 5,
       "reasons": [
         "rs95",
         "quiet",
+        "short_ma",
+        "tight"
+      ],
+      "pattern": "pullback"
+    },
+    {
+      "symbol": "BOX",
+      "sector": "Information Technology",
+      "close": 45.08,
+      "change_pct": -2.02,
+      "rvol": 0.54,
+      "adr_pct": 3.65,
+      "rsi2": 11.5,
+      "tradingview": "https://www.tradingview.com/chart/?symbol=BOX",
+      "rs_pct": 98,
+      "near_ma": "ema10",
+      "order": {
+        "type": "buy_stop",
+        "entry": 46.11,
+        "stop": 44.92,
+        "risk_pct": 2.59,
+        "target_2r": 48.5,
+        "shares_per_100": 83,
+        "limit": 46.8
+      },
+      "halal": "✅ متوافق مبدئياً (الديون 16.3%، النقد 11.3%) — أكّد الدخل المحرّم في Zoya",
+      "halal_status": "pass",
+      "debt_pct": 16.3,
+      "cash_pct": 11.3,
+      "earnings_date": "2027-03-02",
+      "earnings_in_days": 63,
+      "news": [
+        {
+          "title": "BOX (NYSE:BOX) COO Sells 5,293 Shares of Company Stock",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWlhfWDR2YlpJNWQxRnhZeXpKWVN0NVV2eUNZanV5RXBhNndZUlZOcmVNRmZLVG5jd2IwSjlXMlhiOUlJVVhZamthNVJXUEYzM2Z0cTE3SDU3WnJKMU95WF9EeHRFOEFJWUNxT3Ryel9SRGc2ZE9pdkFha0JaSThiYzZvOXdqY3BsSVFYU0tOYUc1bnF2YUZnT3Fnekp6anNQZmRKMkhLbmY4djVDeDF5UkEzNA?oc=5",
+          "provider": "MarketBeat",
+          "time_utc": "2026-12-29 00:12",
+          "title_ar": "BOX (NYSE:BOX) يقوم COO ببيع 5,293 سهمًا من أسهم الشركة"
+        }
+      ],
+      "news_src": "google",
+      "stars": 5,
+      "reasons": [
+        "rs95",
+        "quiet",
+        "short_ma",
+        "tight"
+      ],
+      "pattern": "pullback"
+    },
+    {
+      "symbol": "SONO",
+      "sector": "Consumer Discretionary",
+      "close": 20.31,
+      "change_pct": 0.59,
+      "rvol": 1.09,
+      "adr_pct": 4.28,
+      "rsi2": 61.9,
+      "tradingview": "https://www.tradingview.com/chart/?symbol=SONO",
+      "rs_pct": 96,
+      "near_ma": "ema10",
+      "order": {
+        "type": "buy_stop",
+        "entry": 20.58,
+        "stop": 19.85,
+        "risk_pct": 3.55,
+        "target_2r": 22.04,
+        "shares_per_100": 136,
+        "limit": 20.89
+      },
+      "halal": "✅ متوافق مبدئياً (الديون 3.3%، النقد 13.1%) — أكّد الدخل المحرّم في Zoya",
+      "halal_status": "pass",
+      "debt_pct": 3.3,
+      "cash_pct": 13.1,
+      "earnings_date": "2027-02-02",
+      "earnings_in_days": 35,
+      "news": [],
+      "news_src": null,
+      "stars": 3,
+      "reasons": [
+        "rs95",
         "short_ma"
       ],
       "pattern": "pullback"
@@ -337,137 +516,226 @@
     {
       "symbol": "LFST",
       "sector": "Health Care",
-      "close": 14.85,
-      "change_pct": -0.74,
-      "rvol": 0.17,
-      "adr_pct": 4.47,
-      "rsi2": 32.4,
+      "close": 14.52,
+      "change_pct": -2.22,
+      "rvol": 0.41,
+      "adr_pct": 4.51,
+      "rsi2": 9.8,
       "tradingview": "https://www.tradingview.com/chart/?symbol=LFST",
-      "rs_pct": 95,
-      "near_ma": "ema10",
       "order": {
-        "type": "buy_stop",
-        "entry": 15.24,
-        "stop": 14.61,
-        "risk_pct": 4.15,
-        "target_2r": 16.51,
-        "shares_per_100": 157,
-        "limit": 15.47
+        "type": "open",
+        "entry": 14.52,
+        "stop": 14.44,
+        "risk_pct": 0.55,
+        "target_2r": 14.68,
+        "shares_per_100": 1249
       },
+      "rs_pct": 94,
+      "dist200_pct": 35.1,
       "halal": "✅ متوافق مبدئياً (الديون 16.9%، النقد 7.8%) — أكّد الدخل المحرّم في Zoya",
       "halal_status": "pass",
       "debt_pct": 16.9,
       "cash_pct": 7.8,
       "earnings_date": "2027-02-25",
-      "earnings_in_days": 61,
-      "news": [
-        {
-          "title": "The Zacks Analyst Blog Highlights RadNet, LifeStance , Addus, DaVita  and Quest",
-          "url": "https://finance.yahoo.com/healthcare/articles/zacks-analyst-blog-highlights-radnet-072500847.html",
-          "provider": "Zacks",
-          "time_utc": "2026-12-23 07:25",
-          "title_ar": "تسلط مدونة Zacks Analyst الضوء على RadNet وLifeStance وAddus وDaVita وQuest"
-        }
-      ],
-      "news_src": "yahoo",
+      "earnings_in_days": 58,
+      "news": [],
+      "news_src": null,
       "stars": 4,
       "reasons": [
-        "rs95",
-        "quiet",
-        "short_ma"
+        "rs80",
+        "no_crash",
+        "above200"
       ],
-      "pattern": "pullback"
+      "pattern": "rsi2"
     },
     {
-      "symbol": "WAY",
-      "sector": "Health Care",
-      "close": 28.23,
-      "change_pct": 0.86,
-      "rvol": 0.29,
-      "adr_pct": 3.37,
-      "rsi2": 81.6,
-      "tradingview": "https://www.tradingview.com/chart/?symbol=WAY",
-      "rs_pct": 94,
-      "near_ma": "ema10",
+      "symbol": "ACM",
+      "sector": "Industrials",
+      "close": 80.49,
+      "change_pct": -1.01,
+      "rvol": 0.51,
+      "adr_pct": 2.64,
+      "rsi2": 8.2,
+      "tradingview": "https://www.tradingview.com/chart/?symbol=ACM",
       "order": {
-        "type": "buy_stop",
-        "entry": 28.41,
-        "stop": 27.61,
-        "risk_pct": 2.8,
-        "target_2r": 30.0,
-        "shares_per_100": 125,
-        "limit": 28.84
+        "type": "open",
+        "entry": 80.49,
+        "stop": 80.08,
+        "risk_pct": 0.51,
+        "target_2r": 81.31,
+        "shares_per_100": 243
       },
-      "halal": "✅ متوافق مبدئياً (الديون 25.4%، النقد 4.8%) — أكّد الدخل المحرّم في Zoya",
+      "rs_pct": 78,
+      "dist200_pct": 11.3,
+      "halal": "✅ متوافق مبدئياً (الديون 27.3%، النقد 10.2%) — أكّد الدخل المحرّم في Zoya",
       "halal_status": "pass",
-      "debt_pct": 25.4,
-      "cash_pct": 4.8,
-      "earnings_date": "2027-02-17",
-      "earnings_in_days": 53,
+      "debt_pct": 27.3,
+      "cash_pct": 10.2,
+      "earnings_date": "2027-02-08",
+      "earnings_in_days": 41,
+      "news": [],
+      "news_src": null,
+      "stars": 3,
+      "reasons": [
+        "no_crash",
+        "above200"
+      ],
+      "pattern": "rsi2"
+    },
+    {
+      "symbol": "CELH",
+      "sector": "Consumer Staples",
+      "close": 33.05,
+      "change_pct": -3.87,
+      "rvol": 0.75,
+      "adr_pct": 6.0,
+      "rsi2": 9.5,
+      "tradingview": "https://www.tradingview.com/chart/?symbol=CELH",
+      "order": {
+        "type": "open",
+        "entry": 33.05,
+        "stop": 32.8,
+        "risk_pct": 0.76,
+        "target_2r": 33.55,
+        "shares_per_100": 400
+      },
+      "rs_pct": 72,
+      "dist200_pct": 5.7,
+      "halal": "✅ متوافق مبدئياً (الديون 6.2%، النقد 6.4%) — أكّد الدخل المحرّم في Zoya",
+      "halal_status": "pass",
+      "debt_pct": 6.2,
+      "cash_pct": 6.4,
+      "earnings_date": "2027-02-25",
+      "earnings_in_days": 58,
       "news": [
         {
-          "title": "Waystar Holding Corp. (WAY) Stock Forecasts",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcWZNalVwZ3l0SmRSaEg1R0N2WkU1SUFqLTlUczdCMmNoSjZTZ0hnLVZlSm4yeUpvc2ptTklhcnFqWmlmUzRGXzFTNmNjVmtqMGhhdVBtNDdrMWdFaV9iNTJ3MmZvVnBfdUdBc3c3eG9VbUhXU0JWRWFXSUR1X1JSbVBPTzN1bkM5eXpQaURMWFVBUlU?oc=5",
-          "provider": "Yahoo! Finance Canada",
-          "time_utc": "2026-12-25 00:42",
-          "title_ar": "توقعات أسهم شركة Waystar Holding Corp. (WAY)."
+          "title": "Is Celsius Holdings (CELH) a Bargain After 3.9% Drop?",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdjJXY3l4Y3g4dDNlcjl2Y2RybC1zb0hzN3dNVTJHNGozQkw5WW1wa2hORzRudlFlakFPaEUtb3B3clo5UVc4QnQ2cHNPRjZISDl5U255ZkVrVGh1Rng2b0lrMkxJWGhtb2xoNTFnNmRSU0R4MFYxNXUxSEZHRnJjZ0p2VkJOVnZYRDZuVjJKUlM?oc=5",
+          "provider": "GuruFocus",
+          "time_utc": "2026-12-28 22:30",
+          "title_ar": "هل تعتبر شركة سيلسيوس هولدنجز (CELH) صفقة رابحة بعد انخفاضها بنسبة 3.9٪؟"
         },
         {
-          "title": "Waystar Holding Corp. (WAY) Stock Forecasts",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNN0w3NExBWEF5X2ZRMlpHOE9RQmhEbl9fYXVvdHJtRmQxNEdLQ0lSTHFkRFdCcEVVQjlDS3YzZjR6bjdleV9OZ1ptRndxNWtyU2k0TzFfZ0hSLUhuUFVsX0lNcFBJZ3NNN29hZENNcTJWaGVBREQ1ektyS3JKM2ZPbThDblNmWjNHWlNwU0x5Zw?oc=5",
-          "provider": "Yahoo Finance",
-          "time_utc": "2026-12-23 23:14",
-          "title_ar": "توقعات أسهم شركة Waystar Holding Corp. (WAY)."
+          "title": "Celsius slips as investors weigh a cautious recovery outlook amid a softer market",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOTk0OUpKQXF6Ml9CTUJPUkZ0RnBpN05ndU0yUXFkMWNvNDZkR1JQTnBVbWtHRmNfV0ZqaUVDSjAyQVFMOEYydVNJcWctb1BRRHlzVmhyVm90TTJBeGdSQTdaUXIybUVYX0ktZmY0eVlHd2loaFBEdUNkS2xEVGk0eGJzSGQwbUx5UUlSRmhoM0w5c01EWUFsVHZ5X3cwLWx6Vnp3SHJyc3p0Ri12NTUzcW9TVkY?oc=5",
+          "provider": "Quiver Quantitative",
+          "time_utc": "2026-12-28 21:20",
+          "title_ar": "تنخفض درجة مئوية حيث يفكر المستثمرون في توقعات انتعاش حذرة وسط سوق أكثر ليونة"
         }
       ],
       "news_src": "google",
-      "stars": 4,
+      "stars": 3,
       "reasons": [
-        "quiet",
-        "short_ma",
-        "tight"
+        "no_crash",
+        "above200"
       ],
-      "pattern": "pullback"
+      "pattern": "rsi2"
     }
   ],
   "radar": [],
   "watch": [
     {
+      "symbol": "P",
+      "sector": "Information Technology",
+      "close": 137.76,
+      "change_pct": -2.08,
+      "rvol": 0.44,
+      "adr_pct": 4.78,
+      "rsi2": 40.3,
+      "tradingview": "https://www.tradingview.com/chart/?symbol=P",
+      "near_ma": "ema10",
+      "ma_level": 130.73,
+      "dist_ma_pct": 3.6,
+      "rs_pct": 99,
+      "halal": "✅ متوافق مبدئياً (الديون 1.1%، النقد 4.9%) — أكّد الدخل المحرّم في Zoya",
+      "halal_status": "pass",
+      "debt_pct": 1.1,
+      "cash_pct": 4.9,
+      "earnings_date": "2027-02-24",
+      "earnings_in_days": 57,
+      "news": [
+        {
+          "title": "AI Stock Leader Everpure Poised To Hit Buy Point After 67% Rebound In One Month",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBfYVR2ZFRyRVZCWmpQamVsME0tLU9qZDF2a0o5ZnRFQ0JORWU5UXlmRnhsc2h2SjQ2SnI2M2JRY255b0JDQ2k4LTNEU2d4YVAzYWx0eXYyUXQ1U2pta2t4RzhZSllPaTFtcWlremxuZm9JYnZDUVp4akJBOGdzLWc?oc=5",
+          "provider": "Investor's Business Daily",
+          "time_utc": "2026-12-28 18:02",
+          "title_ar": "شركة AI Stock Leader Everpure تستعد للوصول إلى نقطة الشراء بعد انتعاش بنسبة 67٪ في شهر واحد"
+        },
+        {
+          "title": "Everpure: Seems To Be Priced To Perfection (P)",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTTA4ZkMteExBNFBLRGthNHhJcDBuWmxhSW16U0V5WGEyMUV5SURrVzFLbXlOMThyYTJ5dWhRSXp5YU91TFVIVVFDVFBkUWtRVHFBeWh4VGsyS2dMS3k1NDFrZ2FSS1Y0LXFCSS1WRGdQYWNMekxfeG9iNkdqcTAxbEdSdncwMU14cHc?oc=5",
+          "provider": "Seeking Alpha",
+          "time_utc": "2026-12-28 15:15",
+          "title_ar": "Everpure: يبدو أن سعره يصل إلى الكمال (ع)"
+        }
+      ],
+      "news_src": "google",
+      "stars": 4,
+      "reasons": [
+        "rs95",
+        "quiet",
+        "short_ma"
+      ]
+    },
+    {
+      "symbol": "NTAP",
+      "sector": "Information Technology",
+      "close": 200.73,
+      "change_pct": -2.64,
+      "rvol": 0.48,
+      "adr_pct": 4.52,
+      "rsi2": 36.1,
+      "tradingview": "https://www.tradingview.com/chart/?symbol=NTAP",
+      "near_ma": "ema10",
+      "ma_level": 193.78,
+      "dist_ma_pct": 2.9,
+      "rs_pct": 89,
+      "halal": "✅ متوافق مبدئياً (الديون 10.4%، النقد 14.0%) — أكّد الدخل المحرّم في Zoya",
+      "halal_status": "pass",
+      "debt_pct": 10.4,
+      "cash_pct": 14.0,
+      "earnings_date": "2027-03-04",
+      "earnings_in_days": 65,
+      "news": [
+        {
+          "title": "NetApp Inc. stock underperforms Monday when compared to competitors",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQQ2VCd1ViUndJZWxpTUs0d1NqTm1JYkQ0R2F5d3VoVEk0Z011bGplT1VKUHNxdVowMTBBV2kxd0xWVWwyRnV3M0UyU1RGaU1fNTJxUmMyT2JJbWpxNjdUak1wQi0yLXI3dXNiRTNKMWZ0VlNua19ZcTNOQ3RtNkFWck5XN0FTVWtoVlZBaHJTOEZ6ZGh6OFhvTi1neFQzU1JLaDNpMVZMa3llUW13RGM3NFNJYmZxVWd5RDZndHR0U2h0MHZJ?oc=5",
+          "provider": "MarketWatch",
+          "time_utc": "2026-12-28 21:30",
+          "title_ar": "كان أداء سهم NetApp Inc. ضعيفًا يوم الاثنين مقارنة بالمنافسين"
+        }
+      ],
+      "news_src": "google",
+      "stars": 3,
+      "reasons": [
+        "quiet",
+        "short_ma"
+      ]
+    },
+    {
       "symbol": "ALKS",
       "sector": "Health Care",
-      "close": 66.95,
-      "change_pct": 1.0,
-      "rvol": 0.24,
-      "adr_pct": 4.11,
-      "rsi2": 67.6,
+      "close": 66.84,
+      "change_pct": -0.16,
+      "rvol": 0.44,
+      "adr_pct": 4.04,
+      "rsi2": 61.1,
       "tradingview": "https://www.tradingview.com/chart/?symbol=ALKS",
       "near_ma": "ema10",
-      "ma_level": 63.39,
-      "dist_ma_pct": 4.0,
-      "rs_pct": 84,
+      "ma_level": 64.02,
+      "dist_ma_pct": 3.6,
+      "rs_pct": 87,
       "halal": "✅ متوافق مبدئياً (الديون 28.7%، النقد 13.8%) — أكّد الدخل المحرّم في Zoya",
       "halal_status": "pass",
       "debt_pct": 28.7,
       "cash_pct": 13.8,
       "earnings_date": "2027-02-24",
-      "earnings_in_days": 60,
-      "news": [
-        {
-          "title": "Alkermes plc (ALKS) Stock Price, News, Quote & History",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1uUlVBczRXQWtkQ2NnOC1nRENXRy1wSTBfNVUzNUZSanlNNVUzS2Q1OFNKRDJvak05bzFWeXhzVFppdlAzR1V0cVRQa0hHLUVRR3c?oc=5",
-          "provider": "Yahoo! Finance Canada",
-          "time_utc": "2026-12-23 17:57",
-          "title_ar": "Alkermes plc (ALKS) سعر السهم والأخبار والاقتباس والتاريخ"
-        },
-        {
-          "title": "Wells Fargo names Alkermes, PTC and United Therapeutics as top biotech picks for 2027",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObzI0amd2OHV2Vy12cVB1TDZaaUYzck1WM2tvSnhKRE4xcXVRbnVxVUdHMTBITW1jdmI4eDBoRUNTMWVzVWJSQ3lHRkxHbG1xbFZMam93aEJFSnBBMG4yZ2pPVG94RzlPMUlnd1pBOF9zeTd2NlJhTHFkUk9BeEg0Q05sR1VzX1FoLWZiTGpFQnhqbURjOXNBemVfbW5iRGJJS1VJS28zdWQweUJfbzRCSVdUVXBBZ2dvR0ZLbUd2OHc?oc=5",
-          "provider": "JournalArta",
-          "time_utc": "2026-12-23 11:51",
-          "title_ar": "Wells Fargo تسمي Alkermes وPTC وUnited Therapeutics كأفضل اختيارات التكنولوجيا الحيوية لعام 2027"
-        }
+      "earnings_in_days": 57,
+      "news": [],
+      "news_src": null,
+      "news_err": [
+        "google: ParseError: not well-formed (invalid token): line 1, column 252"
       ],
-      "news_src": "google",
       "stars": 3,
       "reasons": [
         "quiet",
