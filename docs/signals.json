@@ -1,24 +1,24 @@
 {
-  "date": "2026-12-28",
-  "generated_utc": "2026-12-29 04:16",
+  "date": "2026-12-29",
+  "generated_utc": "2026-12-30 02:44",
   "market": {
     "ok": true,
-    "spy": 738.58,
-    "spy_sma200": 733.25
+    "spy": 736.27,
+    "spy_sma200": 733.66
   },
   "counts": {
     "ep": 1,
     "rsi2": 3,
-    "pullback": 6,
-    "breakout": 15,
+    "pullback": 8,
+    "breakout": 26,
     "radar": 0,
     "watch": 3
   },
   "halal_excluded": {
     "ep": 0,
-    "rsi2": 1,
-    "pullback": 5,
-    "breakout": 10,
+    "rsi2": 4,
+    "pullback": 6,
+    "breakout": 22,
     "radar": 0,
     "watch": 0
   },
@@ -27,157 +27,91 @@
       {
         "symbol": "MP",
         "sector": "Materials",
-        "close": 42.09,
-        "change_pct": 1.28,
-        "rvol": 3.53,
-        "adr_pct": 8.11,
-        "rsi2": 90.9,
+        "close": 42.77,
+        "change_pct": 1.62,
+        "rvol": 2.14,
+        "adr_pct": 8.08,
+        "rsi2": 94.4,
         "tradingview": "https://www.tradingview.com/chart/?symbol=MP",
-        "days_since_gap": 3,
+        "days_since_gap": 4,
         "gap_pct": 14.0,
         "gap_vol_x": 5.2,
         "gap_day_high": 42.44,
         "gap_day_low": 37.56,
         "pre_run_pct": -26.6,
-        "rs_pct": 19,
+        "rs_pct": 20,
         "order": null,
         "halal": "✅ متوافق مبدئياً (الديون 14.8%، النقد 20.1%) — أكّد الدخل المحرّم في Zoya",
         "halal_status": "pass",
         "debt_pct": 14.8,
         "cash_pct": 20.1,
         "earnings_date": "2027-02-25",
-        "earnings_in_days": 58,
+        "earnings_in_days": 57,
         "news": [
           {
-            "title": "Buy MP Materials For Long Term, Rather Than U.S. China Rare Earth Headlines (NYSE:MP)",
-            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOa1M0aUxPMS1URW5nRmZmRHpQNDhHSmpVZmZiS2k3UF8wLWRVNGJkV2Eyc3gzR0tsLUxlb2NERGZFZmdEV20zb2MzZC03bWxDTU9McDZXOEo4OGd3eFhUTjYtVGlLRjNqb1daQW9QLS1RSGZvcW9qSzVHZGxOQzBrYnJ6SmRZenFYUHZ0RV9Rb1RuUzlaTWFhaXVuTkI3alJnSE44RXMxZGhZRC1pNkU0T0Z4Yw?oc=5",
-            "provider": "Seeking Alpha",
-            "time_utc": "2026-12-28 15:15",
-            "title_ar": "شراء مواد MP على المدى الطويل، بدلاً من شراء مواد الأرض النادرة في الصين (NYSE:MP)"
+            "title": "Can the Rare Earth Run Last as MP Materials (NYSE:MP) Adds 3.3% on China's Retaliation Warning?",
+            "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRG45clA4NnAxQTFmYXpXR3Zoa3NOUGJwYktWMHhwOUlOUUNVbTMyUmlkVlBpQ0ZnMGZuUTVJdVFWWnVjeEdaak5QQjlxYkN5UDZDMGVrVjhOT2llellfamk1NDM1YVFoNzE1c2pON2swSTFOYTBrMmx3aTY0dDY1SmlORUFTVTZSNWQ3M0c3dEkycVpTMWc0eVE3cUFNeXpQNEdXTHRUcUlpRTFxdllrYWc2MnNSYy1rNXM4cVIzaVE?oc=5",
+            "provider": "Kalkine",
+            "time_utc": "2026-12-29 18:22",
+            "title_ar": "هل يمكن للأرض النادرة أن تستمر كمواد MP (NYSE:MP) تضيف 3.3٪ إلى تحذير الصين من الانتقام؟"
           },
           {
-            "title": "Why MP Materials (NYSE:MP) Whipsawed on the NYSE Composite",
-            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSm9uMWZVQlphT2s0RUFJZFlpTjZaX0ZmZHZsdGtnRnlkb1g0cjRZcVlHVVN5S0pXMUl2TmdveFRhNTdPSktySTdUbXZKN09pb0VsakppQ1c1QlNoT2JVNzVwRVZUZTNwZHpXODQ3aDVlV1lMWUhuc2Zmd1RzUFRmc0dYYVg0WlFKUWJFaXZINHI?oc=5",
-            "provider": "kalkine.com",
-            "time_utc": "2026-12-28 14:30",
-            "title_ar": "لماذا تم إدراج MP Materials (NYSE:MP) في بورصة نيويورك المركبة"
+            "title": "What Keeps MP Materials (NYSE:MP) Heavily Traded Following an 18.4% Rare Earth Week?",
+            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOeFJXOFpMZGRMX1poOXpSLXhxT2w2M0o5cFVMekd1clV4Yk4zc1UxZ2xOLWFnTjNOQ1p3SmpkTXBoejdYbkRKdHlHbkR3cEZEbHo4Mi1lMnBldmV0b0NRSVdPNGhqRG1ES1ZrVmc0RWJKTEQ2c3l1c3ZwOHFkNm94aTc1UmJYZS1McU84NzdzQmxBeHJBdUhUb0lSZXlib1M0RkNUUUw2S0l3M2pzSkE?oc=5",
+            "provider": "kalkine.ca",
+            "time_utc": "2026-12-29 17:43",
+            "title_ar": "ما الذي يجعل مواد MP (NYSE:MP) متداولة بكثافة بعد أسبوع الأرض النادرة بنسبة 18.4%؟"
           }
         ],
         "news_src": "google",
-        "stars": 3,
+        "stars": 4,
         "reasons": [
           "vol5",
+          "above_high",
           "neglected"
         ]
       }
     ],
     "rsi2": [
       {
-        "symbol": "LFST",
+        "symbol": "PRVA",
         "sector": "Health Care",
-        "close": 14.52,
-        "change_pct": -2.22,
-        "rvol": 0.41,
-        "adr_pct": 4.51,
-        "rsi2": 9.8,
-        "tradingview": "https://www.tradingview.com/chart/?symbol=LFST",
-        "order": {
-          "type": "open",
-          "entry": 14.52,
-          "stop": 14.44,
-          "risk_pct": 0.55,
-          "target_2r": 14.68,
-          "shares_per_100": 1249
-        },
-        "rs_pct": 94,
-        "dist200_pct": 35.1,
-        "halal": "✅ متوافق مبدئياً (الديون 16.9%، النقد 7.8%) — أكّد الدخل المحرّم في Zoya",
-        "halal_status": "pass",
-        "debt_pct": 16.9,
-        "cash_pct": 7.8,
-        "earnings_date": "2027-02-25",
-        "earnings_in_days": 58,
-        "news": [],
-        "news_src": null,
-        "stars": 4,
-        "reasons": [
-          "rs80",
-          "no_crash",
-          "above200"
-        ]
-      },
-      {
-        "symbol": "ACM",
-        "sector": "Industrials",
-        "close": 80.49,
-        "change_pct": -1.01,
-        "rvol": 0.51,
+        "close": 26.18,
+        "change_pct": -0.38,
+        "rvol": 0.61,
         "adr_pct": 2.64,
-        "rsi2": 8.2,
-        "tradingview": "https://www.tradingview.com/chart/?symbol=ACM",
+        "rsi2": 8.3,
+        "tradingview": "https://www.tradingview.com/chart/?symbol=PRVA",
         "order": {
           "type": "open",
-          "entry": 80.49,
-          "stop": 80.08,
-          "risk_pct": 0.51,
-          "target_2r": 81.31,
-          "shares_per_100": 243
+          "entry": 26.18,
+          "stop": 25.95,
+          "risk_pct": 0.86,
+          "target_2r": 26.63,
+          "shares_per_100": 444
         },
-        "rs_pct": 78,
-        "dist200_pct": 11.3,
-        "halal": "✅ متوافق مبدئياً (الديون 27.3%، النقد 10.2%) — أكّد الدخل المحرّم في Zoya",
+        "rs_pct": 58,
+        "dist200_pct": 12.8,
+        "halal": "✅ متوافق مبدئياً (الديون 0.3%، النقد 16.0%) — أكّد الدخل المحرّم في Zoya",
         "halal_status": "pass",
-        "debt_pct": 27.3,
-        "cash_pct": 10.2,
-        "earnings_date": "2027-02-08",
-        "earnings_in_days": 41,
-        "news": [],
-        "news_src": null,
-        "stars": 3,
-        "reasons": [
-          "no_crash",
-          "above200"
-        ]
-      },
-      {
-        "symbol": "CELH",
-        "sector": "Consumer Staples",
-        "close": 33.05,
-        "change_pct": -3.87,
-        "rvol": 0.75,
-        "adr_pct": 6.0,
-        "rsi2": 9.5,
-        "tradingview": "https://www.tradingview.com/chart/?symbol=CELH",
-        "order": {
-          "type": "open",
-          "entry": 33.05,
-          "stop": 32.8,
-          "risk_pct": 0.76,
-          "target_2r": 33.55,
-          "shares_per_100": 400
-        },
-        "rs_pct": 72,
-        "dist200_pct": 5.7,
-        "halal": "✅ متوافق مبدئياً (الديون 6.2%، النقد 6.4%) — أكّد الدخل المحرّم في Zoya",
-        "halal_status": "pass",
-        "debt_pct": 6.2,
-        "cash_pct": 6.4,
+        "debt_pct": 0.3,
+        "cash_pct": 16.0,
         "earnings_date": "2027-02-25",
-        "earnings_in_days": 58,
+        "earnings_in_days": 57,
         "news": [
           {
-            "title": "Is Celsius Holdings (CELH) a Bargain After 3.9% Drop?",
-            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdjJXY3l4Y3g4dDNlcjl2Y2RybC1zb0hzN3dNVTJHNGozQkw5WW1wa2hORzRudlFlakFPaEUtb3B3clo5UVc4QnQ2cHNPRjZISDl5U255ZkVrVGh1Rng2b0lrMkxJWGhtb2xoNTFnNmRSU0R4MFYxNXUxSEZHRnJjZ0p2VkJOVnZYRDZuVjJKUlM?oc=5",
-            "provider": "GuruFocus",
-            "time_utc": "2026-12-28 22:30",
-            "title_ar": "هل تعتبر شركة سيلسيوس هولدنجز (CELH) صفقة رابحة بعد انخفاضها بنسبة 3.9٪؟"
+            "title": "Form 4 Privia Health Group Inc: Parth Mehrotra (Director, CEO) For: 23 December By Investing.com",
+            "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPdzZEOXlpS2xSVmJRMFpfWkdMckNmSXI3OFpMZDdKSmdvcWhoMHZuNkQteFkxRGhCUExJajl4VkpyVFpEZEg5bjBUUlVNeGo5dDZpQXctcTRaX2hmaTQyeDZKZDV6emxTYzYtdHJWRC1JQmx3U194YjJnVzIycWhUODVPcFRxdmVoTmxxbzJTZktsdzY1T2RSSnFaaWFnNnQwZGdNNF92YWxIamZiUE1ua0JiaGMwTFdxSThvaWItRlZtajh3S2Y2S3hqek5tb3VG?oc=5",
+            "provider": "Investing.com South Africa",
+            "time_utc": "2026-12-28 16:16",
+            "title_ar": "النموذج 4 Privia Health Group Inc: بارث مهروترا (المدير والرئيس التنفيذي) بتاريخ: 23 ديسمبر بواسطة Investing.com"
           },
           {
-            "title": "Celsius slips as investors weigh a cautious recovery outlook amid a softer market",
-            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOTk0OUpKQXF6Ml9CTUJPUkZ0RnBpN05ndU0yUXFkMWNvNDZkR1JQTnBVbWtHRmNfV0ZqaUVDSjAyQVFMOEYydVNJcWctb1BRRHlzVmhyVm90TTJBeGdSQTdaUXIybUVYX0ktZmY0eVlHd2loaFBEdUNkS2xEVGk0eGJzSGQwbUx5UUlSRmhoM0w5c01EWUFsVHZ5X3cwLWx6Vnp3SHJyc3p0Ri12NTUzcW9TVkY?oc=5",
-            "provider": "Quiver Quantitative",
-            "time_utc": "2026-12-28 21:20",
-            "title_ar": "تنخفض درجة مئوية حيث يفكر المستثمرون في توقعات انتعاش حذرة وسط سوق أكثر ليونة"
+            "title": "Privia Health CEO sells $302,994 in company stock",
+            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVlZXMjFwRVFmRUlNV3RTclF0ME16TjhMX3ViMEdTQjd1TDhsekUyMnBsT3k5S0Z6eUtCUmJRM3pLSkZpekRnNFFrMDBhczlDWE5CV3pIUDRVMW1RWHV5SEtfdmpKSzVJLWN6OGpYOG80ZWc5MDVOY3NlZmVKSnlRc0J2dDBUX2c4TjV2OF9DZGhBLVNmTzJUQ3ZERWltOGptZ0RIaGQzS01GUi1BRXFxd2tB?oc=5",
+            "provider": "Investing.com",
+            "time_utc": "2026-12-28 12:34",
+            "title_ar": "يبيع الرئيس التنفيذي لشركة Privia Health ما قيمته 302.994 دولارًا من أسهم الشركة"
           }
         ],
         "news_src": "google",
@@ -185,41 +119,118 @@
         "reasons": [
           "no_crash",
           "above200"
+        ]
+      },
+      {
+        "symbol": "LQDA",
+        "sector": "Health Care",
+        "close": 62.29,
+        "change_pct": -1.22,
+        "rvol": 0.8,
+        "adr_pct": 4.88,
+        "rsi2": 9.0,
+        "tradingview": "https://www.tradingview.com/chart/?symbol=LQDA",
+        "order": {
+          "type": "open",
+          "entry": 62.29,
+          "stop": 61.71,
+          "risk_pct": 0.93,
+          "target_2r": 63.45,
+          "shares_per_100": 172
+        },
+        "rs_pct": 22,
+        "dist200_pct": 6.8,
+        "halal": "✅ متوافق مبدئياً (الديون 6.7%، النقد 15.8%) — أكّد الدخل المحرّم في Zoya",
+        "halal_status": "pass",
+        "debt_pct": 6.7,
+        "cash_pct": 15.8,
+        "earnings_date": "2027-03-11",
+        "earnings_in_days": 71,
+        "news": [
+          {
+            "title": "Liquidia (LQDA) Falls 3.2%, GF Score 76/100",
+            "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNWpHQkxqcXhuWFVueTJabTBSX3VmRWtEOG5Fd1pNcFZycktPaEw4UGZkTHloenVuTGxZWjJzdGtMTk1GTmNFYUpQenJkX2NzU2NvaWxoc3hxWndrRWVTaElmM3dXaHQ2YWN5eVJNWm5xaFRLejBWT2lfc0VoeTVmWUdR?oc=5",
+            "provider": "GuruFocus",
+            "time_utc": "2026-12-28 22:52",
+            "title_ar": "Liquidia (LQDA) ينخفض ​​بنسبة 3.2%، ودرجة GF 76/100"
+          },
+          {
+            "title": "57,637 Shares in Liquidia Corporation $LQDA Bought by CANADA LIFE ASSURANCE Co",
+            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeERfWkJsbW5oZHVacDdGUGRJNGx1LUFaR0Vjc0RyZWRQNFcxUWllWkJnYzlycUhhenUyeUg0WndTYkdWX0pjMzI4TzVqaGdrMkFoNzdYWnM4TTVhazBUa2k3VDFTekstcllGY0VYUTdSZ0lQMVpjTkFLcG43LWswOXFKX1BEcHNZRXp4UHE1ZFlKV3c5SmRRWEh2ZUhDOW5jNkMxOWllTm90Wk5OMW9oRlkxMGs?oc=5",
+            "provider": "InsuranceNewsNet",
+            "time_utc": "2026-12-28 18:19",
+            "title_ar": "57,637 سهمًا في شركة Liquidia Corporation $LQDA اشترتها شركة CANADA LIFE ASSURANCE Co"
+          }
+        ],
+        "news_src": "google",
+        "stars": 3,
+        "reasons": [
+          "no_crash",
+          "above200"
+        ]
+      },
+      {
+        "symbol": "SOLS",
+        "sector": "Materials",
+        "close": 70.61,
+        "change_pct": -1.73,
+        "rvol": 0.44,
+        "adr_pct": 2.83,
+        "rsi2": 5.6,
+        "tradingview": "https://www.tradingview.com/chart/?symbol=SOLS",
+        "order": {
+          "type": "open",
+          "entry": 70.61,
+          "stop": 70.19,
+          "risk_pct": 0.59,
+          "target_2r": 71.45,
+          "shares_per_100": 238
+        },
+        "rs_pct": 23,
+        "dist200_pct": 1.9,
+        "halal": "✅ متوافق مبدئياً (الديون 23.6%، النقد 7.0%) — أكّد الدخل المحرّم في Zoya",
+        "halal_status": "pass",
+        "debt_pct": 23.6,
+        "cash_pct": 7.0,
+        "earnings_date": "2027-02-10",
+        "earnings_in_days": 42,
+        "news": [],
+        "news_src": null,
+        "stars": 2,
+        "reasons": [
+          "no_crash"
         ]
       }
     ],
     "pullback": [
       {
-        "symbol": "AVPT",
-        "sector": "Information Technology",
-        "close": 18.97,
-        "change_pct": -0.16,
-        "rvol": 0.59,
-        "adr_pct": 3.48,
-        "rsi2": 29.7,
-        "tradingview": "https://www.tradingview.com/chart/?symbol=AVPT",
-        "rs_pct": 98,
+        "symbol": "SN",
+        "sector": "Consumer Discretionary",
+        "close": 247.06,
+        "change_pct": -0.59,
+        "rvol": 0.9,
+        "adr_pct": 3.72,
+        "rsi2": 52.6,
+        "tradingview": "https://www.tradingview.com/chart/?symbol=SN",
+        "rs_pct": 97,
         "near_ma": "ema10",
-        "order": {
-          "type": "buy_stop",
-          "entry": 19.29,
-          "stop": 18.88,
-          "risk_pct": 2.13,
-          "target_2r": 20.11,
-          "shares_per_100": 243,
-          "limit": 19.58
-        },
-        "halal": "✅ متوافق مبدئياً (الديون 1.1%، النقد 15.1%) — أكّد الدخل المحرّم في Zoya",
+        "order": null,
+        "halal": "✅ متوافق مبدئياً (الديون 6.0%، النقد 3.2%) — أكّد الدخل المحرّم في Zoya",
         "halal_status": "pass",
-        "debt_pct": 1.1,
-        "cash_pct": 15.1,
-        "earnings_date": "2027-02-25",
-        "earnings_in_days": 58,
-        "news": [],
-        "news_src": null,
-        "news_err": [
-          "google: ParseError: not well-formed (invalid token): line 1, column 252"
+        "debt_pct": 6.0,
+        "cash_pct": 3.2,
+        "earnings_date": "2027-02-10",
+        "earnings_in_days": 42,
+        "news": [
+          {
+            "title": "Dear SharkNinja Stock Fans, Keep an Eye on This FDA Review",
+            "url": "https://finance.yahoo.com/healthcare/articles/dear-sharkninja-stock-fans-keep-162345667.html",
+            "provider": "Barchart",
+            "time_utc": "2026-12-28 16:23",
+            "title_ar": "أعزائي محبي أسهم SharkNinja، راقبوا مراجعة إدارة الغذاء والدواء هذه"
+          }
         ],
+        "news_src": "yahoo",
         "stars": 5,
         "reasons": [
           "rs95",
@@ -229,398 +240,378 @@
         ]
       },
       {
-        "symbol": "BOX",
-        "sector": "Information Technology",
-        "close": 45.08,
-        "change_pct": -2.02,
-        "rvol": 0.54,
-        "adr_pct": 3.65,
-        "rsi2": 11.5,
-        "tradingview": "https://www.tradingview.com/chart/?symbol=BOX",
-        "rs_pct": 98,
+        "symbol": "ANF",
+        "sector": "Consumer Discretionary",
+        "close": 189.46,
+        "change_pct": -1.85,
+        "rvol": 0.7,
+        "adr_pct": 4.26,
+        "rsi2": 51.3,
+        "tradingview": "https://www.tradingview.com/chart/?symbol=ANF",
+        "rs_pct": 100,
         "near_ma": "ema10",
-        "order": {
-          "type": "buy_stop",
-          "entry": 46.11,
-          "stop": 44.92,
-          "risk_pct": 2.59,
-          "target_2r": 48.5,
-          "shares_per_100": 83,
-          "limit": 46.8
-        },
-        "halal": "✅ متوافق مبدئياً (الديون 16.3%، النقد 11.3%) — أكّد الدخل المحرّم في Zoya",
+        "order": null,
+        "halal": "✅ متوافق مبدئياً (الديون 26.6%، النقد 15.5%) — أكّد الدخل المحرّم في Zoya",
         "halal_status": "pass",
-        "debt_pct": 16.3,
-        "cash_pct": 11.3,
-        "earnings_date": "2027-03-02",
+        "debt_pct": 26.6,
+        "cash_pct": 15.5,
+        "earnings_date": "2027-03-03",
         "earnings_in_days": 63,
         "news": [
           {
-            "title": "BOX (NYSE:BOX) COO Sells 5,293 Shares of Company Stock",
-            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWlhfWDR2YlpJNWQxRnhZeXpKWVN0NVV2eUNZanV5RXBhNndZUlZOcmVNRmZLVG5jd2IwSjlXMlhiOUlJVVhZamthNVJXUEYzM2Z0cTE3SDU3WnJKMU95WF9EeHRFOEFJWUNxT3Ryel9SRGc2ZE9pdkFha0JaSThiYzZvOXdqY3BsSVFYU0tOYUc1bnF2YUZnT3Fnekp6anNQZmRKMkhLbmY4djVDeDF5UkEzNA?oc=5",
-            "provider": "MarketBeat",
-            "time_utc": "2026-12-29 00:12",
-            "title_ar": "BOX (NYSE:BOX) يقوم COO ببيع 5,293 سهمًا من أسهم الشركة"
+            "title": "Abercrombie quietly revives a 2000s cult label at $550 with one catch",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/abercrombie-quietly-revives-2000s-cult-220300755.html",
+            "provider": "TheStreet",
+            "time_utc": "2026-12-29 22:03",
+            "title_ar": "تقوم شركة Abercrombie بإحياء علامة عبادة تعود إلى العقد الأول من القرن الحادي والعشرين بهدوء بسعر 550 دولارًا بصيدة واحدة"
+          },
+          {
+            "title": "Abercrombie & Fitch Company (ANF) Hit a 52 Week High, Can the Run Continue?",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/abercrombie-fitch-company-anf-hit-193541074.html",
+            "provider": "Zacks",
+            "time_utc": "2026-12-29 19:35",
+            "title_ar": "وصلت شركة Abercrombie & Fitch (ANF) إلى أعلى مستوى لها خلال 52 أسبوعًا، فهل يمكن أن يستمر الارتفاع؟"
           }
         ],
-        "news_src": "google",
-        "stars": 5,
+        "news_src": "yahoo",
+        "stars": 4,
         "reasons": [
           "rs95",
           "quiet",
-          "short_ma",
-          "tight"
-        ]
-      },
-      {
-        "symbol": "ABNB",
-        "sector": "Consumer Discretionary",
-        "close": 182.44,
-        "change_pct": -1.18,
-        "rvol": 0.4,
-        "adr_pct": 2.54,
-        "rsi2": 20.3,
-        "tradingview": "https://www.tradingview.com/chart/?symbol=ABNB",
-        "rs_pct": 85,
-        "near_ma": "ema10",
-        "order": {
-          "type": "buy_stop",
-          "entry": 184.04,
-          "stop": 180.33,
-          "risk_pct": 2.02,
-          "target_2r": 191.46,
-          "shares_per_100": 26,
-          "limit": 186.8
-        },
-        "halal": "⚠️ نشاط مشكوك (Travel Services) — الديون 4.2%، النقد 21.1% — تحقق في Zoya",
-        "halal_status": "doubtful",
-        "debt_pct": 4.2,
-        "cash_pct": 21.1,
-        "earnings_date": "2027-02-11",
-        "earnings_in_days": 44,
-        "news": [
-          {
-            "title": "Form 144 Airbnb For: 28 December",
-            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVGxlSDRFODZuY1IxbTFRdXZ5TTc1eldDcGloWWotUUJsNFpyOEU5cURoQl8xb2dBajlCb0YzallMRDFzbXh0aE5UaHBpYWxPMXRLckJVNlBXaXowMUNvNkhFSngtQlUxTnp4R2JpeUxlNlZVaVg5em5PTWs3dGpqU3JYZWJZR1BkSi11VjhtUVlBV181NTNF?oc=5",
-            "provider": "Investing.com India",
-            "time_utc": "2026-12-29 00:17",
-            "title_ar": "نموذج 144 Airbnb لـ: 28 ديسمبر"
-          },
-          {
-            "title": "Form 4 Airbnb Inc: Brian Chesky (Director, 10% Owner, CEO and Chairman) For: 22 December",
-            "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWUhUakdGb0tNbXd1aFJjTW5EZ05Dbkx0NEE4S0MzUHlKMXJlM1gyY1A3TV9nSWxKTjJwN3lsQ05EYU1zX29vUk1HVzRJQ01QdV8wTzZaUU5HeDRzZmJTTXpTNnZjU0NFSjNQZkQwZHNIT3ZPSEpfVnNFWWVKcDhiaXd2N0g2V052czhFSTYxQzY1R3lzTnVBYUJrQnJGR0tGZHdiblNjVi1JOGJObFBfVFoxQndlT3lNT1VEVFdxWUlITy1lT3FUaTlXZnBjQ1BBYmc3REE2TXZ3dw?oc=5",
-            "provider": "Investing.com Canada",
-            "time_utc": "2026-12-28 23:14",
-            "title_ar": "النموذج 4 من Airbnb Inc: بريان تشيسكي (المدير، مالك 10%، الرئيس التنفيذي ورئيس مجلس الإدارة) لـ: 22 ديسمبر"
-          }
-        ],
-        "news_src": "google",
-        "stars": 4,
-        "reasons": [
-          "quiet",
-          "short_ma",
-          "tight"
+          "short_ma"
         ]
       },
       {
         "symbol": "SONO",
         "sector": "Consumer Discretionary",
-        "close": 20.31,
-        "change_pct": 0.59,
-        "rvol": 1.09,
-        "adr_pct": 4.28,
-        "rsi2": 61.9,
+        "close": 20.05,
+        "change_pct": -1.28,
+        "rvol": 0.57,
+        "adr_pct": 4.21,
+        "rsi2": 27.5,
         "tradingview": "https://www.tradingview.com/chart/?symbol=SONO",
         "rs_pct": 96,
         "near_ma": "ema10",
         "order": {
           "type": "buy_stop",
-          "entry": 20.58,
+          "entry": 20.43,
           "stop": 19.85,
-          "risk_pct": 3.55,
-          "target_2r": 22.04,
-          "shares_per_100": 136,
-          "limit": 20.89
+          "risk_pct": 2.84,
+          "target_2r": 21.59,
+          "shares_per_100": 172,
+          "limit": 20.74
         },
         "halal": "✅ متوافق مبدئياً (الديون 3.3%، النقد 13.1%) — أكّد الدخل المحرّم في Zoya",
         "halal_status": "pass",
         "debt_pct": 3.3,
         "cash_pct": 13.1,
         "earnings_date": "2027-02-02",
-        "earnings_in_days": 35,
-        "news": [],
-        "news_src": null,
-        "stars": 3,
+        "earnings_in_days": 34,
+        "news": [
+          {
+            "title": "Syntiant (NASDAQ:SYTN) Puts Tiny Smart Microphones Into Sonos Headphones and Finds Its Voice",
+            "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxORGgzaHliUEpLaVkzYnd6V1VqWlhEa0tZQzNnYksyNnZvX0JudVNTWWc4Sm1HLWswRUJZZHZ5N0hHbWVxV0RpcHdkNVVlN1I3eTVsWXBGLTdndE52c2RVQjEwcUVab1dJVG9Bd0VfVlJKcFJFanVjcUJCemtDWjFwNXViZlFtRzYzbkQtbFpLZUhWc3Z4cWNLZkhaSHc1US1mVGV3WV90cHRSaDJBZGJkR0c0VkV1TWhCSWJjcnUyNkVHUDduTDJUM1hTQU0zWlJ6Z3FNNzVFR2FuY3NIV25SR1J3?oc=5",
+            "provider": "Kalkine Media",
+            "time_utc": "2026-12-30 00:00",
+            "title_ar": "شركة Syntiant (NASDAQ:SYTN) تضع ميكروفونات ذكية صغيرة في سماعات رأس Sonos وتجد صوتها"
+          },
+          {
+            "title": "Sonos: Memory Price Shock Continues (Rating Downgrade) (NASDAQ:SONO)",
+            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOGZiLVFEaWU4dmh0LWNLMmNkZjc2RHpSeVBKV3Nwb0VCc0tneWlQbmcycDBkNTNDUGdMRTBTQlY0a0E2aTJ4Uzh5cEk0QUFxdnFnNXY1dzhNUC00YjFEOHl4U2c1RGNYbXpPQlBUckNWSVQ3bE1Wc1dQcXpJM3FyRVdBWEdPRlFINm1MVkRn?oc=5",
+            "provider": "Seeking Alpha",
+            "time_utc": "2026-12-29 20:10",
+            "title_ar": "Sonos: تستمر صدمة أسعار الذاكرة (خفض التصنيف) (NASDAQ:SONO)"
+          }
+        ],
+        "news_src": "google",
+        "stars": 4,
         "reasons": [
           "rs95",
+          "quiet",
           "short_ma"
         ]
       },
       {
-        "symbol": "LFST",
+        "symbol": "WAY",
         "sector": "Health Care",
-        "close": 14.52,
-        "change_pct": -2.22,
-        "rvol": 0.41,
-        "adr_pct": 4.51,
-        "rsi2": 9.8,
-        "tradingview": "https://www.tradingview.com/chart/?symbol=LFST",
-        "rs_pct": 94,
+        "close": 27.99,
+        "change_pct": 0.5,
+        "rvol": 0.63,
+        "adr_pct": 3.23,
+        "rsi2": 53.1,
+        "tradingview": "https://www.tradingview.com/chart/?symbol=WAY",
+        "rs_pct": 92,
         "near_ma": "ema10",
         "order": {
           "type": "buy_stop",
-          "entry": 14.87,
-          "stop": 14.44,
-          "risk_pct": 2.89,
-          "target_2r": 15.73,
-          "shares_per_100": 232,
-          "limit": 15.09
+          "entry": 28.2,
+          "stop": 27.61,
+          "risk_pct": 2.07,
+          "target_2r": 29.37,
+          "shares_per_100": 170,
+          "limit": 28.62
         },
-        "halal": "✅ متوافق مبدئياً (الديون 16.9%، النقد 7.8%) — أكّد الدخل المحرّم في Zoya",
+        "halal": "✅ متوافق مبدئياً (الديون 25.4%، النقد 4.8%) — أكّد الدخل المحرّم في Zoya",
         "halal_status": "pass",
-        "debt_pct": 16.9,
-        "cash_pct": 7.8,
-        "earnings_date": "2027-02-25",
-        "earnings_in_days": 58,
-        "news": [],
-        "news_src": null,
-        "stars": 3,
+        "debt_pct": 25.4,
+        "cash_pct": 4.8,
+        "earnings_date": "2027-02-17",
+        "earnings_in_days": 49,
+        "news": [
+          {
+            "title": "Waystar to Present at 45th Annual J.P. Morgan Healthcare Conference",
+            "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdlZWb2JlN25YcVJzNkpfV1p0eEM1WHMwYnAxd012RzVCZEZvOS1ZSjN4YzYxczAtdlBRX3pTOUdvMU8wN3lxWXVFMnh0SXRIdHczeWlMQllIaDZHaXZsdGJpTGNpTXVVRWp0TFU2TjdDamh5Vm9zbHp0MUIzUEs0ME9GZkZuMUlVRnU5aHc4d0o1S19BdWJyeFZUemtLZlFuZXY3dkJDQXpyeXVrUDNDWmNPR2FGMUJQYXVfRHZR?oc=5",
+            "provider": "PR Newswire",
+            "time_utc": "2026-12-28 21:15",
+            "title_ar": "Waystar ستقدم عرضًا في مؤتمر جي بي مورجان السنوي الخامس والأربعين للرعاية الصحية"
+          },
+          {
+            "title": "Waystar Holding Corp. (T8Z.F) Cash Flow - Yahoo Finance - Yahoo Finance",
+            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5VUEl6eGJOZlhkUUI3am1UUlV1SkJhckFhUlRoQjdhaV90ZkpRNW9naWZLc2I5Sm5sVWhhSHduemR3bTVLbmEyQ0wtaEh0bV9vNlpqcWlJcGQweHJwUU0tTw?oc=5",
+            "provider": "Yahoo! Finance Canada",
+            "time_utc": "2026-12-28 16:43",
+            "title_ar": "Waystar Holding Corp. (T8Z.F) التدفق النقدي - Yahoo Finance - Yahoo Finance"
+          }
+        ],
+        "news_src": "google",
+        "stars": 4,
         "reasons": [
           "quiet",
-          "short_ma"
+          "short_ma",
+          "tight"
+        ]
+      },
+      {
+        "symbol": "META",
+        "sector": "Communication Services",
+        "close": 722.07,
+        "change_pct": -0.97,
+        "rvol": 0.43,
+        "adr_pct": 2.88,
+        "rsi2": 21.2,
+        "tradingview": "https://www.tradingview.com/chart/?symbol=META",
+        "rs_pct": 88,
+        "near_ma": "ema10",
+        "order": {
+          "type": "buy_stop",
+          "entry": 728.45,
+          "stop": 719.61,
+          "risk_pct": 1.21,
+          "target_2r": 746.13,
+          "shares_per_100": 11,
+          "limit": 739.38
+        },
+        "halal": "✅ متوافق مبدئياً (الديون 8.6%، النقد 6.2%) — أكّد الدخل المحرّم في Zoya",
+        "halal_status": "pass",
+        "debt_pct": 8.6,
+        "cash_pct": 6.2,
+        "earnings_date": "2027-01-27",
+        "earnings_in_days": 28,
+        "news": [
+          {
+            "title": "Meta Platforms (META) Registers a Bigger Fall Than the Market: Important Facts to Note",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/meta-platforms-meta-registers-bigger-214504524.html",
+            "provider": "Zacks",
+            "time_utc": "2026-12-29 21:45",
+            "title_ar": "تسجل المنصات التعريفية (META) انخفاضًا أكبر من السوق: حقائق مهمة يجب ملاحظتها"
+          }
+        ],
+        "news_src": "yahoo",
+        "stars": 4,
+        "reasons": [
+          "quiet",
+          "short_ma",
+          "tight"
         ]
       }
     ]
   },
   "orders": [
     {
-      "symbol": "AVPT",
-      "sector": "Information Technology",
-      "close": 18.97,
-      "change_pct": -0.16,
-      "rvol": 0.59,
-      "adr_pct": 3.48,
-      "rsi2": 29.7,
-      "tradingview": "https://www.tradingview.com/chart/?symbol=AVPT",
-      "rs_pct": 98,
-      "near_ma": "ema10",
-      "order": {
-        "type": "buy_stop",
-        "entry": 19.29,
-        "stop": 18.88,
-        "risk_pct": 2.13,
-        "target_2r": 20.11,
-        "shares_per_100": 243,
-        "limit": 19.58
-      },
-      "halal": "✅ متوافق مبدئياً (الديون 1.1%، النقد 15.1%) — أكّد الدخل المحرّم في Zoya",
-      "halal_status": "pass",
-      "debt_pct": 1.1,
-      "cash_pct": 15.1,
-      "earnings_date": "2027-02-25",
-      "earnings_in_days": 58,
-      "news": [],
-      "news_src": null,
-      "news_err": [
-        "google: ParseError: not well-formed (invalid token): line 1, column 252"
-      ],
-      "stars": 5,
-      "reasons": [
-        "rs95",
-        "quiet",
-        "short_ma",
-        "tight"
-      ],
-      "pattern": "pullback"
-    },
-    {
-      "symbol": "BOX",
-      "sector": "Information Technology",
-      "close": 45.08,
-      "change_pct": -2.02,
-      "rvol": 0.54,
-      "adr_pct": 3.65,
-      "rsi2": 11.5,
-      "tradingview": "https://www.tradingview.com/chart/?symbol=BOX",
-      "rs_pct": 98,
-      "near_ma": "ema10",
-      "order": {
-        "type": "buy_stop",
-        "entry": 46.11,
-        "stop": 44.92,
-        "risk_pct": 2.59,
-        "target_2r": 48.5,
-        "shares_per_100": 83,
-        "limit": 46.8
-      },
-      "halal": "✅ متوافق مبدئياً (الديون 16.3%، النقد 11.3%) — أكّد الدخل المحرّم في Zoya",
-      "halal_status": "pass",
-      "debt_pct": 16.3,
-      "cash_pct": 11.3,
-      "earnings_date": "2027-03-02",
-      "earnings_in_days": 63,
-      "news": [
-        {
-          "title": "BOX (NYSE:BOX) COO Sells 5,293 Shares of Company Stock",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWlhfWDR2YlpJNWQxRnhZeXpKWVN0NVV2eUNZanV5RXBhNndZUlZOcmVNRmZLVG5jd2IwSjlXMlhiOUlJVVhZamthNVJXUEYzM2Z0cTE3SDU3WnJKMU95WF9EeHRFOEFJWUNxT3Ryel9SRGc2ZE9pdkFha0JaSThiYzZvOXdqY3BsSVFYU0tOYUc1bnF2YUZnT3Fnekp6anNQZmRKMkhLbmY4djVDeDF5UkEzNA?oc=5",
-          "provider": "MarketBeat",
-          "time_utc": "2026-12-29 00:12",
-          "title_ar": "BOX (NYSE:BOX) يقوم COO ببيع 5,293 سهمًا من أسهم الشركة"
-        }
-      ],
-      "news_src": "google",
-      "stars": 5,
-      "reasons": [
-        "rs95",
-        "quiet",
-        "short_ma",
-        "tight"
-      ],
-      "pattern": "pullback"
-    },
-    {
       "symbol": "SONO",
       "sector": "Consumer Discretionary",
-      "close": 20.31,
-      "change_pct": 0.59,
-      "rvol": 1.09,
-      "adr_pct": 4.28,
-      "rsi2": 61.9,
+      "close": 20.05,
+      "change_pct": -1.28,
+      "rvol": 0.57,
+      "adr_pct": 4.21,
+      "rsi2": 27.5,
       "tradingview": "https://www.tradingview.com/chart/?symbol=SONO",
       "rs_pct": 96,
       "near_ma": "ema10",
       "order": {
         "type": "buy_stop",
-        "entry": 20.58,
+        "entry": 20.43,
         "stop": 19.85,
-        "risk_pct": 3.55,
-        "target_2r": 22.04,
-        "shares_per_100": 136,
-        "limit": 20.89
+        "risk_pct": 2.84,
+        "target_2r": 21.59,
+        "shares_per_100": 172,
+        "limit": 20.74
       },
       "halal": "✅ متوافق مبدئياً (الديون 3.3%، النقد 13.1%) — أكّد الدخل المحرّم في Zoya",
       "halal_status": "pass",
       "debt_pct": 3.3,
       "cash_pct": 13.1,
       "earnings_date": "2027-02-02",
-      "earnings_in_days": 35,
-      "news": [],
-      "news_src": null,
-      "stars": 3,
+      "earnings_in_days": 34,
+      "news": [
+        {
+          "title": "Syntiant (NASDAQ:SYTN) Puts Tiny Smart Microphones Into Sonos Headphones and Finds Its Voice",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxORGgzaHliUEpLaVkzYnd6V1VqWlhEa0tZQzNnYksyNnZvX0JudVNTWWc4Sm1HLWswRUJZZHZ5N0hHbWVxV0RpcHdkNVVlN1I3eTVsWXBGLTdndE52c2RVQjEwcUVab1dJVG9Bd0VfVlJKcFJFanVjcUJCemtDWjFwNXViZlFtRzYzbkQtbFpLZUhWc3Z4cWNLZkhaSHc1US1mVGV3WV90cHRSaDJBZGJkR0c0VkV1TWhCSWJjcnUyNkVHUDduTDJUM1hTQU0zWlJ6Z3FNNzVFR2FuY3NIV25SR1J3?oc=5",
+          "provider": "Kalkine Media",
+          "time_utc": "2026-12-30 00:00",
+          "title_ar": "شركة Syntiant (NASDAQ:SYTN) تضع ميكروفونات ذكية صغيرة في سماعات رأس Sonos وتجد صوتها"
+        },
+        {
+          "title": "Sonos: Memory Price Shock Continues (Rating Downgrade) (NASDAQ:SONO)",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOGZiLVFEaWU4dmh0LWNLMmNkZjc2RHpSeVBKV3Nwb0VCc0tneWlQbmcycDBkNTNDUGdMRTBTQlY0a0E2aTJ4Uzh5cEk0QUFxdnFnNXY1dzhNUC00YjFEOHl4U2c1RGNYbXpPQlBUckNWSVQ3bE1Wc1dQcXpJM3FyRVdBWEdPRlFINm1MVkRn?oc=5",
+          "provider": "Seeking Alpha",
+          "time_utc": "2026-12-29 20:10",
+          "title_ar": "Sonos: تستمر صدمة أسعار الذاكرة (خفض التصنيف) (NASDAQ:SONO)"
+        }
+      ],
+      "news_src": "google",
+      "stars": 4,
       "reasons": [
         "rs95",
+        "quiet",
         "short_ma"
       ],
       "pattern": "pullback"
     },
     {
-      "symbol": "LFST",
+      "symbol": "WAY",
       "sector": "Health Care",
-      "close": 14.52,
-      "change_pct": -2.22,
-      "rvol": 0.41,
-      "adr_pct": 4.51,
-      "rsi2": 9.8,
-      "tradingview": "https://www.tradingview.com/chart/?symbol=LFST",
+      "close": 27.99,
+      "change_pct": 0.5,
+      "rvol": 0.63,
+      "adr_pct": 3.23,
+      "rsi2": 53.1,
+      "tradingview": "https://www.tradingview.com/chart/?symbol=WAY",
+      "rs_pct": 92,
+      "near_ma": "ema10",
       "order": {
-        "type": "open",
-        "entry": 14.52,
-        "stop": 14.44,
-        "risk_pct": 0.55,
-        "target_2r": 14.68,
-        "shares_per_100": 1249
+        "type": "buy_stop",
+        "entry": 28.2,
+        "stop": 27.61,
+        "risk_pct": 2.07,
+        "target_2r": 29.37,
+        "shares_per_100": 170,
+        "limit": 28.62
       },
-      "rs_pct": 94,
-      "dist200_pct": 35.1,
-      "halal": "✅ متوافق مبدئياً (الديون 16.9%، النقد 7.8%) — أكّد الدخل المحرّم في Zoya",
+      "halal": "✅ متوافق مبدئياً (الديون 25.4%، النقد 4.8%) — أكّد الدخل المحرّم في Zoya",
       "halal_status": "pass",
-      "debt_pct": 16.9,
-      "cash_pct": 7.8,
-      "earnings_date": "2027-02-25",
-      "earnings_in_days": 58,
-      "news": [],
-      "news_src": null,
-      "stars": 4,
-      "reasons": [
-        "rs80",
-        "no_crash",
-        "above200"
-      ],
-      "pattern": "rsi2"
-    },
-    {
-      "symbol": "ACM",
-      "sector": "Industrials",
-      "close": 80.49,
-      "change_pct": -1.01,
-      "rvol": 0.51,
-      "adr_pct": 2.64,
-      "rsi2": 8.2,
-      "tradingview": "https://www.tradingview.com/chart/?symbol=ACM",
-      "order": {
-        "type": "open",
-        "entry": 80.49,
-        "stop": 80.08,
-        "risk_pct": 0.51,
-        "target_2r": 81.31,
-        "shares_per_100": 243
-      },
-      "rs_pct": 78,
-      "dist200_pct": 11.3,
-      "halal": "✅ متوافق مبدئياً (الديون 27.3%، النقد 10.2%) — أكّد الدخل المحرّم في Zoya",
-      "halal_status": "pass",
-      "debt_pct": 27.3,
-      "cash_pct": 10.2,
-      "earnings_date": "2027-02-08",
-      "earnings_in_days": 41,
-      "news": [],
-      "news_src": null,
-      "stars": 3,
-      "reasons": [
-        "no_crash",
-        "above200"
-      ],
-      "pattern": "rsi2"
-    },
-    {
-      "symbol": "CELH",
-      "sector": "Consumer Staples",
-      "close": 33.05,
-      "change_pct": -3.87,
-      "rvol": 0.75,
-      "adr_pct": 6.0,
-      "rsi2": 9.5,
-      "tradingview": "https://www.tradingview.com/chart/?symbol=CELH",
-      "order": {
-        "type": "open",
-        "entry": 33.05,
-        "stop": 32.8,
-        "risk_pct": 0.76,
-        "target_2r": 33.55,
-        "shares_per_100": 400
-      },
-      "rs_pct": 72,
-      "dist200_pct": 5.7,
-      "halal": "✅ متوافق مبدئياً (الديون 6.2%، النقد 6.4%) — أكّد الدخل المحرّم في Zoya",
-      "halal_status": "pass",
-      "debt_pct": 6.2,
-      "cash_pct": 6.4,
-      "earnings_date": "2027-02-25",
-      "earnings_in_days": 58,
+      "debt_pct": 25.4,
+      "cash_pct": 4.8,
+      "earnings_date": "2027-02-17",
+      "earnings_in_days": 49,
       "news": [
         {
-          "title": "Is Celsius Holdings (CELH) a Bargain After 3.9% Drop?",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdjJXY3l4Y3g4dDNlcjl2Y2RybC1zb0hzN3dNVTJHNGozQkw5WW1wa2hORzRudlFlakFPaEUtb3B3clo5UVc4QnQ2cHNPRjZISDl5U255ZkVrVGh1Rng2b0lrMkxJWGhtb2xoNTFnNmRSU0R4MFYxNXUxSEZHRnJjZ0p2VkJOVnZYRDZuVjJKUlM?oc=5",
-          "provider": "GuruFocus",
-          "time_utc": "2026-12-28 22:30",
-          "title_ar": "هل تعتبر شركة سيلسيوس هولدنجز (CELH) صفقة رابحة بعد انخفاضها بنسبة 3.9٪؟"
+          "title": "Waystar to Present at 45th Annual J.P. Morgan Healthcare Conference",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdlZWb2JlN25YcVJzNkpfV1p0eEM1WHMwYnAxd012RzVCZEZvOS1ZSjN4YzYxczAtdlBRX3pTOUdvMU8wN3lxWXVFMnh0SXRIdHczeWlMQllIaDZHaXZsdGJpTGNpTXVVRWp0TFU2TjdDamh5Vm9zbHp0MUIzUEs0ME9GZkZuMUlVRnU5aHc4d0o1S19BdWJyeFZUemtLZlFuZXY3dkJDQXpyeXVrUDNDWmNPR2FGMUJQYXVfRHZR?oc=5",
+          "provider": "PR Newswire",
+          "time_utc": "2026-12-28 21:15",
+          "title_ar": "Waystar ستقدم عرضًا في مؤتمر جي بي مورجان السنوي الخامس والأربعين للرعاية الصحية"
         },
         {
-          "title": "Celsius slips as investors weigh a cautious recovery outlook amid a softer market",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOTk0OUpKQXF6Ml9CTUJPUkZ0RnBpN05ndU0yUXFkMWNvNDZkR1JQTnBVbWtHRmNfV0ZqaUVDSjAyQVFMOEYydVNJcWctb1BRRHlzVmhyVm90TTJBeGdSQTdaUXIybUVYX0ktZmY0eVlHd2loaFBEdUNkS2xEVGk0eGJzSGQwbUx5UUlSRmhoM0w5c01EWUFsVHZ5X3cwLWx6Vnp3SHJyc3p0Ri12NTUzcW9TVkY?oc=5",
-          "provider": "Quiver Quantitative",
-          "time_utc": "2026-12-28 21:20",
-          "title_ar": "تنخفض درجة مئوية حيث يفكر المستثمرون في توقعات انتعاش حذرة وسط سوق أكثر ليونة"
+          "title": "Waystar Holding Corp. (T8Z.F) Cash Flow - Yahoo Finance - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5VUEl6eGJOZlhkUUI3am1UUlV1SkJhckFhUlRoQjdhaV90ZkpRNW9naWZLc2I5Sm5sVWhhSHduemR3bTVLbmEyQ0wtaEh0bV9vNlpqcWlJcGQweHJwUU0tTw?oc=5",
+          "provider": "Yahoo! Finance Canada",
+          "time_utc": "2026-12-28 16:43",
+          "title_ar": "Waystar Holding Corp. (T8Z.F) التدفق النقدي - Yahoo Finance - Yahoo Finance"
+        }
+      ],
+      "news_src": "google",
+      "stars": 4,
+      "reasons": [
+        "quiet",
+        "short_ma",
+        "tight"
+      ],
+      "pattern": "pullback"
+    },
+    {
+      "symbol": "META",
+      "sector": "Communication Services",
+      "close": 722.07,
+      "change_pct": -0.97,
+      "rvol": 0.43,
+      "adr_pct": 2.88,
+      "rsi2": 21.2,
+      "tradingview": "https://www.tradingview.com/chart/?symbol=META",
+      "rs_pct": 88,
+      "near_ma": "ema10",
+      "order": {
+        "type": "buy_stop",
+        "entry": 728.45,
+        "stop": 719.61,
+        "risk_pct": 1.21,
+        "target_2r": 746.13,
+        "shares_per_100": 11,
+        "limit": 739.38
+      },
+      "halal": "✅ متوافق مبدئياً (الديون 8.6%، النقد 6.2%) — أكّد الدخل المحرّم في Zoya",
+      "halal_status": "pass",
+      "debt_pct": 8.6,
+      "cash_pct": 6.2,
+      "earnings_date": "2027-01-27",
+      "earnings_in_days": 28,
+      "news": [
+        {
+          "title": "Meta Platforms (META) Registers a Bigger Fall Than the Market: Important Facts to Note",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/meta-platforms-meta-registers-bigger-214504524.html",
+          "provider": "Zacks",
+          "time_utc": "2026-12-29 21:45",
+          "title_ar": "تسجل المنصات التعريفية (META) انخفاضًا أكبر من السوق: حقائق مهمة يجب ملاحظتها"
+        }
+      ],
+      "news_src": "yahoo",
+      "stars": 4,
+      "reasons": [
+        "quiet",
+        "short_ma",
+        "tight"
+      ],
+      "pattern": "pullback"
+    },
+    {
+      "symbol": "PRVA",
+      "sector": "Health Care",
+      "close": 26.18,
+      "change_pct": -0.38,
+      "rvol": 0.61,
+      "adr_pct": 2.64,
+      "rsi2": 8.3,
+      "tradingview": "https://www.tradingview.com/chart/?symbol=PRVA",
+      "order": {
+        "type": "open",
+        "entry": 26.18,
+        "stop": 25.95,
+        "risk_pct": 0.86,
+        "target_2r": 26.63,
+        "shares_per_100": 444
+      },
+      "rs_pct": 58,
+      "dist200_pct": 12.8,
+      "halal": "✅ متوافق مبدئياً (الديون 0.3%، النقد 16.0%) — أكّد الدخل المحرّم في Zoya",
+      "halal_status": "pass",
+      "debt_pct": 0.3,
+      "cash_pct": 16.0,
+      "earnings_date": "2027-02-25",
+      "earnings_in_days": 57,
+      "news": [
+        {
+          "title": "Form 4 Privia Health Group Inc: Parth Mehrotra (Director, CEO) For: 23 December By Investing.com",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPdzZEOXlpS2xSVmJRMFpfWkdMckNmSXI3OFpMZDdKSmdvcWhoMHZuNkQteFkxRGhCUExJajl4VkpyVFpEZEg5bjBUUlVNeGo5dDZpQXctcTRaX2hmaTQyeDZKZDV6emxTYzYtdHJWRC1JQmx3U194YjJnVzIycWhUODVPcFRxdmVoTmxxbzJTZktsdzY1T2RSSnFaaWFnNnQwZGdNNF92YWxIamZiUE1ua0JiaGMwTFdxSThvaWItRlZtajh3S2Y2S3hqek5tb3VG?oc=5",
+          "provider": "Investing.com South Africa",
+          "time_utc": "2026-12-28 16:16",
+          "title_ar": "النموذج 4 Privia Health Group Inc: بارث مهروترا (المدير والرئيس التنفيذي) بتاريخ: 23 ديسمبر بواسطة Investing.com"
+        },
+        {
+          "title": "Privia Health CEO sells $302,994 in company stock",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVlZXMjFwRVFmRUlNV3RTclF0ME16TjhMX3ViMEdTQjd1TDhsekUyMnBsT3k5S0Z6eUtCUmJRM3pLSkZpekRnNFFrMDBhczlDWE5CV3pIUDRVMW1RWHV5SEtfdmpKSzVJLWN6OGpYOG80ZWc5MDVOY3NlZmVKSnlRc0J2dDBUX2c4TjV2OF9DZGhBLVNmTzJUQ3ZERWltOGptZ0RIaGQzS01GUi1BRXFxd2tB?oc=5",
+          "provider": "Investing.com",
+          "time_utc": "2026-12-28 12:34",
+          "title_ar": "يبيع الرئيس التنفيذي لشركة Privia Health ما قيمته 302.994 دولارًا من أسهم الشركة"
         }
       ],
       "news_src": "google",
@@ -628,6 +619,88 @@
       "reasons": [
         "no_crash",
         "above200"
+      ],
+      "pattern": "rsi2"
+    },
+    {
+      "symbol": "LQDA",
+      "sector": "Health Care",
+      "close": 62.29,
+      "change_pct": -1.22,
+      "rvol": 0.8,
+      "adr_pct": 4.88,
+      "rsi2": 9.0,
+      "tradingview": "https://www.tradingview.com/chart/?symbol=LQDA",
+      "order": {
+        "type": "open",
+        "entry": 62.29,
+        "stop": 61.71,
+        "risk_pct": 0.93,
+        "target_2r": 63.45,
+        "shares_per_100": 172
+      },
+      "rs_pct": 22,
+      "dist200_pct": 6.8,
+      "halal": "✅ متوافق مبدئياً (الديون 6.7%، النقد 15.8%) — أكّد الدخل المحرّم في Zoya",
+      "halal_status": "pass",
+      "debt_pct": 6.7,
+      "cash_pct": 15.8,
+      "earnings_date": "2027-03-11",
+      "earnings_in_days": 71,
+      "news": [
+        {
+          "title": "Liquidia (LQDA) Falls 3.2%, GF Score 76/100",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNWpHQkxqcXhuWFVueTJabTBSX3VmRWtEOG5Fd1pNcFZycktPaEw4UGZkTHloenVuTGxZWjJzdGtMTk1GTmNFYUpQenJkX2NzU2NvaWxoc3hxWndrRWVTaElmM3dXaHQ2YWN5eVJNWm5xaFRLejBWT2lfc0VoeTVmWUdR?oc=5",
+          "provider": "GuruFocus",
+          "time_utc": "2026-12-28 22:52",
+          "title_ar": "Liquidia (LQDA) ينخفض ​​بنسبة 3.2%، ودرجة GF 76/100"
+        },
+        {
+          "title": "57,637 Shares in Liquidia Corporation $LQDA Bought by CANADA LIFE ASSURANCE Co",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeERfWkJsbW5oZHVacDdGUGRJNGx1LUFaR0Vjc0RyZWRQNFcxUWllWkJnYzlycUhhenUyeUg0WndTYkdWX0pjMzI4TzVqaGdrMkFoNzdYWnM4TTVhazBUa2k3VDFTekstcllGY0VYUTdSZ0lQMVpjTkFLcG43LWswOXFKX1BEcHNZRXp4UHE1ZFlKV3c5SmRRWEh2ZUhDOW5jNkMxOWllTm90Wk5OMW9oRlkxMGs?oc=5",
+          "provider": "InsuranceNewsNet",
+          "time_utc": "2026-12-28 18:19",
+          "title_ar": "57,637 سهمًا في شركة Liquidia Corporation $LQDA اشترتها شركة CANADA LIFE ASSURANCE Co"
+        }
+      ],
+      "news_src": "google",
+      "stars": 3,
+      "reasons": [
+        "no_crash",
+        "above200"
+      ],
+      "pattern": "rsi2"
+    },
+    {
+      "symbol": "SOLS",
+      "sector": "Materials",
+      "close": 70.61,
+      "change_pct": -1.73,
+      "rvol": 0.44,
+      "adr_pct": 2.83,
+      "rsi2": 5.6,
+      "tradingview": "https://www.tradingview.com/chart/?symbol=SOLS",
+      "order": {
+        "type": "open",
+        "entry": 70.61,
+        "stop": 70.19,
+        "risk_pct": 0.59,
+        "target_2r": 71.45,
+        "shares_per_100": 238
+      },
+      "rs_pct": 23,
+      "dist200_pct": 1.9,
+      "halal": "✅ متوافق مبدئياً (الديون 23.6%، النقد 7.0%) — أكّد الدخل المحرّم في Zoya",
+      "halal_status": "pass",
+      "debt_pct": 23.6,
+      "cash_pct": 7.0,
+      "earnings_date": "2027-02-10",
+      "earnings_in_days": 42,
+      "news": [],
+      "news_src": null,
+      "stars": 2,
+      "reasons": [
+        "no_crash"
       ],
       "pattern": "rsi2"
     }
@@ -637,39 +710,32 @@
     {
       "symbol": "P",
       "sector": "Information Technology",
-      "close": 137.76,
-      "change_pct": -2.08,
-      "rvol": 0.44,
-      "adr_pct": 4.78,
-      "rsi2": 40.3,
+      "close": 135.64,
+      "change_pct": -1.54,
+      "rvol": 0.47,
+      "adr_pct": 4.73,
+      "rsi2": 21.9,
       "tradingview": "https://www.tradingview.com/chart/?symbol=P",
       "near_ma": "ema10",
-      "ma_level": 130.73,
-      "dist_ma_pct": 3.6,
-      "rs_pct": 99,
+      "ma_level": 131.62,
+      "dist_ma_pct": 2.8,
+      "rs_pct": 98,
       "halal": "✅ متوافق مبدئياً (الديون 1.1%، النقد 4.9%) — أكّد الدخل المحرّم في Zoya",
       "halal_status": "pass",
       "debt_pct": 1.1,
       "cash_pct": 4.9,
       "earnings_date": "2027-02-24",
-      "earnings_in_days": 57,
+      "earnings_in_days": 56,
       "news": [
         {
-          "title": "AI Stock Leader Everpure Poised To Hit Buy Point After 67% Rebound In One Month",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBfYVR2ZFRyRVZCWmpQamVsME0tLU9qZDF2a0o5ZnRFQ0JORWU5UXlmRnhsc2h2SjQ2SnI2M2JRY255b0JDQ2k4LTNEU2d4YVAzYWx0eXYyUXQ1U2pta2t4RzhZSllPaTFtcWlremxuZm9JYnZDUVp4akJBOGdzLWc?oc=5",
-          "provider": "Investor's Business Daily",
-          "time_utc": "2026-12-28 18:02",
-          "title_ar": "شركة AI Stock Leader Everpure تستعد للوصول إلى نقطة الشراء بعد انتعاش بنسبة 67٪ في شهر واحد"
-        },
-        {
-          "title": "Everpure: Seems To Be Priced To Perfection (P)",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTTA4ZkMteExBNFBLRGthNHhJcDBuWmxhSW16U0V5WGEyMUV5SURrVzFLbXlOMThyYTJ5dWhRSXp5YU91TFVIVVFDVFBkUWtRVHFBeWh4VGsyS2dMS3k1NDFrZ2FSS1Y0LXFCSS1WRGdQYWNMekxfeG9iNkdqcTAxbEdSdncwMU14cHc?oc=5",
-          "provider": "Seeking Alpha",
-          "time_utc": "2026-12-28 15:15",
-          "title_ar": "Everpure: يبدو أن سعره يصل إلى الكمال (ع)"
+          "title": "Everpure vs. NetApp: Which Data Storage Stock is the Better Buy?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/everpure-vs-netapp-data-storage-145300981.html",
+          "provider": "Zacks",
+          "time_utc": "2026-12-29 14:53",
+          "title_ar": "Everpure مقابل NetApp: ما هو مخزون تخزين البيانات الأفضل للشراء؟"
         }
       ],
-      "news_src": "google",
+      "news_src": "yahoo",
       "stars": 4,
       "reasons": [
         "rs95",
@@ -678,64 +744,77 @@
       ]
     },
     {
-      "symbol": "NTAP",
-      "sector": "Information Technology",
-      "close": 200.73,
-      "change_pct": -2.64,
-      "rvol": 0.48,
-      "adr_pct": 4.52,
-      "rsi2": 36.1,
-      "tradingview": "https://www.tradingview.com/chart/?symbol=NTAP",
-      "near_ma": "ema10",
-      "ma_level": 193.78,
-      "dist_ma_pct": 2.9,
-      "rs_pct": 89,
-      "halal": "✅ متوافق مبدئياً (الديون 10.4%، النقد 14.0%) — أكّد الدخل المحرّم في Zoya",
-      "halal_status": "pass",
-      "debt_pct": 10.4,
-      "cash_pct": 14.0,
-      "earnings_date": "2027-03-04",
-      "earnings_in_days": 65,
-      "news": [
-        {
-          "title": "NetApp Inc. stock underperforms Monday when compared to competitors",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQQ2VCd1ViUndJZWxpTUs0d1NqTm1JYkQ0R2F5d3VoVEk0Z011bGplT1VKUHNxdVowMTBBV2kxd0xWVWwyRnV3M0UyU1RGaU1fNTJxUmMyT2JJbWpxNjdUak1wQi0yLXI3dXNiRTNKMWZ0VlNua19ZcTNOQ3RtNkFWck5XN0FTVWtoVlZBaHJTOEZ6ZGh6OFhvTi1neFQzU1JLaDNpMVZMa3llUW13RGM3NFNJYmZxVWd5RDZndHR0U2h0MHZJ?oc=5",
-          "provider": "MarketWatch",
-          "time_utc": "2026-12-28 21:30",
-          "title_ar": "كان أداء سهم NetApp Inc. ضعيفًا يوم الاثنين مقارنة بالمنافسين"
-        }
-      ],
-      "news_src": "google",
-      "stars": 3,
-      "reasons": [
-        "quiet",
-        "short_ma"
-      ]
-    },
-    {
       "symbol": "ALKS",
       "sector": "Health Care",
-      "close": 66.84,
-      "change_pct": -0.16,
-      "rvol": 0.44,
-      "adr_pct": 4.04,
-      "rsi2": 61.1,
+      "close": 66.76,
+      "change_pct": -0.12,
+      "rvol": 0.56,
+      "adr_pct": 3.99,
+      "rsi2": 53.7,
       "tradingview": "https://www.tradingview.com/chart/?symbol=ALKS",
       "near_ma": "ema10",
-      "ma_level": 64.02,
-      "dist_ma_pct": 3.6,
+      "ma_level": 64.52,
+      "dist_ma_pct": 2.3,
       "rs_pct": 87,
       "halal": "✅ متوافق مبدئياً (الديون 28.7%، النقد 13.8%) — أكّد الدخل المحرّم في Zoya",
       "halal_status": "pass",
       "debt_pct": 28.7,
       "cash_pct": 13.8,
       "earnings_date": "2027-02-24",
-      "earnings_in_days": 57,
-      "news": [],
-      "news_src": null,
-      "news_err": [
-        "google: ParseError: not well-formed (invalid token): line 1, column 252"
+      "earnings_in_days": 56,
+      "news": [
+        {
+          "title": "Alkermes to Present at the 45th Annual J.P. Morgan Healthcare Conference",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPR2ZlLXZJVDJsSmtwNVNPYy11TElad2U5N1c5SDNhdXNuOW5Ec2FORkxMNmtaUzEzWWtNUlRxelFaWUNRM0s1LUl4ekN3U1M0NU1TRWtsN0xIVThVX1JNZ1ZyeVB2RjdsRW8zYmhDT3Ytb2t0UkN0WHJSUk9KQzYxanJZaGlRdmtCQmFFVFVIdHJKb3NYRG9LTUM1cjJqdXctX3N2SzliWDNPTlVpMXI4S1NDOXVYQ1ZsYllMcnJGWG4tcmdwR01DSw?oc=5",
+          "provider": "Business Wire",
+          "time_utc": "2026-12-28 21:00",
+          "title_ar": "Alkermes ستقدم عرضًا في مؤتمر جي بي مورغان السنوي الخامس والأربعين للرعاية الصحية"
+        }
       ],
+      "news_src": "google",
+      "stars": 4,
+      "reasons": [
+        "quiet",
+        "short_ma",
+        "tight"
+      ]
+    },
+    {
+      "symbol": "NTAP",
+      "sector": "Information Technology",
+      "close": 201.59,
+      "change_pct": 0.43,
+      "rvol": 0.49,
+      "adr_pct": 4.33,
+      "rsi2": 46.8,
+      "tradingview": "https://www.tradingview.com/chart/?symbol=NTAP",
+      "near_ma": "ema10",
+      "ma_level": 195.2,
+      "dist_ma_pct": 2.4,
+      "rs_pct": 89,
+      "halal": "✅ متوافق مبدئياً (الديون 10.4%، النقد 14.0%) — أكّد الدخل المحرّم في Zoya",
+      "halal_status": "pass",
+      "debt_pct": 10.4,
+      "cash_pct": 14.0,
+      "earnings_date": "2027-03-04",
+      "earnings_in_days": 64,
+      "news": [
+        {
+          "title": "Everpure vs. NetApp: Which Data Storage Stock is the Better Buy?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/everpure-vs-netapp-data-storage-145300981.html",
+          "provider": "Zacks",
+          "time_utc": "2026-12-29 14:53",
+          "title_ar": "Everpure مقابل NetApp: ما هو مخزون تخزين البيانات الأفضل للشراء؟"
+        },
+        {
+          "title": "NetApp's $347M Free Cash Flow: Can Strong Growth Sustain Gains?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/netapps-347m-free-cash-flow-133000227.html",
+          "provider": "Zacks",
+          "time_utc": "2026-12-29 13:30",
+          "title_ar": "التدفق النقدي الحر لـ NetApp بقيمة 347 مليون دولار: هل يمكن للنمو القوي أن يحافظ على المكاسب؟"
+        }
+      ],
+      "news_src": "yahoo",
       "stars": 3,
       "reasons": [
         "quiet",
