@@ -273,6 +273,18 @@
    "totalDebt": 1998168064
   }
  },
+ "ALK": {
+  "checked": "2026-12-31",
+  "info": {
+   "avgClose36m": 46.5414,
+   "industry": "Airlines",
+   "marketCap": 4137765888,
+   "sector": "Industrials",
+   "sharesOutstanding": 112776404,
+   "totalCash": 2231000064,
+   "totalDebt": 7519000064
+  }
+ },
  "ALKS": {
   "checked": "2026-12-17",
   "info": {
@@ -872,11 +884,11 @@
   }
  },
  "BSY": {
-  "checked": "2026-11-19",
+  "checked": "2026-12-31",
   "info": {
-   "avgClose36m": 44.9814,
+   "avgClose36m": 44.5566,
    "industry": "Software - Application",
-   "marketCap": 12808257536,
+   "marketCap": 10939189248,
    "sector": "Technology",
    "sharesOutstanding": 290923096,
    "totalCash": 150874000,
@@ -965,6 +977,18 @@
    "sharesOutstanding": 236630090,
    "totalCash": 927000000,
    "totalDebt": 34000000
+  }
+ },
+ "CAT": {
+  "checked": "2026-12-31",
+  "info": {
+   "avgClose36m": 510.8076,
+   "industry": "Farm & Heavy Construction Machinery",
+   "marketCap": 262713966592,
+   "sector": "Industrials",
+   "sharesOutstanding": 457594174,
+   "totalCash": 7102000128,
+   "totalDebt": 45200998400
   }
  },
  "CC": {
@@ -1098,11 +1122,11 @@
   }
  },
  "CI": {
-  "checked": "2026-11-18",
+  "checked": "2026-12-31",
   "info": {
-   "avgClose36m": 305.6528,
+   "avgClose36m": 304.9227,
    "industry": "Healthcare Plans",
-   "marketCap": 75195727872,
+   "marketCap": 69630550016,
    "sector": "Healthcare",
    "sharesOutstanding": 263502561,
    "totalCash": 7295000064,
@@ -1169,6 +1193,18 @@
    "totalDebt": 5599030784
   }
  },
+ "CMI": {
+  "checked": "2026-12-31",
+  "info": {
+   "avgClose36m": 417.0914,
+   "industry": "Specialty Industrial Machinery",
+   "marketCap": 61137620992,
+   "sector": "Industrials",
+   "sharesOutstanding": 137000000,
+   "totalCash": 4184999936,
+   "totalDebt": 8120000000
+  }
+ },
  "CNC": {
   "checked": "2026-11-16",
   "info": {
@@ -1182,13 +1218,15 @@
   }
  },
  "CNH": {
-  "checked": "2026-11-06",
+  "checked": "2026-12-31",
   "info": {
+   "avgClose36m": 11.4478,
    "industry": "Farm & Heavy Construction Machinery",
-   "marketCap": 18585167872,
+   "marketCap": 14491401216,
    "sector": "Industrials",
-   "totalCash": 1412999936,
-   "totalDebt": 26311000064
+   "sharesOutstanding": 1235413682,
+   "totalCash": 1360999936,
+   "totalDebt": 25927999488
   }
  },
  "CNK": {
@@ -1288,15 +1326,15 @@
   }
  },
  "CPRT": {
-  "checked": "2026-11-16",
+  "checked": "2026-12-31",
   "info": {
-   "avgClose36m": 46.1654,
+   "avgClose36m": 45.4721,
    "industry": "Specialty Business Services",
-   "marketCap": 29718206464,
+   "marketCap": 29360355328,
    "sector": "Industrials",
-   "sharesOutstanding": 926378016,
-   "totalCash": 4489802240,
-   "totalDebt": 88367000
+   "sharesOutstanding": 872262440,
+   "totalCash": 2252013056,
+   "totalDebt": 134878000
   }
  },
  "CRGY": {
@@ -2093,6 +2131,18 @@
    "totalDebt": 1999619968
   }
  },
+ "FANG": {
+  "checked": "2026-12-31",
+  "info": {
+   "avgClose36m": 172.6491,
+   "industry": "Oil & Gas E&P",
+   "marketCap": 51486007296,
+   "sector": "Energy",
+   "sharesOutstanding": 294727841,
+   "totalCash": 558000000,
+   "totalDebt": 13230000128
+  }
+ },
  "FAST": {
   "checked": "2026-11-17",
   "info": {
@@ -2548,11 +2598,11 @@
   }
  },
  "HGV": {
-  "checked": "2026-11-16",
+  "checked": "2026-12-31",
   "info": {
-   "avgClose36m": 42.1879,
+   "avgClose36m": 42.3233,
    "industry": "Resorts & Casinos",
-   "marketCap": 3412780800,
+   "marketCap": 2938888704,
    "sector": "Consumer Cyclical",
    "sharesOutstanding": 75822729,
    "totalCash": 246000000,
@@ -2618,15 +2668,15 @@
   }
  },
  "HPQ": {
-  "checked": "2026-11-19",
+  "checked": "2026-12-31",
   "info": {
-   "avgClose36m": 28.5462,
+   "avgClose36m": 28.5777,
    "industry": "Computer Hardware",
-   "marketCap": 25087823872,
+   "marketCap": 28354891776,
    "sector": "Technology",
-   "sharesOutstanding": 901790969,
-   "totalCash": 4168999936,
-   "totalDebt": 10339000320
+   "sharesOutstanding": 885813597,
+   "totalCash": 4392000000,
+   "totalDebt": 10412999680
   }
  },
  "HRB": {
@@ -2818,11 +2868,11 @@
   }
  },
  "IR": {
-  "checked": "2026-11-16",
+  "checked": "2026-12-31",
   "info": {
-   "avgClose36m": 84.9267,
+   "avgClose36m": 85.3511,
    "industry": "Specialty Industrial Machinery",
-   "marketCap": 32038770688,
+   "marketCap": 32138616832,
    "sector": "Industrials",
    "sharesOutstanding": 384019778,
    "totalCash": 1359600000,
@@ -3140,15 +3190,15 @@
   }
  },
  "LOW": {
-  "checked": "2026-11-17",
+  "checked": "2026-12-31",
   "info": {
-   "avgClose36m": 235.4691,
+   "avgClose36m": 235.9804,
    "industry": "Home Improvement Retail",
-   "marketCap": 123689975808,
+   "marketCap": 120933883904,
    "sector": "Consumer Cyclical",
-   "sharesOutstanding": 561054019,
-   "totalCash": 3172000000,
-   "totalDebt": 42031001600
+   "sharesOutstanding": 561047916,
+   "totalCash": 3735000064,
+   "totalDebt": 42022998016
   }
  },
  "LQDA": {
@@ -3329,6 +3379,18 @@
    "totalDebt": 114842001408
   }
  },
+ "MGY": {
+  "checked": "2026-12-31",
+  "info": {
+   "avgClose36m": 24.7108,
+   "industry": "Oil & Gas E&P",
+   "marketCap": 6078219264,
+   "sector": "Energy",
+   "sharesOutstanding": 266311001,
+   "totalCash": 17493000,
+   "totalDebt": 1937799040
+  }
+ },
  "MHK": {
   "checked": "2026-11-10",
   "info": {
@@ -3351,6 +3413,18 @@
    "sharesOutstanding": 516729574,
    "totalCash": 7399000064,
    "totalDebt": 15600000000
+  }
+ },
+ "MNST": {
+  "checked": "2026-12-31",
+  "info": {
+   "avgClose36m": 33.5602,
+   "industry": "Beverages - Non-Alcoholic",
+   "marketCap": 85993496576,
+   "sector": "Consumer Defensive",
+   "sharesOutstanding": 1957511922,
+   "totalCash": 3704251904,
+   "totalDebt": 90062000
   }
  },
  "MP": {
@@ -3402,11 +3476,11 @@
   }
  },
  "MSFT": {
-  "checked": "2026-11-10",
+  "checked": "2026-12-31",
   "info": {
-   "avgClose36m": 439.2462,
+   "avgClose36m": 443.7432,
    "industry": "Software - Infrastructure",
-   "marketCap": 3972756930560,
+   "marketCap": 3432164360192,
    "sector": "Technology",
    "sharesOutstanding": 7426194552,
    "totalCash": 64509001728,
@@ -3468,11 +3542,11 @@
   }
  },
  "NBIX": {
-  "checked": "2026-11-19",
+  "checked": "2026-12-31",
   "info": {
-   "avgClose36m": 136.3466,
+   "avgClose36m": 137.9827,
    "industry": "Drug Manufacturers - Specialty & Generic",
-   "marketCap": 15849826304,
+   "marketCap": 16243566592,
    "sector": "Healthcare",
    "sharesOutstanding": 101218643,
    "totalCash": 737900032,
@@ -3643,6 +3717,18 @@
    "sharesOutstanding": 252052988,
    "totalCash": 3943000064,
    "totalDebt": 10977999872
+  }
+ },
+ "OC": {
+  "checked": "2026-12-31",
+  "info": {
+   "avgClose36m": 145.8517,
+   "industry": "Building Products & Equipment",
+   "marketCap": 9877772288,
+   "sector": "Industrials",
+   "sharesOutstanding": 77127914,
+   "totalCash": 179000000,
+   "totalDebt": 5383000064
   }
  },
  "OHI": {
@@ -3911,6 +3997,18 @@
    "totalDebt": 2462494976
   }
  },
+ "PEGA": {
+  "checked": "2026-12-31",
+  "info": {
+   "avgClose36m": 40.3448,
+   "industry": "Software - Application",
+   "marketCap": 4646408192,
+   "sector": "Technology",
+   "sharesOutstanding": 163663545,
+   "totalCash": 309711008,
+   "totalDebt": 69025000
+  }
+ },
  "PFE": {
   "checked": "2026-11-17",
   "info": {
@@ -3981,6 +4079,18 @@
    "sharesOutstanding": 58997167,
    "totalCash": 672811008,
    "totalDebt": 3893000
+  }
+ },
+ "PLNT": {
+  "checked": "2026-12-31",
+  "info": {
+   "avgClose36m": 80.2387,
+   "industry": "Leisure",
+   "marketCap": 4088597248,
+   "sector": "Consumer Cyclical",
+   "sharesOutstanding": 74252489,
+   "totalCash": 400475008,
+   "totalDebt": 3100567040
   }
  },
  "PLTR": {
@@ -4068,11 +4178,11 @@
   }
  },
  "PRGO": {
-  "checked": "2026-11-12",
+  "checked": "2026-12-31",
   "info": {
-   "avgClose36m": 22.3084,
+   "avgClose36m": 21.6882,
    "industry": "Drug Manufacturers - Specialty & Generic",
-   "marketCap": 2245814272,
+   "marketCap": 2244426240,
    "sector": "Healthcare",
    "sharesOutstanding": 138801872,
    "totalCash": 436600000,
@@ -4278,13 +4388,13 @@
   }
  },
  "RNG": {
-  "checked": "2026-11-17",
+  "checked": "2026-12-31",
   "info": {
-   "avgClose36m": 36.5832,
+   "avgClose36m": 38.0783,
    "industry": "Software - Application",
-   "marketCap": 6083679232,
+   "marketCap": 6049737728,
    "sector": "Technology",
-   "sharesOutstanding": 74700813,
+   "sharesOutstanding": 74562363,
    "totalCash": 110118000,
    "totalDebt": 1053395008
   }
@@ -4468,11 +4578,11 @@
   }
  },
  "SHW": {
-  "checked": "2026-11-17",
+  "checked": "2026-12-31",
   "info": {
-   "avgClose36m": 337.8448,
+   "avgClose36m": 339.9222,
    "industry": "Specialty Chemicals",
-   "marketCap": 83142533120,
+   "marketCap": 81465909248,
    "sector": "Basic Materials",
    "sharesOutstanding": 241588072,
    "totalCash": 264200000,
@@ -4678,13 +4788,15 @@
   }
  },
  "TALO": {
-  "checked": "2026-11-03",
+  "checked": "2026-12-31",
   "info": {
+   "avgClose36m": 11.9627,
    "industry": "Oil & Gas E&P",
-   "marketCap": 2733224960,
+   "marketCap": 2317768448,
    "sector": "Energy",
-   "totalCash": 577587008,
-   "totalDebt": 1343800064
+   "sharesOutstanding": 165791747,
+   "totalCash": 410155008,
+   "totalDebt": 1505102976
   }
  },
  "TDC": {
@@ -4970,11 +5082,11 @@
   }
  },
  "TXN": {
-  "checked": "2026-11-19",
+  "checked": "2026-12-31",
   "info": {
-   "avgClose36m": 206.4674,
+   "avgClose36m": 210.8891,
    "industry": "Semiconductors",
-   "marketCap": 261109858304,
+   "marketCap": 262325174272,
    "sector": "Technology",
    "sharesOutstanding": 913770316,
    "totalCash": 8142000128,
@@ -5184,11 +5296,11 @@
   }
  },
  "VRTX": {
-  "checked": "2026-11-13",
+  "checked": "2026-12-31",
   "info": {
-   "avgClose36m": 453.8899,
+   "avgClose36m": 460.4959,
    "industry": "Biotechnology",
-   "marketCap": 136555388928,
+   "marketCap": 130280333312,
    "sector": "Healthcare",
    "sharesOutstanding": 253537674,
    "totalCash": 6303300096,
